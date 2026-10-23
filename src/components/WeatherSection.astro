@@ -6,7 +6,7 @@ const WEATHER_LINK = 'https://www.imn.ac.cr';
 const w = locale === 'en' ? {
   eyebrow: 'Live weather',
   h2: 'Weather for your visit',
-  intro: 'San José combines a mountain climate with a dry season (December–April) and a well-marked rainy season (May–November). The forecast shown here is obtained in real time from the public, free Open-Meteo API, with no keys and no tracking; for the country’s official forecast consult the National Meteorological Institute (IMN).',
+  intro: 'San José combines a mountain climate with a dry season (December–April) and a well-marked rainy season (May–November). This regional forecast is requested by your browser from Open-Meteo for the market’s fixed coordinates; for the country’s official forecast consult the National Meteorological Institute (IMN).',
   sourceNote: 'Data source: ',
   imn: 'National Meteorological Institute',
   loading: 'Loading current data…',
@@ -21,7 +21,7 @@ const w = locale === 'en' ? {
 } : {
   eyebrow: 'Clima en vivo',
   h2: 'El tiempo para su visita',
-  intro: 'San José combina un clima de montaña con una estación seca (diciembre–abril) y una lluviosa bien marcada (mayo–noviembre). El pronóstico que ve aquí se obtiene en tiempo real de la API pública y gratuita de Open-Meteo, sin claves ni rastreo; para el pronóstico oficial del país consulte al Instituto Meteorológico Nacional (IMN).',
+  intro: 'San José combina un clima de montaña con una estación seca (diciembre–abril) y una lluviosa bien marcada (mayo–noviembre). Su navegador solicita este pronóstico regional a Open-Meteo para las coordenadas fijas del mercado; para el pronóstico oficial del país consulte al Instituto Meteorológico Nacional (IMN).',
   sourceNote: 'Fuente de datos: ',
   imn: 'Instituto Meteorológico Nacional',
   loading: 'Cargando datos actuales…',
@@ -35,119 +35,13 @@ const w = locale === 'en' ? {
   feels: 'Sensación térmica', humidity: 'Humedad', wind: 'Viento', precip: 'Precipitación'
 };
 ---
-<section class="section" id="tiempo" style="background:#efe5d1"><div class="wrap">
+<section class="section" id="tiempo" data-locale={locale} data-weather-config={JSON.stringify(w)} style="background:#efe5d1"><div class="wrap">
   <span class="eyebrow">{w.eyebrow}</span><h2>{w.h2}</h2>
   <p style="max-width:880px">{w.intro}</p>
   <div class="weather-grid">
     <div class="weather-now card"><div id="wt-now" aria-live="polite"><p class="muted">{w.loading}</p></div></div>
     <div class="wt-fc card"><div id="wt-fc" aria-live="polite"><p class="muted">{w.loadingFc}</p></div></div>
   </div>
-  <p class="muted svc-note">{w.sourceNote}<a href="https://open-meteo.com" target="_blank" rel="noopener" style="color:var(--green);font-weight:800">Open-Meteo</a> — {locale === 'en' ? 'free service, no API key and no cookies. Conditions can change quickly; for important decisions consult the official forecast of the ' : 'servicio gratuito, sin clave API y sin cookies. Las condiciones pueden cambiar con rapidez; para decisiones importantes consulte el pronóstico oficial del '}<a href={WEATHER_LINK} target="_blank" rel="noopener" style="color:var(--green);font-weight:800">{w.imn}</a>.</p>
+  <p class="muted svc-note">{w.sourceNote}<a href="https://open-meteo.com" target="_blank" rel="noopener" style="color:var(--green);font-weight:800">Open-Meteo</a> — {locale === 'en' ? 'regional forecast, not a live report from individual stalls. Conditions can change quickly; for important decisions consult the official forecast of the ' : 'pronóstico regional, no un informe de cada puesto. Las condiciones pueden cambiar con rapidez; para decisiones importantes consulte el pronóstico oficial del '}<a href={WEATHER_LINK} target="_blank" rel="noopener" style="color:var(--green);font-weight:800">{w.imn}</a>.</p>
 </div></section>
-<script is:inline define:vars={{ w, locale }}>
-(() => {
-  const $now = document.getElementById('wt-now');
-  const $fc = document.getElementById('wt-fc');
-  if (!$now || !$fc) return;
-  const API = 'https://api.open-meteo.com/v1/forecast';
-  const P = new URLSearchParams({
-    latitude: '9.934543490167613',
-    longitude: '-84.08457912302394',
-    current: 'temperature_2m,relative_humidity_2m,apparent_temperature,precipitation,weather_code,wind_speed_10m',
-    daily: 'weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max',
-    timezone: 'America/Costa_Rica',
-    forecast_days: '7'
-  });
-  const CODES = {
-    0: ['Cielo despejado', '☀️'], 1: ['Mayormente despejado', '🌤️'], 2: ['Parcialmente nublado', '⛅'], 3: ['Nublado', '☁️'],
-    45: ['Niebla', '🌫️'], 48: ['Niebla con escarcha', '🌫️'],
-    51: ['Llovizna ligera', '🌦️'], 53: ['Llovizna', '🌦️'], 55: ['Llovizna densa', '🌧️'],
-    56: ['Llovizna helada ligera', '🌧️'], 57: ['Llovizna helada', '🌧️'],
-    61: ['Lluvia ligera', '🌦️'], 63: ['Lluvia', '🌧️'], 65: ['Lluvia fuerte', '🌧️'],
-    66: ['Lluvia helada ligera', '🌧️'], 67: ['Lluvia helada', '🌧️'],
-    71: ['Nieve ligera', '🌨️'], 73: ['Nieve', '🌨️'], 75: ['Nieve fuerte', '❄️'], 77: ['Cristales de nieve', '❄️'],
-    80: ['Chubascos ligeros', '🌦️'], 81: ['Chubascos', '🌧️'], 82: ['Chubascos fuertes', '⛈️'],
-    85: ['Chubascos de nieve', '🌨️'], 86: ['Chubascos de nieve', '🌨️'],
-    95: ['Tormenta eléctrica', '⛈️'], 96: ['Tormenta con granizo', '🌧️'], 99: ['Tormenta con granizo fuerte', '🌧️']
-  };
-  const DAYS_SHORT = w.days;
-  const CACHE_KEY = 'mc-sj-weather-v1';
-  const CACHE_TTL = 10 * 60 * 1000; // 10 minutos
-  const codeInfo = (c) => CODES[c] || ['Condiciones variables', '🌦️'];
-  const chip = (label, value) => '<span class="wt-chip">' + label + ': ' + value + '</span>';
-
-  function fail() {
-    $now.innerHTML = '<p class="muted">' + w.fail + '<a href="https://www.imn.ac.cr" target="_blank" rel="noopener" style="color:var(--green);font-weight:800">' + w.imn + '</a>.</p><div class="wt-state"><button type="button" class="wt-retry">' + w.retry + '</button></div>';
-    $fc.innerHTML = '';
-    const b = $now.querySelector('.wt-retry');
-    if (b) b.addEventListener('click', load);
-  }
-
-  function apply(d) {
-    try {
-      const cur = d.current;
-      const daily = d.daily;
-      const [desc, emo] = codeInfo(cur.weather_code);
-      const t = new Date(cur.time);
-      const hh = String(t.getHours()).padStart(2, '0');
-      const mm = String(t.getMinutes()).padStart(2, '0');
-      $now.innerHTML =
-        '<div class="wt-temp">' + Math.round(cur.temperature_2m) + '°C</div>' +
-        '<div class="wt-desc">' + emo + ' ' + desc + '</div>' +
-        '<div class="wt-chips">' +
-        chip(w.feels, Math.round(cur.apparent_temperature) + '°') +
-        chip(w.humidity, cur.relative_humidity_2m + ' %') +
-        chip(w.wind, Math.round(cur.wind_speed_10m) + ' km/h') +
-        chip(w.precip, cur.precipitation + ' mm') +
-        '</div>' +
-        '<div class="wt-meta">' + w.updated + hh + ':' + mm + ' · datos en tiempo real</div>';
-
-      const todayKey = new Date().toISOString().slice(0, 10);
-      let cards = '';
-      for (let i = 0; i < daily.time.length; i++) {
-        const ds = daily.time[i];
-        const dt = new Date(ds + 'T00:00:00');
-        const [d2, e2] = codeInfo(daily.weather_code[i]);
-        const isToday = ds === todayKey;
-        const label = isToday ? w.today : DAYS_SHORT[dt.getDay()];
-        const dayNum = String(dt.getDate()).padStart(2, '0');
-        const pp = daily.precipitation_probability_max[i];
-        cards +=
-          '<div class="fc-day">' +
-          '<strong>' + label + '</strong>' +
-          '<span class="muted">' + dayNum + '</span>' +
-          '<span class="ico">' + e2 + '</span>' +
-          '<span class="fc-desc">' + d2 + '</span>' +
-          '<span class="wt-chip">💧 ' + (pp == null ? '—' : pp + ' %') + '</span>' +
-          '<span class="fc-tmp">' + Math.round(daily.temperature_2m_max[i]) + '° / <span class="lo">' + Math.round(daily.temperature_2m_min[i]) + '°</span></span>' +
-          '</div>';
-      }
-      $fc.innerHTML = '<p style="font-weight:850;margin:0 0 14px">' + w.forecastHeading + '</p><div class="fc-row">' + cards + '</div>';
-    } catch (err) {
-      fail();
-    }
-  }
-
-  function load() {
-    $now.innerHTML = '<p class="muted">' + w.loading + '</p>';
-    $fc.innerHTML = '<p class="muted">' + w.loadingFc + '</p>';
-    let cached = null;
-    try {
-      const raw = sessionStorage.getItem(CACHE_KEY);
-      if (raw) {
-        const j = JSON.parse(raw);
-        if (Date.now() - j.t < CACHE_TTL) cached = j.d;
-      }
-    } catch (e) { /* almacenamiento no disponible: se ignora */ }
-    if (cached) { apply(cached); return; }
-    fetch(API + '?' + P.toString(), { signal: AbortSignal.timeout(12000) })
-      .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-      .then((j) => {
-        try { sessionStorage.setItem(CACHE_KEY, JSON.stringify({ t: Date.now(), d: j })); } catch (e) { /* sin caché */ }
-        apply(j);
-      })
-      .catch(fail);
-  }
-  load();
-})();
-</script>
+<script is:inline src="/weather.js"></script>

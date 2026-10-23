@@ -12,7 +12,6 @@ const F = U.home.faq;
 const items = faqItems(locale);
 
 const site = Astro.site;
-const pageUrl = site ? new URL(localizedPath('', locale), site).toString() : undefined;
 const place = site ? placeSchema(site, locale) : null;
 const faq = faqSchema(locale);
 
@@ -20,7 +19,7 @@ const heroAlt = locale === 'en' ? 'Facade of the Central Market of San José, Co
 const srcLinks = {
   municipality: SITE_FACTS.sameAs[0],
   culture: SITE_FACTS.sameAs[1],
-  ict: 'https://www.visitcostarica.com/',
+  ict: 'https://es.visitcostarica.com/things-to-do/culture/historical-walks/san-jose',
   wikidata: SITE_FACTS.sameAs[2]
 };
 ---
@@ -34,6 +33,7 @@ const srcLinks = {
     <div class="pill-row">{H.hero.pills.map((p) => <span class="pill">{p}</span>)}</div>
   </div>
 </section>
+<p class="wrap photo-credit"><a href="https://commons.wikimedia.org/wiki/File:Mercado_Central_de_San_Jos%C3%A9%2C_Costa_Rica.jpg">Pequeño mar</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA4.0</a> · {locale==='en'?'resized, recompressed and CSS crop':'reducida, recomprimida y recorte CSS'} · <a href={localizedPath('creditos-fotograficos',locale)}>{U.footer.imageRightsPage}</a></p>
 <div class="market-strip"><div class="wrap">{H.marketStrip}</div></div>
 <section class="section"><div class="wrap">
   <div class="facts">
@@ -86,7 +86,7 @@ const srcLinks = {
     </div>
     <p><strong>{H.llegar.address}</strong></p>
     <p><strong>{H.llegar.phone}</strong></p>
-    <p><strong>{H.llegar.sourceIntro}</strong> <a href={srcLinks.municipality} target="_blank" rel="noopener">{H.llegar.sourceMunicipality}</a>; para turismo nacional y regional, el portal <a href={srcLinks.ict} target="_blank" rel="noopener">{H.llegar.sourceIct}</a>.</p>
+    <p><strong>{H.llegar.sourceIntro}</strong> <a href={srcLinks.municipality} target="_blank" rel="noopener">{H.llegar.sourceMunicipality}</a>; {locale==='en'?'national tourism information: ':'información turística nacional: '}<a href={srcLinks.ict} target="_blank" rel="noopener">{H.llegar.sourceIct}</a>.</p>
   </div>
   <iframe class="map-frame" src={SITE_FACTS.mapEmbed} allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title={H.llegar.mapTitle}></iframe>
 </div></section>
@@ -108,7 +108,7 @@ const srcLinks = {
   <span class="eyebrow">{F.eyebrow}</span><h2>{F.h2}</h2>
   {items.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}
 </div></section>
-<section class="section"><div class="wrap source-list">
+<section class="section" id="fuentes"><div class="wrap source-list">
   <span class="eyebrow">{H.fuentes.eyebrow}</span><h2>{H.fuentes.h2}</h2>
   <p>{H.fuentes.p}</p>
   <ul>

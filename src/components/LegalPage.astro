@@ -5,26 +5,29 @@ interface Props { locale?: Locale; kind: Kind; }
 const { locale = 'es', kind } = Astro.props;
 const U = t(locale);
 const L = U.legal[kind];
+const cookie = U.legal.cookies;
+const credit = U.legal.creditos;
+const sections = kind === 'privacidad' ? U.legal.privacidad.sections : U.legal.terminos.sections;
 const C = U.cookieAlways;
 const ON = U.cookieOn;
 const OFF = U.cookieOff;
 ---
 <section class="legal-page"><div class="wrap" style="max-width:820px">
-<span class="eyebrow">{L.eyebrow}</span><h1>{L.h1}</h1><p><strong>{L.updated}</strong></p>
+<span class="eyebrow">{L.eyebrow}</span><h1>{L.h1}</h1><p><strong>{'updated' in L ? L.updated : ''}</strong></p>
 {kind === 'creditos' && (
-  <p set:html={L.intro}></p>
+  <p set:html={credit.intro}></p>
 )}
 {kind === 'creditos' && (
   <ol>
-    {L.items.map((it) => <li><strong>{it.strong}</strong>{it.rest}</li>)}
+    {credit.items.map((it) => <li><strong>{it.strong}</strong>{it.rest} <a class="credit-link" href={it.source}>Wikimedia Commons</a> · <a class="credit-link" href={it.licenceURL}>{it.licence}</a><p>{credit.modifications}</p></li>)}
   </ol>
 )}
-{kind === 'creditos' && <p>{L.note}</p>}
+{kind === 'creditos' && <p>{credit.note}</p>}
 
-{kind === 'cookies' && <p>{L.intro}</p>}
+{kind === 'cookies' && <p>{cookie.intro}</p>}
 {kind === 'cookies' && (
   <div class="cookie-rows">
-    {L.rows.map((r) => (
+    {cookie.rows.map((r) => (
       <div class="cookie-row">
         <div><strong>{r.title}</strong><p class="muted">{r.desc}</p></div>
         {r.always
@@ -32,25 +35,26 @@ const OFF = U.cookieOff;
           : <button id={r.key} class="switch" aria-pressed="false">{OFF}</button>}
       </div>
     ))}
-    <div class="cookie-actions"><button id="save" class="btn btn-solid">{L.saveLabel}</button><button id="reject" class="btn">{L.rejectLabel}</button></div>
+    <div class="cookie-actions"><button id="save" class="btn btn-solid">{cookie.saveLabel}</button><button id="reject" class="btn">{cookie.rejectLabel}</button></div>
     <p id="status" class="notice" style="display:none" role="status"></p>
   </div>
 )}
 
-{(kind === 'privacidad' || kind === 'terminos') && L.sections.map((s) => (
+{(kind === 'privacidad' || kind === 'terminos') && sections.map((s) => (
   <><h2>{s.h}</h2><p>{s.p}</p></>
 ))}
+{kind==='privacidad' && <p><a class="credit-link" href="https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/">Cloudflare: data origin and collection</a> · <a class="credit-link" href="https://policies.google.com/privacy">Google</a> · <a class="credit-link" href="https://open-meteo.com/en/terms">Open-Meteo</a></p>}
 </div></section>
 
 {kind === 'cookies' && (
-<script is:inline define:vars={{ ON, OFF, savedMsg: L.savedMsg, rejectedMsg: L.rejectedMsg }}>
-const key='mc-sj-cookie-preferences';
-const a=document.getElementById('analytics'), p=document.getElementById('preferences'), status=document.getElementById('status');
-function set(btn,v){btn.setAttribute('aria-pressed',String(v));btn.textContent=v?ON:OFF;}
-try{const cur=JSON.parse(localStorage.getItem(key)||'{}');set(a,cur.analytics===true);set(p,cur.preferences!==false);}catch(e){}
-if(a)a.onclick=()=>set(a,a.getAttribute('aria-pressed')!=='true');
-if(p)p.onclick=()=>set(p,p.getAttribute('aria-pressed')!=='true');
-const save=document.getElementById('save'); if(save)save.onclick=()=>{const data={analytics:a.getAttribute('aria-pressed')==='true',preferences:p.getAttribute('aria-pressed')==='true'};localStorage.setItem(key,JSON.stringify(data));if(data.analytics&&window.__mcLoadGA)window.__mcLoadGA();status.style.display='block';status.textContent=savedMsg;};
-const reject=document.getElementById('reject'); if(reject)reject.onclick=()=>{set(a,false);set(p,false);localStorage.setItem(key,JSON.stringify({analytics:false,preferences:false}));status.style.display='block';status.textContent=rejectedMsg;};
+<script is:inline define:vars={{ ON, OFF, savedMsg: cookie.savedMsg, rejectedMsg: cookie.rejectedMsg, failedMsg: cookie.failedMsg, sharedMsg: cookie.sharedMsg }}>
+const api=window.marketAnalytics,a=document.getElementById('analytics'),status=document.getElementById('status');
+let selected=api.get();
+function paint(){a.setAttribute('aria-pressed',String(selected));a.textContent=selected?ON:OFF;}paint();
+a.onclick=()=>{selected=!selected;paint();};
+function saveChoice(allow){const result=api.set(allow);selected=result.effective;paint();status.style.display='block';status.textContent=result.saved?savedMsg:result.sharedOff?failedMsg:sharedMsg;}
+document.getElementById('save').onclick=()=>saveChoice(selected);
+document.getElementById('reject').onclick=()=>saveChoice(false);
+window.addEventListener('storage',event=>{if(event.key==='mc-sj-cookie-preferences'||event.key===null){selected=api.get();paint();}});
 </script>
 )}

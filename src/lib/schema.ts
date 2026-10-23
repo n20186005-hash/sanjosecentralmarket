@@ -27,7 +27,7 @@ export function webPageSchema(site: URL, canonical: string, locale: Locale, titl
     description,
     inLanguage: inLang(locale),
     isPartOf: { '@id': site.toString() + '#website' },
-    dateModified: '2026-09-02'
+    dateModified: '2026-10-23'
   };
 }
 
@@ -40,21 +40,16 @@ export function placeSchema(site: URL, locale: Locale) {
       : 'Mercado histórico de San José fundado en 1880, con pasillos de alimentos, café, comidas tradicionales, hierbas, artesanías y comercio local.';
   return {
     '@context': 'https://schema.org',
-    '@type': ['TouristAttraction', 'LocalBusiness'],
-    '@id': url + '#mercado-central-san-jose',
+    '@type': 'TouristAttraction',
+    '@id': new URL('/#mercado-central-san-jose',site).href,
     name: SITE_FACTS.name,
     alternateName: SITE_FACTS.alternateName,
     description: desc,
     url,
     image: [image],
-    telephone: SITE_FACTS.telephone,
-    priceRange: SITE_FACTS.priceRange,
     address: SITE_FACTS.address,
     geo: SITE_FACTS.geo,
     hasMap: SITE_FACTS.hasMap,
-    openingHoursSpecification: SITE_FACTS.openingHoursSpecification,
-    aggregateRating: SITE_FACTS.aggregateRating,
-    isAccessibleForFree: SITE_FACTS.isAccessibleForFree,
     sameAs: SITE_FACTS.sameAs
   };
 }

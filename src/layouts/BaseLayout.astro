@@ -7,20 +7,22 @@ interface Props {
   locale?: Locale;
   path?: string; // base path without locale prefix and without trailing slash ('' = home)
   image?: string;
+  noindex?: boolean;
 }
 const {
   title,
   description,
   locale = 'es',
   path = '',
-  image = '/images/mercado-central-san-jose-fachada.jpg'
+  image = '/images/mercado-central-san-jose-fachada.jpg',
+  noindex = false
 } = Astro.props;
 const site = Astro.site;
 const U = t(locale);
 const canonical = site ? new URL(localizedPath(path, locale), site).toString() : undefined;
 const ogImage = site ? new URL(image, site).toString() : undefined;
 const logoUrl = site ? new URL('/icons/logo.svg', site).toString() : undefined;
-const alternates = site ? hreflangAlternates(path, site) : [];
+const alternates = site && !noindex ? hreflangAlternates(path, site) : [];
 const ogImageAlt = locale === 'en' ? 'Central Market of San José – San José, Costa Rica' : 'Mercado Central de San José – San José, Costa Rica';
 
 const navHref = (anchor: string) => (path === '' ? '#' + anchor : localizedPath('', locale) + '#' + anchor);
@@ -35,7 +37,7 @@ const orgSchema = site ? {
   ]
 } : null;
 const webPageSchema = site && canonical ? {
-  '@context': 'https://schema.org', '@type': 'WebPage', '@id': canonical + '#webpage', url: canonical, name: title, description, inLanguage: U.htmlLang, isPartOf: { '@id': site.toString() + '#website' }, dateModified: '2026-09-02'
+  '@context': 'https://schema.org', '@type': 'WebPage', '@id': canonical + '#webpage', url: canonical, name: title, description, inLanguage: U.htmlLang, isPartOf: { '@id': site.toString() + '#website' }, dateModified: '2026-10-23'
 } : null;
 ---
 <!doctype html>
@@ -44,6 +46,8 @@ const webPageSchema = site && canonical ? {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content={description} />
+  {noindex && <meta name="robots" content="noindex" />}
+  <script is:inline src="/analytics.js"></script>
   <meta name="theme-color" content="#9f3428" />
   <title>{title}</title>
   {canonical && <link rel="canonical" href={canonical} />}
@@ -68,7 +72,7 @@ const webPageSchema = site && canonical ? {
 <header class="site-header">
   <div class="wrap nav">
     <a class="brand" href={localizedPath('', locale)}><img src="/icons/logo.svg" alt="Logo Guía Mercado Central" /><span>Mercado Central<br/><small>San José</small></span></a>
-    <nav class="nav-links" aria-label="Navegación principal">
+    <nav class="nav-links" aria-label={locale==='en'?'Main navigation':'Navegación principal'}>
       <a href={navHref('historia')}>{U.nav.historia}</a><a href={navHref('historias')}>{U.nav.historias}</a><a href={navHref('visita')}>{U.nav.visita}</a><a href={navHref('comer')}>{U.nav.comer}</a><a href={navHref('servicios')}>{U.nav.servicios}</a><a href={navHref('llegar')}>{U.nav.llegar}</a><a href={navHref('faq')}>{U.nav.faq}</a>
       <a class="lang-switch" href={switchHref} hreflang={otherLocale} aria-label={U.langSwitch.label}>{U.langSwitch.to}</a>
     </nav>
@@ -95,18 +99,7 @@ const webPageSchema = site && canonical ? {
     </div>
   </div>
 </footer>
-<script is:inline>
-(function(){
-  const key='mc-sj-cookie-preferences';
-  function loadGA(){
-    if(document.getElementById('ga4-loader')) return;
-    const s=document.createElement('script'); s.id='ga4-loader'; s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP'; document.head.appendChild(s);
-    window.dataLayer=window.dataLayer||[]; function gtag(){window.dataLayer.push(arguments)} window.gtag=gtag; gtag('js',new Date()); gtag('config','G-HXM22WWPKP',{anonymize_ip:true});
-  }
-  try{const p=JSON.parse(localStorage.getItem(key)||'{}'); if(p.analytics===true) loadGA();}catch(e){}
-  window.__mcLoadGA=loadGA;
-})();
-</script>
+
 <script is:inline>
 if('serviceWorker' in navigator){ window.addEventListener('load',function(){ navigator.serviceWorker.register('/sw.js').catch(function(){}); }); }
 </script>
