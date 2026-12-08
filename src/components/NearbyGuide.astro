@@ -1,0 +1,164 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { areas, nearbyLinks, nearbyPath, places, type NearbyPlace } from '../data/nearby';
+import { localizedPath, type Locale } from '../i18n';
+
+interface Props { locale: Locale; place: NearbyPlace }
+const { locale, place } = Astro.props;
+const en = locale === 'en';
+const entry = place[locale];
+const area = areas[place.area][locale];
+const { map, route } = nearbyLinks(place);
+const path = nearbyPath + '/' + place.slug;
+const home = localizedPath('', locale);
+const index = localizedPath(nearbyPath, locale);
+const related = places.filter((other) => other.area === place.area && other.slug !== place.slug).slice(0, 3);
+const category = {
+  park: en ? 'Public park or square' : 'Parque o plaza pública',
+  venue: en ? 'Cultural venue' : 'Recinto cultural',
+  exterior: en ? 'Exterior visit' : 'Visita exterior',
+  market: en ? 'Market' : 'Mercado',
+  church: en ? 'Place of worship' : 'Templo religioso',
+}[place.type];
+const scheduling = {
+  park: en ? 'Use daylight for the walk and follow signs posted at the entrances.' : 'Haga el paseo de día y siga las indicaciones de los accesos.',
+  venue: en ? 'Check the venue’s programme before going.' : 'Consulte la programación del recinto antes de salir.',
+  exterior: en ? 'See the exterior in daylight from public space.' : 'Observe el exterior de día desde el espacio público.',
+  market: en ? 'Visit during trading hours and allow for variation by stall.' : 'Vaya durante la jornada comercial; cada puesto tiene su propio ritmo.',
+  church: en ? 'Plan the interior around services.' : 'Organice la visita interior en torno a las celebraciones.',
+}[place.type];
+const admission = entry.admission ?? ({
+  park: en ? 'Public walk; organized events can have separate admission.' : 'Paseo público; las actividades organizadas pueden tener entrada propia.',
+  venue: en ? 'Check admission and booking with the venue before visiting.' : 'Consulte entradas y reservas con el recinto antes de la visita.',
+  exterior: en ? 'Street view from public space.' : 'Vista exterior desde la vía pública.',
+  market: en ? 'Pay separately for purchases and food.' : 'Pague las compras y comidas en cada puesto.',
+  church: en ? 'Ask the parish about any event or guided visit.' : 'Consulte a la parroquia por actividades o visitas guiadas.',
+}[place.type]);
+const lodging = ['sabana', 'sur'].includes(place.area)
+  ? (en ? 'If this area is your main stop, compare accommodation near its entrance. For a market-first itinerary, start from downtown and leave time for the ride.' : 'Si esta zona es su parada principal, compare alojamiento cerca del acceso. Si empieza en el mercado, salga desde el centro y deje tiempo para el traslado.')
+  : (en ? 'For a walking itinerary, compare accommodation near Avenida Central and check the walking route to the market and this stop.' : 'Para un itinerario a pie, compare alojamiento cerca de Avenida Central y revise el recorrido al mercado y a esta parada.');
+const faq = en ? [
+  ['Where do I go?', entry.address + ', San José, Costa Rica.'],
+  ['How do I get there from Central Market?', area[1]],
+  ['When should I visit?', entry.hours ?? scheduling],
+  ['How does admission work?', admission],
+  ['What should I look for on a short visit?', entry.tip],
+] : [
+  ['¿Dónde queda?', entry.address + ', San José, Costa Rica.'],
+  ['¿Cómo llego desde el Mercado Central?', area[1]],
+  ['¿Cuándo conviene ir?', entry.hours ?? scheduling],
+  ['¿Cómo funciona la entrada?', admission],
+  ['¿Qué conviene ver en una visita corta?', entry.tip],
+];
+const url = new URL(localizedPath(path, locale), Astro.site);
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'TouristAttraction', '@id': url.href + '#attraction', url: url.href,
+      name: entry.name, description: entry.intro, image: new URL(place.photo.path, url).href,
+      address: { '@type': 'PostalAddress', streetAddress: entry.address, addressLocality: 'San José', addressCountry: 'CR' },
+      hasMap: map,
+      geo: place.coordinates && { '@type': 'GeoCoordinates', latitude: place.coordinates.lat, longitude: place.coordinates.lon },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: en ? 'Central Market' : 'Mercado Central', item: new URL(home, url).href },
+        { '@type': 'ListItem', position: 2, name: en ? 'Nearby attractions' : 'Lugares cercanos', item: new URL(index, url).href },
+        { '@type': 'ListItem', position: 3, name: entry.name, item: url.href },
+      ],
+    },
+  ],
+};
+const number = new Intl.NumberFormat(en ? 'en-US' : 'es-CR');
+const ratingText = place.rating && `★ ${number.format(place.rating.value)} · ${number.format(place.rating.count)} ${en ? 'reviews' : 'opiniones'}`;
+const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR', {
+  dateStyle: 'medium', timeZone: 'UTC',
+}).format(new Date(place.rating.date));
+---
+<BaseLayout title={entry.name + (en ? ' | San José visitor guide' : ' | Guía de visita en San José')} description={entry.intro} locale={locale} path={path} image={place.photo.path} imageAlt={entry.name} modified="2026-12-08">
+  <article>
+    <section class="hero nearby-hero">
+      <img src={place.photo.path} alt={entry.name} fetchpriority="high" />
+      <div class="wrap hero-content">
+        <span class="eyebrow area">{area[0]}</span>
+        <h1>{entry.name}</h1>
+        <div class="pill-row">
+          <span class="pill">{category}</span>
+          {entry.hours && <span class="pill">{entry.hours}</span>}
+          {place.rating && <a class="pill" href={map}>{ratingText} · Google Maps</a>}
+          <a class="pill" href={map}>{en ? 'Open map' : 'Abrir mapa'}</a>
+        </div>
+      </div>
+    </section>
+    <p class="wrap photo-credit">
+      <a href={place.photo.source}>{place.photo.author}</a> ·
+      {place.photo.licenseUrl ? <a href={place.photo.licenseUrl}>{place.photo.license}</a> : place.photo.license}
+      · {en ? 'Resized and cropped for display' : 'Redimensionada y recortada para la página'}
+    </p>
+    <section class="section"><div class="wrap">
+      <nav aria-label={en ? 'Breadcrumb' : 'Ruta de navegación'}><a href={home}>{en ? 'Central Market' : 'Mercado Central'}</a> › <a href={index}>{en ? 'Nearby attractions' : 'Lugares cercanos'}</a></nav>
+      <h2>{en ? 'Explore the site' : 'Explore el lugar'}</h2>
+      <p>{entry.intro}</p>
+      {entry.manager && <p><strong>{en ? 'Managed by' : 'Administración'}</strong> · {entry.manager}</p>}
+      <div class="grid2">
+        <div class="card info-card">
+          <h3>{en ? 'Visitor tips' : 'Consejos de visita'}</h3>
+          <p>{entry.tip}</p>
+        </div>
+        <div class="card info-card">
+          <h3>{en ? 'Essential information' : 'Información básica'}</h3>
+          <table>
+            <tbody>
+              <tr><th scope="row">{en ? 'Address' : 'Ubicación'}</th><td>{entry.address}</td></tr>
+              <tr><th scope="row">{en ? 'Visit type' : 'Tipo de visita'}</th><td>{category}</td></tr>
+              <tr><th scope="row">{en ? 'Opening hours' : 'Horario'}</th><td>{entry.hours ?? scheduling}</td></tr>
+              <tr><th scope="row">{en ? 'Admission' : 'Entrada'}</th><td>{admission}</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div></section>
+    <section class="section journey"><div class="wrap grid2">
+      <div>
+        <h2>{en ? 'Getting there from Central Market' : 'Cómo llegar desde el Mercado Central'}</h2>
+        <div class="route">
+          <article><p>{area[1]}</p></article>
+          <article><p>{entry.address}. <a href={route}>{en ? 'Open directions from the market' : 'Abrir indicaciones desde el mercado'}</a></p></article>
+          <article><p>{entry.tip}</p></article>
+        </div>
+      </div>
+      <div>
+        <h2>{en ? 'Plan your stay' : 'Dónde alojarse'}</h2>
+        <p>{lodging}</p>
+        <h3>{en ? 'Visitor reviews' : 'Opiniones de visitantes'}</h3>
+        {place.rating && <p>{ratingText} · Google Maps · <a href={place.rating.source}>{en ? 'Snapshot via Wanderlog' : 'Referencia de Wanderlog'}</a> · {en ? 'consulted' : 'consulta'} <time datetime={place.rating.date}>{ratingDate}</time>.</p>}
+        <a class="btn" href={map}>{en ? 'See reviews on Google Maps' : 'Ver opiniones en Google Maps'}</a>
+      </div>
+    </div></section>
+    <section class="section faq"><div class="wrap">
+      <h2>{en ? 'Frequently asked questions' : 'Preguntas frecuentes'}</h2>
+      {faq.map(([question, answer]) => <details><summary>{question}</summary><p>{answer}</p></details>)}
+    </div></section>
+    <section class="section journey"><div class="wrap source-list">
+      <h2>{en ? 'Address and map' : 'Dirección y mapa'}</h2>
+      <p>{entry.address}, San José, Costa Rica</p>
+      <p><a class="btn" href={map}>{en ? 'Find this attraction on Google Maps' : 'Ubicar este lugar en Google Maps'}</a></p>
+      <p><a href={place.source}>{en ? 'Reference for this attraction' : 'Fuente de información del lugar'}</a>{place.official && <> · <a href={place.official}>{en ? 'Visitor information' : 'Información para visitantes'}</a></>}</p>
+      <h3>{en ? 'Continue exploring' : 'Siga explorando'}</h3>
+      <ul>{related.map((other) => <li><a href={localizedPath(nearbyPath + '/' + other.slug, locale)}>{other[locale].name}</a></li>)}</ul>
+      <a href={index}>{en ? 'All nearby attractions' : 'Todos los lugares cercanos'}</a>
+    </div></section>
+  </article>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
+</BaseLayout>
+<style>
+  .nearby-hero{min-height:clamp(380px,56vw,620px)}
+  .nearby-hero h1{font-size:clamp(2.55rem,7vw,5.2rem)}
+  .area{color:#f6cc71}
+  .journey{background:#efe5d1}
+  table{border-collapse:collapse;width:100%;text-align:left}
+  th,td{border-bottom:1px solid var(--line);padding:.5rem;vertical-align:top}
+  .route article p{margin:0}
+</style>

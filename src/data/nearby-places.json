@@ -1,0 +1,931 @@
+[
+  {
+    "slug": "teatro-nacional",
+    "es": {
+      "name": "Teatro Nacional de Costa Rica",
+      "address": "Avenida 2 y calle 5",
+      "intro": "Entre por el lado de la Plaza de la Cultura para ver la fachada neoclásica. El teatro abrió en 1897; en el interior, la pintura del café y el vestíbulo completan la lectura del edificio.",
+      "tip": "Distinga el recorrido diurno de una función: consulte la cartelera y los boletos del teatro.",
+      "manager": "Teatro Nacional de Costa Rica",
+      "hours": "Visitas guiadas todos los días de 9:00 a 16:00.",
+      "admission": "La tarifa de la visita guiada y la entrada a espectáculos se consultan por separado."
+    },
+    "en": {
+      "name": "National Theatre of Costa Rica",
+      "address": "Avenida 2 y calle 5",
+      "intro": "Approach from Culture Square for the neoclassical façade. The theatre opened in 1897; inside, the coffee harvest painting and foyer round out the visit.",
+      "tip": "Check tours and performance tickets separately on the theatre’s website.",
+      "manager": "National Theatre of Costa Rica",
+      "hours": "Guided tours daily from 9 am to 4 pm.",
+      "admission": "Guided tours and performances are priced separately."
+    },
+    "area": "centro",
+    "type": "venue",
+    "source": "https://www.teatronacional.go.cr/Preguntas-frecuentes",
+    "photo": {
+      "path": "/images/alrededores/teatro-nacional.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:CostaRica44_(8415726720).jpg",
+      "author": "Javier Losa",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "official": "https://www.teatronacional.go.cr/Preguntas-frecuentes",
+    "coordinates": {
+      "lat": 9.93316944,
+      "lon": -84.07696944
+    }
+  },
+  {
+    "slug": "plaza-cultura",
+    "es": {
+      "name": "Plaza de la Cultura",
+      "address": "Avenida Central y calle 5",
+      "intro": "La explanada une el paseo peatonal, el Teatro Nacional y la entrada a los museos subterráneos. Es un punto práctico para reagruparse antes de elegir museo o teatro.",
+      "tip": "Para una foto del conjunto, retroceda hacia el borde de la avenida peatonal."
+    },
+    "en": {
+      "name": "Culture Square",
+      "address": "Avenida Central y calle 5",
+      "intro": "The square links the pedestrian avenue, National Theatre and entrance to the underground museums. It is a practical meeting point before heading to a museum or the theatre.",
+      "tip": "For a wide photo, step back toward the pedestrian avenue."
+    },
+    "area": "centro",
+    "type": "park",
+    "source": "https://es.visitcostarica.com/things-to-do/culture/historical-walks/san-jose",
+    "photo": {
+      "path": "/images/alrededores/plaza-cultura.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Cultura_fuente_y_Teatro.JPG",
+      "author": "Axxis10",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "coordinates": {
+      "lat": 9.93359,
+      "lon": -84.07696
+    }
+  },
+  {
+    "slug": "museo-oro",
+    "es": {
+      "name": "Museo del Oro Precolombino",
+      "address": "Bajo la Plaza de la Cultura",
+      "intro": "Descienda desde la plaza para ver cómo se trabajaba el oro antes de la conquista. Observe primero las figuras animales y después las piezas de uso ceremonial.",
+      "tip": "Busque la entrada señalizada de Museos del Banco Central en la plaza.",
+      "manager": "Museos del Banco Central de Costa Rica",
+      "hours": "Boletería de 9:15 a 17:00; elija la fecha en el calendario.",
+      "admission": "Entrada general ₡3 500 para nacionales y ₡9 795 para extranjeros, según la boletería general."
+    },
+    "en": {
+      "name": "Pre-Columbian Gold Museum",
+      "address": "Beneath Culture Square",
+      "intro": "Go downstairs from the square to see how gold was worked before the Spanish conquest. Start with the animal figures before comparing pieces made for ceremonial use.",
+      "tip": "Look for the Banco Central Museums entrance on the square.",
+      "manager": "Central Bank of Costa Rica Museums",
+      "hours": "Ticket office hours are 9:15 am to 5 pm. Select your date in the calendar.",
+      "admission": "The general ticket office lists ₡3,500 for Costa Rican nationals and ₡9,795 for foreign visitors."
+    },
+    "area": "centro",
+    "type": "venue",
+    "source": "https://boleteria.museosdelbancocentral.org/eventperformances.asp?evt=577",
+    "photo": {
+      "path": "/images/alrededores/museo-oro.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sala_Museo_del_Oro_BCCR_CRI_07_2019_9256.jpg",
+      "author": "Mariordo (Mario Roberto Durán Ortiz)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "official": "https://boleteria.museosdelbancocentral.org/eventperformances.asp?evt=577",
+    "rating": {
+      "value": 4.7,
+      "count": 3941,
+      "date": "2026-12-08",
+      "source": "https://wanderlog.com/place/details/4142/pre-columbian-gold-museum"
+    }
+  },
+  {
+    "slug": "catedral-metropolitana",
+    "es": {
+      "name": "Catedral Metropolitana de San José",
+      "address": "Avenida 2, frente al Parque Central",
+      "intro": "Cruce desde el parque para ver el pórtico de columnas y las torres. Dentro, los vitrales y la nave se aprecian mejor cuando no hay celebraciones.",
+      "tip": "Durante misa, observe desde la plaza y reserve el interior para otro momento."
+    },
+    "en": {
+      "name": "Metropolitan Cathedral of San José",
+      "address": "Avenida 2, opposite Central Park",
+      "intro": "Cross from the park for a view of the columned portico and towers. Inside, the stained glass and nave are easiest to appreciate between services.",
+      "tip": "During Mass, view the cathedral from the square and come back later for the interior."
+    },
+    "area": "centro",
+    "type": "church",
+    "source": "https://es.visitcostarica.com/things-to-do/culture/historical-walks/san-jose",
+    "photo": {
+      "path": "/images/alrededores/catedral-metropolitana.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Metropolitan_Cathedral_in_San_Jose,_Costa_Rica.jpg",
+      "author": "Andy Rusch",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "coordinates": {
+      "lat": 9.93275,
+      "lon": -84.07878889
+    }
+  },
+  {
+    "slug": "parque-central",
+    "es": {
+      "name": "Parque Central de San José",
+      "address": "Avenidas 2 y 4, calles Central y 1",
+      "intro": "El parque reúne el templete, el teatro y la catedral en una sola parada. Recorra el perímetro para ver cómo cambian las perspectivas entre cada esquina.",
+      "tip": "Use las aceras habilitadas para ver el entorno del parque y cruce en los pasos señalizados para seguir al teatro.",
+      "manager": "Municipalidad de San José",
+      "hours": "Acceso interior cerrado durante la remodelación. Use las aceras habilitadas.",
+      "admission": "Paseo exterior por la vía pública."
+    },
+    "en": {
+      "name": "San José Central Park",
+      "address": "Avenidas 2 y 4, calles Central y 1",
+      "intro": "The bandstand, theatre and cathedral come together around this park. Walk the perimeter to see how the views change from corner to corner.",
+      "tip": "Use the open sidewalks around the park and take the marked crossings to the theatre.",
+      "manager": "Municipality of San José",
+      "hours": "The park interior is closed for renovation. Use the open sidewalks.",
+      "admission": "Street views from public sidewalks."
+    },
+    "area": "centro",
+    "type": "exterior",
+    "source": "https://es.visitcostarica.com/things-to-do/culture/historical-walks/san-jose",
+    "photo": {
+      "path": "/images/alrededores/parque-central.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Parque_Central_SJO.jpg",
+      "author": "Bogdan Migulski",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "rating": {
+      "value": 4.1,
+      "count": 20637,
+      "date": "2026-12-08",
+      "source": "https://wanderlog.com/es/place/details/90498/parque-central-de-san-jos%C3%A9"
+    },
+    "official": "https://crhoy.com/nacionales/inicia-remodelacion-del-parque-central-de-san-jose/"
+  },
+  {
+    "slug": "teatro-melico",
+    "es": {
+      "name": "Teatro Popular Melico Salazar",
+      "address": "Avenida 2 y calle Central",
+      "intro": "El antiguo Teatro Raventós abrió en 1928. La marquesina da al Parque Central y orienta la entrada para las funciones.",
+      "tip": "Si va a una función, confirme la ubicación de su asiento y la hora de ingreso en la cartelera.",
+      "manager": "Teatro Popular Melico Salazar"
+    },
+    "en": {
+      "name": "Melico Salazar Theatre",
+      "address": "Avenida 2 y calle Central",
+      "intro": "The former Raventós Theatre opened in 1928. Its marquee faces Central Park and marks the entrance for performances.",
+      "tip": "For a performance, check the seating and door times in the theatre listings.",
+      "manager": "Melico Salazar Theatre"
+    },
+    "area": "centro",
+    "type": "venue",
+    "source": "https://si.cultura.cr/es/infraestructura/teatro-popular-melico-salazar-costa-rica",
+    "photo": {
+      "path": "/images/alrededores/teatro-melico.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Teatro_Popular_Melico_Salazar_2019.jpg",
+      "author": "Rodtico21",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "official": "https://si.cultura.cr/es/infraestructura/teatro-popular-melico-salazar-costa-rica",
+    "rating": {
+      "value": 4.7,
+      "count": 3944,
+      "date": "2026-12-08",
+      "source": "https://wanderlog.com/place/details/760936/teatro-popular-melico-salazar"
+    }
+  },
+  {
+    "slug": "correos",
+    "es": {
+      "name": "Edificio de Correos y Telégrafos",
+      "address": "Calle 2, avenidas 1 y 3",
+      "intro": "El inmueble histórico de Correos conserva una fachada ornamentada. Vea los detalles desde la acera opuesta antes de acercarse al pórtico.",
+      "tip": "Si va a despachar correspondencia, consulte los servicios de la sucursal antes de hacer fila.",
+      "manager": "Correos de Costa Rica"
+    },
+    "en": {
+      "name": "Central Post Office",
+      "address": "Calle 2, avenidas 1 y 3",
+      "intro": "The historic post office retains its ornate façade. View the details from the opposite sidewalk before approaching the entrance.",
+      "tip": "If posting mail, check the branch’s services before joining the queue.",
+      "manager": "Correos de Costa Rica"
+    },
+    "area": "centro",
+    "type": "venue",
+    "source": "https://correos.go.cr/",
+    "photo": {
+      "path": "/images/alrededores/correos.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Edificio_Central_de_Correos_y_Tel%C3%A9grafos_de_Correos_de_Costa_Rica.jpg",
+      "author": "Correos de Costa Rica Museo Filatélico, foto intervenida digitalmente por departamento de Diseño gráfico",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+    },
+    "official": "https://correos.go.cr/",
+    "coordinates": {
+      "lat": 9.93539722,
+      "lon": -84.07998611
+    }
+  },
+  {
+    "slug": "steinvorth",
+    "es": {
+      "name": "Edificio Steinvorth",
+      "address": "Avenida Central y calle 1",
+      "intro": "En la esquina peatonal, el Edificio Steinvorth muestra el pasado comercial de San José. Mire hacia arriba para distinguir las ventanas y la ornamentación sobre los locales.",
+      "tip": "Fotografíe ambas caras del edificio desde el espacio peatonal."
+    },
+    "en": {
+      "name": "Steinvorth Building",
+      "address": "Avenida Central y calle 1",
+      "intro": "On the pedestrian corner, the Steinvorth Building reflects San José’s commercial past. Look above the storefronts to pick out its windows and ornamentation.",
+      "tip": "Photograph both sides of the building from the pedestrian area."
+    },
+    "area": "centro",
+    "type": "exterior",
+    "source": "https://es.visitcostarica.com/things-to-do/culture/historical-walks/san-jose",
+    "photo": {
+      "path": "/images/alrededores/steinvorth.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Steinvorthsjo.jpg",
+      "author": "Alejandro Á. Taborda (Aleat88)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "coordinates": {
+      "lat": 9.93416667,
+      "lon": -84.07833333
+    }
+  },
+  {
+    "slug": "iglesia-merced",
+    "es": {
+      "name": "Iglesia de La Merced",
+      "address": "Avenida 4 y calle 12",
+      "intro": "La torre neogótica de La Merced se ve desde el Parque Braulio Carrillo. Acérquese por la avenida 4 para combinar la fachada con las copas de los árboles.",
+      "tip": "El parque es un buen punto para encuadrar la torre completa sin retroceder hacia el tránsito."
+    },
+    "en": {
+      "name": "La Merced Church",
+      "address": "Avenida 4 y calle 12",
+      "intro": "La Merced’s Gothic Revival tower is visible from Braulio Carrillo Park. Approach along Avenida 4 to frame the façade above the trees.",
+      "tip": "Use the park to frame the entire tower without stepping back into traffic."
+    },
+    "area": "oeste",
+    "type": "church",
+    "source": "https://es.visitcostarica.com/things-to-do/culture/historical-walks/san-jose",
+    "photo": {
+      "path": "/images/alrededores/iglesia-merced.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Iglesia_la_Merced,_San_Jos%C3%A9,_Costa_Rica.jpg",
+      "author": "Pequeño mar",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "slug": "parque-braulio-carrillo",
+    "es": {
+      "name": "Parque Braulio Carrillo",
+      "address": "Avenidas 2 y 4, frente a La Merced",
+      "intro": "El parque se conoce como Parque de la Merced por la iglesia vecina. Haga una pausa al volver al Mercado Central por el oeste del casco urbano.",
+      "tip": "Para el regreso al mercado, vuelva hacia el este y busque la entrada sobre Avenida Central.",
+      "manager": "Municipalidad de San José"
+    },
+    "en": {
+      "name": "Braulio Carrillo Park",
+      "address": "Avenidas 2 y 4, opposite La Merced",
+      "intro": "The park is also called Parque de la Merced after the neighboring church. Pause here on the return to Central Market through the western part of downtown.",
+      "tip": "For the return to the market, head east to the Avenida Central entrance.",
+      "manager": "Municipality of San José"
+    },
+    "area": "oeste",
+    "type": "park",
+    "source": "https://www.msj.go.cr/docu/ActasMunicipales/Corporaci%C3%B3n%202020%20-%202024/Sesiones%20Ordinarias/Sesi%C3%B3n%20Ordinaria%20049%20del%2013%20de%20abril%20de%202021.pdf",
+    "photo": {
+      "path": "/images/alrededores/parque-braulio-carrillo.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Merced,_San_Jos%C3%A9,_Costa_Rica.jpg",
+      "author": "Rodtico21",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "official": "https://www.msj.go.cr/docu/ActasMunicipales/Corporaci%C3%B3n%202020%20-%202024/Sesiones%20Ordinarias/Sesi%C3%B3n%20Ordinaria%20049%20del%2013%20de%20abril%20de%202021.pdf"
+  },
+  {
+    "slug": "museo-nacional",
+    "es": {
+      "name": "Museo Nacional de Costa Rica",
+      "address": "Cuesta de Moras, frente a la Plaza de la Democracia",
+      "intro": "El antiguo Cuartel Bellavista alberga objetos de arqueología e historia costarricense. Empiece por el edificio y sus patios antes de recorrer las salas.",
+      "tip": "Deje tiempo para la subida desde la plaza y use la entrada para visitantes indicada por el museo.",
+      "manager": "Museo Nacional de Costa Rica",
+      "hours": "Martes a sábado de 8:30 a 16:30; domingo de 9:00 a 16:30.",
+      "admission": "Tarifa regular 2026 de ₡2 500 para adultos nacionales y US$11 para visitantes extranjeros."
+    },
+    "en": {
+      "name": "National Museum of Costa Rica",
+      "address": "opposite Democracy Square",
+      "intro": "The former Bellavista military barracks house Costa Rican archaeology and history collections. Start with the building and courtyards before visiting the galleries.",
+      "tip": "Allow time for the uphill approach from the square and use the marked visitor entrance.",
+      "manager": "National Museum of Costa Rica",
+      "hours": "Tuesday to Saturday 8:30 am to 4:30 pm; Sunday 9 am to 4:30 pm.",
+      "admission": "2026 regular admission is ₡2,500 for Costa Rican adults and US$11 for foreign visitors."
+    },
+    "area": "este",
+    "type": "venue",
+    "source": "https://www.museocostarica.go.cr/visitar/",
+    "photo": {
+      "path": "/images/alrededores/museo-nacional.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Fachada_del_Museo_Nacional_de_Costa_Rica.JPG",
+      "author": "Fespinozalemistre",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "official": "https://www.museocostarica.go.cr/visitar/",
+    "rating": {
+      "value": 4.7,
+      "count": 8805,
+      "date": "2026-12-08",
+      "source": "https://wanderlog.com/place/details/4144/national-museum-of-costa-rica"
+    }
+  },
+  {
+    "slug": "museo-jade",
+    "es": {
+      "name": "Museo del Jade",
+      "address": "Avenida Central y calle 13",
+      "intro": "El volumen del edificio evoca una pieza de jade. En las salas, alterne entre los adornos de piedra pulida y las piezas de cerámica precolombina.",
+      "tip": "Para una visita corta, elija las salas que más le interesan antes de subir a los otros niveles.",
+      "manager": "Instituto Nacional de Seguros",
+      "hours": "Todos los días de 8:00 a 17:00. Consulte cierres por feriados.",
+      "admission": "Tarifa general 2026 de ₡3 000 para nacionales y US$16 para extranjeros; lleve identificación."
+    },
+    "en": {
+      "name": "Jade Museum",
+      "address": "Avenida Central y calle 13",
+      "intro": "The building’s form recalls a block of jade. Inside, alternate between polished stone ornaments and pre-Columbian ceramics.",
+      "tip": "On a short visit, pick the galleries that most interest you before heading to other floors.",
+      "manager": "National Insurance Institute (INS)",
+      "hours": "Daily from 8 am to 5 pm. Check for holiday closures.",
+      "admission": "2026 general admission is ₡3,000 for Costa Rican nationals and US$16 for foreign visitors. Bring identification."
+    },
+    "area": "este",
+    "type": "venue",
+    "source": "https://museodeljade.grupoins.com/informacion/",
+    "photo": {
+      "path": "/images/alrededores/museo-jade.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Interior_Jade_Museum_INS_CRI_01_2020_4271.jpg",
+      "author": "Mariordo (Mario Roberto Durán Ortiz)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "official": "https://museodeljade.grupoins.com/informacion/",
+    "rating": {
+      "value": 4.7,
+      "count": 3905,
+      "date": "2026-12-08",
+      "source": "https://wanderlog.com/es/place/details/4141/museo-del-jade"
+    }
+  },
+  {
+    "slug": "plaza-democracia",
+    "es": {
+      "name": "Plaza de la Democracia",
+      "address": "Avenida Central, Cuesta de Moras",
+      "intro": "La explanada escalonada conecta el Museo del Jade y el antiguo Cuartel Bellavista. Sus niveles permiten ver el museo desde varios ángulos.",
+      "tip": "Si prefiere evitar gradas, consulte el acceso de su museo antes de atravesar la explanada."
+    },
+    "en": {
+      "name": "Democracy Square",
+      "address": "Avenida Central, Cuesta de Moras",
+      "intro": "The stepped public square connects the Jade Museum and the former Bellavista barracks. Its levels give several views of the museum building.",
+      "tip": "If you prefer to avoid steps, check your museum’s entrance before crossing the square."
+    },
+    "area": "este",
+    "type": "park",
+    "source": "https://es.visitcostarica.com/things-to-do/culture/historical-walks/san-jose",
+    "photo": {
+      "path": "/images/alrededores/plaza-democracia.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:General_view_Plaza_de_la_Democracia_Museo_Nacional_CRI_01_2020_4465.jpg",
+      "author": "Mariordo (Mario Roberto Durán Ortiz)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "coordinates": {
+      "lat": 9.93278,
+      "lon": -84.07218
+    }
+  },
+  {
+    "slug": "iglesia-soledad",
+    "es": {
+      "name": "Iglesia de la Soledad",
+      "address": "Calle 9, entre avenidas 4 y 6",
+      "intro": "La fachada de La Soledad se abre hacia la plazoleta del Paseo de los Estudiantes. Mire las torres y el acceso desde el espacio peatonal.",
+      "tip": "Combine el exterior con un paseo por calle 9 y respete el silencio durante las celebraciones."
+    },
+    "en": {
+      "name": "La Soledad Church",
+      "address": "Calle 9, between Avenida 4 and Avenida 6",
+      "intro": "La Soledad’s façade opens onto the square at Paseo de los Estudiantes. Look at the towers and entrance from the pedestrian space.",
+      "tip": "Pair the exterior with a walk along Calle 9 and keep quiet during services."
+    },
+    "area": "este",
+    "type": "church",
+    "source": "https://es.visitcostarica.com/things-to-do/culture/historical-walks/san-jose",
+    "photo": {
+      "path": "/images/alrededores/iglesia-soledad.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Soledad._San_Jos%C3%A9._Costa_Rica.JPG",
+      "author": "Rodtico21",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "slug": "colegio-senoritas",
+    "es": {
+      "name": "Colegio Superior de Señoritas",
+      "address": "Calle 3, entre avenidas 4 y 6",
+      "intro": "La fachada del colegio permite incluir un capítulo de la historia de la educación femenina en el paseo del centro. Compare su frente con el entorno de la avenida 4.",
+      "tip": "Observe desde la acera pública y mantenga despejado el acceso escolar."
+    },
+    "en": {
+      "name": "Colegio Superior de Señoritas",
+      "address": "Calle 3, between Avenida 4 and Avenida 6",
+      "intro": "The school façade adds a chapter of women’s education to a downtown walk. Compare its frontage with the surrounding buildings on Avenida 4.",
+      "tip": "View from the public sidewalk and keep the school entrance clear."
+    },
+    "area": "este",
+    "type": "exterior",
+    "source": "https://es.visitcostarica.com/things-to-do/culture/historical-walks/san-jose",
+    "photo": {
+      "path": "/images/alrededores/colegio-senoritas.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Colegio_de_Se%C3%B1oritas.png",
+      "author": "Asamblea Legislativa de la República de Costa Rica",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+  },
+  {
+    "slug": "parque-nacional",
+    "es": {
+      "name": "Parque Nacional de San José",
+      "address": "Avenidas 1 y 3, calles 15 y 19",
+      "intro": "El Monumento Nacional es la referencia principal del parque. Dé una vuelta para ver las figuras desde distintos lados y siga hacia la Biblioteca Nacional.",
+      "tip": "Este Parque Nacional está en el centro de la ciudad; use el enlace del parque urbano para orientarse."
+    },
+    "en": {
+      "name": "San José National Park",
+      "address": "Avenidas 1 y 3, calles 15 y 19",
+      "intro": "The National Monument is the park’s main landmark. Circle it to see the figures from different sides, then carry on toward the National Library.",
+      "tip": "This National Park is downtown; use the urban park’s map link for directions."
+    },
+    "area": "amon",
+    "type": "park",
+    "source": "https://es.visitcostarica.com/things-to-do/culture/historical-walks/san-jose",
+    "photo": {
+      "path": "/images/alrededores/parque-nacional.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Monumento_Nacional_de_Costa_Rica_SJO_01_2020_4050.jpg",
+      "author": "Mariordo (Mario Roberto Durán Ortiz)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "slug": "parque-espana",
+    "es": {
+      "name": "Parque España",
+      "address": "Avenidas 3 y 7, junto a Casa Amarilla",
+      "intro": "Los árboles del Parque España ofrecen sombra entre el Edificio Metálico y la Cancillería. Recórralo despacio para alternar las vistas del follaje y los edificios.",
+      "tip": "Busque el borde hacia Casa Amarilla para ver el contraste entre la vegetación y la fachada."
+    },
+    "en": {
+      "name": "España Park",
+      "address": "Avenidas 3 y 7, beside Casa Amarilla",
+      "intro": "España Park’s trees offer shade between the Metal Building and the foreign ministry. Take a slow walk to alternate leafy views with those of the neighboring buildings.",
+      "tip": "Use the edge near Casa Amarilla to frame the greenery against its façade."
+    },
+    "area": "amon",
+    "type": "park",
+    "source": "https://es.visitcostarica.com/things-to-do/culture/historical-walks/san-jose",
+    "photo": {
+      "path": "/images/alrededores/parque-espana.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Parque_Espa%C3%B1a_San_Jos%C3%A9.jpg",
+      "author": "Haakon S. Krohn",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "coordinates": {
+      "lat": 9.93595,
+      "lon": -84.073694
+    }
+  },
+  {
+    "slug": "parque-morazan",
+    "es": {
+      "name": "Parque Morazán",
+      "address": "Avenida 3, entre calles 5 y 9",
+      "intro": "El Templo de la Música marca el centro del parque. Recorra su perímetro para ver la cúpula sobre las columnas y luego siga hacia el Parque España.",
+      "tip": "Para una foto simétrica del templete, sitúese al pie de su eje de acceso."
+    },
+    "en": {
+      "name": "Morazán Park",
+      "address": "Avenida 3, entre calles 5 y 9",
+      "intro": "The Temple of Music anchors the park. Walk around it for views of the dome above the columns before continuing to España Park.",
+      "tip": "For a symmetrical photo of the pavilion, line up with its approach."
+    },
+    "area": "amon",
+    "type": "park",
+    "source": "https://es.visitcostarica.com/things-to-do/culture/historical-walks/san-jose",
+    "photo": {
+      "path": "/images/alrededores/parque-morazan.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Parque_Moraz%C3%A1n-IMG_0659.JPG",
+      "author": "C T Johansson",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  {
+    "slug": "edificio-metalico",
+    "es": {
+      "name": "Edificio Metálico",
+      "address": "Avenida 5 y calle 9",
+      "intro": "Las piezas metálicas del edificio se fabricaron en Bélgica y se armaron en San José. Mire las uniones y el ritmo de las ventanas desde el lado del Parque España.",
+      "tip": "El edificio tiene uso escolar; el recorrido se hace desde la vía pública."
+    },
+    "en": {
+      "name": "Metal Building",
+      "address": "Avenida 5 y calle 9",
+      "intro": "The building’s metal components were made in Belgium and assembled in San José. Look for the joints and repeated windows from the España Park side.",
+      "tip": "The building is used as a school; view it from the public street."
+    },
+    "area": "amon",
+    "type": "exterior",
+    "source": "https://es.visitcostarica.com/things-to-do/culture/historical-walks/san-jose",
+    "photo": {
+      "path": "/images/alrededores/edificio-metalico.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Edificio_Metalico._Escuela_Buenaventura_Corrales._San_Jose._Costa_Rica.JPG",
+      "author": "Rodtico21",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "coordinates": {
+      "lat": 9.93611111,
+      "lon": -84.07444444
+    }
+  },
+  {
+    "slug": "casa-amarilla",
+    "es": {
+      "name": "Casa Amarilla",
+      "address": "Avenida 7 y calle 11",
+      "intro": "La sede de la Cancillería destaca por su color amarillo junto al Parque España. Desde el espacio público se aprecian el pórtico y la relación entre edificio y jardín.",
+      "tip": "Plantee una parada exterior y continúe hacia el Centro Nacional de la Cultura.",
+      "manager": "Ministerio de Relaciones Exteriores y Culto"
+    },
+    "en": {
+      "name": "Casa Amarilla",
+      "address": "Avenida 7 y calle 11",
+      "intro": "The foreign ministry’s yellow headquarters stands beside España Park. From public space, look for the portico and the way the façade relates to the garden.",
+      "tip": "Plan an exterior stop and continue toward the National Cultural Center.",
+      "manager": "Ministry of Foreign Affairs and Worship"
+    },
+    "area": "amon",
+    "type": "exterior",
+    "source": "https://www.rree.go.cr/",
+    "photo": {
+      "path": "/images/alrededores/casa-amarilla.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Cas_Amari_SJ_CR1.JPG",
+      "author": "Rodtico21",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "official": "https://www.rree.go.cr/"
+  },
+  {
+    "slug": "museo-arte-diseno",
+    "es": {
+      "name": "Museo de Arte y Diseño Contemporáneo",
+      "address": "CENAC, avenida 3 y calle 15",
+      "intro": "El museo ocupa parte de la antigua Fábrica Nacional de Licores. Compare la escala industrial del recinto con las exposiciones de arte y diseño contemporáneos.",
+      "tip": "Consulte las muestras en cartelera y entre por el acceso señalizado del CENAC.",
+      "manager": "Museo de Arte y Diseño Contemporáneo",
+      "hours": "Salas de martes a sábado, de 10:00 a 16:50.",
+      "admission": "Entrada gratuita."
+    },
+    "en": {
+      "name": "Museum of Contemporary Art and Design",
+      "address": "CENAC, avenida 3 y calle 15",
+      "intro": "The museum occupies part of the former National Liquor Factory. Compare the industrial scale of the setting with its contemporary art and design exhibitions.",
+      "tip": "Check the current exhibitions and use the marked CENAC entrance.",
+      "manager": "Museum of Contemporary Art and Design",
+      "hours": "Galleries open Tuesday to Saturday, 10 am to 4:50 pm.",
+      "admission": "Free admission."
+    },
+    "area": "amon",
+    "type": "venue",
+    "source": "https://www.madc.cr/es/visitenos",
+    "photo": {
+      "path": "/images/alrededores/museo-arte-diseno.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Antigua_Fabrica_Nacional_de_Licores_CRI_06_2023_4180.jpg",
+      "author": "Mariordo (Mario Roberto Durán Ortiz)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "official": "https://www.madc.cr/es/visitenos",
+    "coordinates": {
+      "lat": 9.9355,
+      "lon": -84.07201944
+    }
+  },
+  {
+    "slug": "estacion-atlantico",
+    "es": {
+      "name": "Estación del Ferrocarril al Atlántico",
+      "address": "Avenida 3 y calle 21",
+      "intro": "La Estación al Atlántico recuerda la conexión ferroviaria entre la capital y el Caribe. Vea la fachada desde la calle y use los accesos autorizados si va a tomar el tren.",
+      "tip": "Para viajar, busque el itinerario de INCOFER de la línea y el día concretos.",
+      "manager": "Instituto Costarricense de Ferrocarriles (INCOFER)"
+    },
+    "en": {
+      "name": "Atlantic Railway Station",
+      "address": "Avenida 3 y calle 21",
+      "intro": "Atlantic Railway Station recalls the rail link between the capital and the Caribbean. View the façade from the street and use authorized entrances if taking the train.",
+      "tip": "If traveling, check INCOFER’s timetable for your particular line and day.",
+      "manager": "Costa Rican Railway Institute (INCOFER)"
+    },
+    "area": "este",
+    "type": "venue",
+    "source": "https://www.incofer.go.cr/",
+    "photo": {
+      "path": "/images/alrededores/estacion-atlantico.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_al_Atlantico.JPG",
+      "author": "Axxis10",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "official": "https://www.incofer.go.cr/",
+    "coordinates": {
+      "lat": 9.9347,
+      "lon": -84.0688
+    }
+  },
+  {
+    "slug": "biblioteca-nacional",
+    "es": {
+      "name": "Biblioteca Nacional Miguel Obregón Lizano",
+      "address": "Avenida 3, junto al Parque Nacional",
+      "intro": "La biblioteca conserva publicaciones costarricenses y sirve como punto de consulta. Desde el parque se aprecia su frente antes de decidir si entrar a consultar el catálogo.",
+      "tip": "Si busca una obra concreta, consulte antes las reglas de la sala y el catálogo del SINABI.",
+      "manager": "Sistema Nacional de Bibliotecas"
+    },
+    "en": {
+      "name": "Miguel Obregón Lizano National Library",
+      "address": "Avenida 3, beside National Park",
+      "intro": "The library preserves Costa Rican publications and provides a place to consult them. View its frontage from the park before deciding whether to go in and use the catalog.",
+      "tip": "If looking for a particular work, check reading-room rules and the SINABI catalog first.",
+      "manager": "National Library System"
+    },
+    "area": "amon",
+    "type": "venue",
+    "source": "https://www.sinabi.go.cr/",
+    "photo": {
+      "path": "/images/alrededores/biblioteca-nacional.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bibliotecanacional5fb.jpg",
+      "author": "http://www.nacion.com/archivo/Nuevo-secretos-arquitectura-San-Jose_0_1366663360.html",
+      "license": "Public domain"
+    },
+    "official": "https://www.sinabi.go.cr/"
+  },
+  {
+    "slug": "museo-ninos",
+    "es": {
+      "name": "Museo de los Niños",
+      "address": "Calle 4 y avenida 9",
+      "intro": "Desde la cuesta se ve la antigua penitenciaría convertida en museo infantil. Dentro, el recorrido se organiza alrededor de actividades interactivas, con espacio para elegir según las edades.",
+      "tip": "Deje tiempo para la subida y consulte por separado las actividades especiales.",
+      "manager": "Centro Costarricense de Ciencia y Cultura",
+      "hours": "Martes a viernes de 8:30 a 16:30; sábados y domingos de 9:00 a 17:00. Lunes cerrado.",
+      "admission": "La boletería publica ₡2 500 para niños mayores de seis meses y ₡3 000 para mayores de 15 años."
+    },
+    "en": {
+      "name": "Children’s Museum",
+      "address": "Calle 4 y avenida 9",
+      "intro": "The uphill approach reveals the former penitentiary turned children’s museum. Inside, interactive activities let families choose what suits their children’s ages.",
+      "tip": "Allow time for the climb and check special activities separately.",
+      "manager": "Costa Rican Center for Science and Culture",
+      "hours": "Tuesday to Friday 8:30 am to 4:30 pm; Saturday and Sunday 9 am to 5 pm. Closed Mondays.",
+      "admission": "The ticket office lists ₡2,500 for children over six months and ₡3,000 for visitors over 15."
+    },
+    "area": "norte",
+    "type": "venue",
+    "source": "https://museocr.org/ninos/tu-visita/",
+    "photo": {
+      "path": "/images/alrededores/museo-ninos.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Museo_de_los_Ni%C3%B1os,_San_Jos%C3%A9,_Costa_Rica.JPG",
+      "author": "Antonio.solera",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "official": "https://museocr.org/ninos/tu-visita/"
+  },
+  {
+    "slug": "la-sabana",
+    "es": {
+      "name": "Parque Metropolitano La Sabana",
+      "address": "Sabana, distrito Mata Redonda",
+      "intro": "El antiguo campo de aviación hoy reúne senderos, zonas deportivas y espacios abiertos. Entre por el acceso que quede más cerca de la actividad que planea.",
+      "tip": "Si combina el parque con el Museo de Arte Costarricense, empiece por el extremo oriental.",
+      "manager": "Instituto Costarricense del Deporte y la Recreación (ICODER)"
+    },
+    "en": {
+      "name": "La Sabana Metropolitan Park",
+      "address": "Sabana, distrito Mata Redonda",
+      "intro": "The former airfield now contains paths, sports grounds and open spaces. Choose the entrance closest to your planned activity.",
+      "tip": "If combining the park and Museum of Costa Rican Art, start on the east side.",
+      "manager": "Costa Rican Institute of Sport and Recreation (ICODER)"
+    },
+    "area": "sabana",
+    "type": "park",
+    "source": "https://es.wikipedia.org/wiki/Parque_metropolitano_La_Sabana",
+    "photo": {
+      "path": "/images/alrededores/la-sabana.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Sabana-Costa_Rica.jpg",
+      "author": "Bogdan Migulski",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "coordinates": {
+      "lat": 9.93457778,
+      "lon": -84.10261944
+    },
+    "official": "https://www.icoder.go.cr/"
+  },
+  {
+    "slug": "museo-arte-costarricense",
+    "es": {
+      "name": "Museo de Arte Costarricense",
+      "address": "Extremo oriental de La Sabana",
+      "intro": "El museo aprovecha la antigua terminal aérea. Compare las salas de arte costarricense con la arquitectura de la terminal y deje tiempo para el Salón Dorado.",
+      "tip": "Al salir, prolongue el paseo por el extremo oriental del parque en lugar de cruzarlo entero.",
+      "manager": "Museo de Arte Costarricense",
+      "hours": "Martes a domingo, de 9:00 a 16:00.",
+      "admission": "Entrada gratuita."
+    },
+    "en": {
+      "name": "Museum of Costa Rican Art",
+      "address": "East end of La Sabana",
+      "intro": "The museum occupies the former airport terminal. Compare the Costa Rican art galleries with the terminal’s architecture and allow time for the Golden Room.",
+      "tip": "On leaving, continue around the park’s eastern side if you have time for a short walk.",
+      "manager": "Museum of Costa Rican Art",
+      "hours": "Tuesday to Sunday, 9 am to 4 pm.",
+      "admission": "Free admission."
+    },
+    "area": "sabana",
+    "type": "venue",
+    "source": "https://www.mac.go.cr/es/visita/boleteria",
+    "photo": {
+      "path": "/images/alrededores/museo-arte-costarricense.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Museo_de_Arte_Costarricense.jpg",
+      "author": "Rodtico21",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "official": "https://www.mac.go.cr/es/visita/boleteria",
+    "coordinates": {
+      "lat": 9.935389,
+      "lon": -84.099055
+    }
+  },
+  {
+    "slug": "estadio-nacional",
+    "es": {
+      "name": "Estadio Nacional de Costa Rica",
+      "address": "Sector noroeste de La Sabana",
+      "intro": "El estadio se reconoce por los grandes arcos de la cubierta. Desde La Sabana se puede encuadrar la estructura completa antes de acercarse a las puertas.",
+      "tip": "En día de partido o concierto, siga la puerta indicada en su boleto y acuerde dónde reunirse al salir."
+    },
+    "en": {
+      "name": "National Stadium of Costa Rica",
+      "address": "Northwest La Sabana",
+      "intro": "The stadium is recognizable by the large arches of its roof. Frame the entire structure from La Sabana before approaching the gates.",
+      "tip": "On a match or concert day, follow the gate on your ticket and arrange a meeting point for afterward."
+    },
+    "area": "sabana",
+    "type": "venue",
+    "source": "https://commons.wikimedia.org/wiki/File:Estadio_Nacional_de_Costa_Rica,_2011.jpg",
+    "photo": {
+      "path": "/images/alrededores/estadio-nacional.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Estadio_Nacional_de_Costa_Rica,_2011.jpg",
+      "author": "MadriCR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "slug": "museo-ciencias-naturales",
+    "es": {
+      "name": "Museo de Ciencias Naturales La Salle",
+      "address": "Sabana Sur, Mata Redonda",
+      "intro": "La colección de La Salle permite comparar animales, fósiles y minerales en una misma visita. Las vitrinas funcionan bien para un paseo con escolares.",
+      "tip": "Para combinarlo con La Sabana, deje margen para rodear el parque hasta el acceso de Sabana Sur."
+    },
+    "en": {
+      "name": "La Salle Natural Sciences Museum",
+      "address": "Sabana Sur, Mata Redonda",
+      "intro": "La Salle’s collection brings animals, fossils and minerals into one visit. The display cases make it a good stop with school-age children.",
+      "tip": "To pair it with La Sabana, allow time to get around the park to the Sabana Sur approach."
+    },
+    "area": "sabana",
+    "type": "venue",
+    "source": "https://si.cultura.cr/es/infraestructura/museo-de-ciencias-naturales-la-salle",
+    "photo": {
+      "path": "/images/alrededores/museo-ciencias-naturales.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ursus_americanus._Museo_La_Salle._Costa_Rica.jpg",
+      "author": "Rodtico21",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "official": "https://si.cultura.cr/es/infraestructura/museo-de-ciencias-naturales-la-salle"
+  },
+  {
+    "slug": "cementerio-general",
+    "es": {
+      "name": "Cementerio General de San José",
+      "address": "Avenida 10, sector oeste",
+      "intro": "Las esculturas y mausoleos muestran distintos estilos de arte funerario. Recorra las calles internas con calma y deje paso a las familias.",
+      "tip": "Respete las ceremonias y pregunte por las normas de fotografía antes de acercarse a las tumbas."
+    },
+    "en": {
+      "name": "San José General Cemetery",
+      "address": "Avenida 10, west side",
+      "intro": "Sculptures and mausoleums display different styles of funerary art. Walk the internal lanes slowly and give families space.",
+      "tip": "Respect ceremonies and ask about photography rules before approaching graves."
+    },
+    "area": "oeste",
+    "type": "exterior",
+    "source": "https://commons.wikimedia.org/wiki/File:Casa_Field._Cementerio_Gen._San_Jose_CR.jpg",
+    "photo": {
+      "path": "/images/alrededores/cementerio-general.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Casa_Field._Cementerio_Gen._San_Jose_CR.jpg",
+      "author": "Antonio Solera",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "slug": "parque-paz",
+    "es": {
+      "name": "Parque de la Paz",
+      "address": "San Sebastián, al sur del centro",
+      "intro": "Los espacios abiertos y las instalaciones deportivas hacen de este parque una salida distinta del circuito de museos. Elija la zona del parque antes de iniciar el traslado.",
+      "tip": "Para caminar en el parque, empiece por los senderos cercanos al acceso que usará al regresar."
+    },
+    "en": {
+      "name": "Peace Park",
+      "address": "south of downtown",
+      "intro": "Open spaces and sports facilities make this park a different outing from the museum circuit. Choose the area you want to visit before traveling.",
+      "tip": "For a walk, start with the paths near the entrance you will use on the way back."
+    },
+    "area": "sur",
+    "type": "park",
+    "source": "https://commons.wikimedia.org/wiki/File:Lagunas_del_Parque_de_la_Paz.jpg",
+    "photo": {
+      "path": "/images/alrededores/parque-paz.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Lagunas_del_Parque_de_la_Paz.jpg",
+      "author": "Emabcr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "slug": "gran-hotel",
+    "es": {
+      "name": "Gran Hotel Costa Rica",
+      "address": "Avenida 2 y calle 3, Plaza Juan Mora Fernández",
+      "intro": "El Gran Hotel enmarca la plaza frente al Teatro Nacional. Desde el espacio público, mire cómo el hotel y la fachada del teatro forman dos frentes enfrentados del mismo paseo.",
+      "tip": "Para fotografiar la esquina del hotel y su relación con la plaza, colóquese hacia el borde del teatro."
+    },
+    "en": {
+      "name": "Gran Hotel Costa Rica",
+      "address": "Avenida 2 and Calle 3, Plaza Juan Mora Fernández",
+      "intro": "The Gran Hotel frames the square opposite the National Theatre. From public space, see how the hotel and the theatre façade face each other across the same pedestrian area.",
+      "tip": "To photograph the hotel corner in context, take a position near the theatre side of the square."
+    },
+    "area": "centro",
+    "type": "exterior",
+    "source": "https://es.visitcostarica.com/things-to-do/culture/historical-walks/san-jose",
+    "photo": {
+      "path": "/images/alrededores/gran-hotel.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:GranHotelCostaRica.JPG",
+      "author": "User: (WT-shared) Shoestring at wts wikivoyage",
+      "license": "Public domain"
+    }
+  }
+]

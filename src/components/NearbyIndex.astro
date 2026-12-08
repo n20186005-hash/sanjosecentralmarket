@@ -1,0 +1,43 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { areas, nearbyPath, nearbyTitle, places } from '../data/nearby';
+import { localizedPath, type Locale } from '../i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const english = locale === 'en';
+const description = english
+  ? 'Plan a walk from Central Market to San José’s museums, parks, historic buildings and other markets. Find photos, visitor tips and a map for each stop.'
+  : 'Planifique un paseo desde el Mercado Central por museos, parques, edificios históricos y otros mercados de San José. Vea fotos, consejos y un mapa por parada.';
+const groups = Object.entries(areas).filter(([key]) => places.some((place) => place.area === key));
+---
+<BaseLayout title={nearbyTitle[locale]} description={description} locale={locale} path={nearbyPath}>
+  <div class="wrap legal-page">
+    <p><a href={localizedPath('', locale)}>{english ? 'Back to Central Market' : 'Volver al Mercado Central'}</a></p>
+    <h1>{nearbyTitle[locale]}</h1>
+    <p>{description}</p>
+    <nav class="pill-row" aria-label={english ? 'Explore by area' : 'Explore por zona'}>
+      {groups.map(([key, group]) => <a class="btn" href={'#' + key}>{group[locale][0]}</a>)}
+    </nav>
+    {groups.map(([key, group]) => (
+      <section class="section" id={key}>
+        <h2>{group[locale][0]}</h2>
+        <p>{group[locale][1]}</p>
+        <div class="grid3">
+          {places.filter((place) => place.area === key).map((place) => (
+            <a class="card nearby-card" href={localizedPath(nearbyPath + '/' + place.slug, locale)}>
+              <img src={place.photo.path} alt="" width="480" height="300" loading="lazy" />
+              <h3>{place[locale].name}</h3>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</BaseLayout>
+<style>
+  .nearby-card{overflow:hidden;text-decoration:none}
+  .nearby-card img{width:100%;height:auto;aspect-ratio:8/5;object-fit:cover}
+  .nearby-card h3{padding:0 1rem;font:700 1.35rem Georgia,serif}
+  .nearby-card:hover h3,.nearby-card:focus-visible h3{text-decoration:underline}
+</style>

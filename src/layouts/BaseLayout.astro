@@ -7,6 +7,8 @@ interface Props {
   locale?: Locale;
   path?: string; // base path without locale prefix and without trailing slash ('' = home)
   image?: string;
+  imageAlt?: string;
+  modified?: string;
   noindex?: boolean;
 }
 const {
@@ -15,6 +17,8 @@ const {
   locale = 'es',
   path = '',
   image = '/images/mercado-central-san-jose-fachada.jpg',
+  imageAlt,
+  modified = '2026-10-23',
   noindex = false
 } = Astro.props;
 const site = Astro.site;
@@ -23,7 +27,7 @@ const canonical = site ? new URL(localizedPath(path, locale), site).toString() :
 const ogImage = site ? new URL(image, site).toString() : undefined;
 const logoUrl = site ? new URL('/icons/logo.svg', site).toString() : undefined;
 const alternates = site && !noindex ? hreflangAlternates(path, site) : [];
-const ogImageAlt = locale === 'en' ? 'Central Market of San José – San José, Costa Rica' : 'Mercado Central de San José – San José, Costa Rica';
+const ogImageAlt = imageAlt ?? (locale === 'en' ? 'Central Market of San José – San José, Costa Rica' : 'Mercado Central de San José – San José, Costa Rica');
 
 const navHref = (anchor: string) => (path === '' ? '#' + anchor : localizedPath('', locale) + '#' + anchor);
 const otherLocale: Locale = locale === 'es' ? 'en' : 'es';
@@ -37,7 +41,7 @@ const orgSchema = site ? {
   ]
 } : null;
 const webPageSchema = site && canonical ? {
-  '@context': 'https://schema.org', '@type': 'WebPage', '@id': canonical + '#webpage', url: canonical, name: title, description, inLanguage: U.htmlLang, isPartOf: { '@id': site.toString() + '#website' }, dateModified: '2026-10-23'
+  '@context': 'https://schema.org', '@type': 'WebPage', '@id': canonical + '#webpage', url: canonical, name: title, description, inLanguage: U.htmlLang, isPartOf: { '@id': site.toString() + '#website' }, dateModified: modified
 } : null;
 ---
 <!doctype html>
@@ -74,6 +78,7 @@ const webPageSchema = site && canonical ? {
     <a class="brand" href={localizedPath('', locale)}><img src="/icons/logo.svg" alt="Logo Guía Mercado Central" /><span>Mercado Central<br/><small>San José</small></span></a>
     <nav class="nav-links" aria-label={locale==='en'?'Main navigation':'Navegación principal'}>
       <a href={navHref('historia')}>{U.nav.historia}</a><a href={navHref('historias')}>{U.nav.historias}</a><a href={navHref('visita')}>{U.nav.visita}</a><a href={navHref('comer')}>{U.nav.comer}</a><a href={navHref('servicios')}>{U.nav.servicios}</a><a href={navHref('llegar')}>{U.nav.llegar}</a><a href={navHref('faq')}>{U.nav.faq}</a>
+      <a href={localizedPath('alrededores', locale)}>{locale === 'en' ? 'Nearby' : 'Alrededores'}</a>
       <a class="lang-switch" href={switchHref} hreflang={otherLocale} aria-label={U.langSwitch.label}>{U.langSwitch.to}</a>
     </nav>
   </div>

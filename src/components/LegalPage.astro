@@ -1,5 +1,6 @@
 ---
-import { t, type Locale } from '../i18n';
+import { localizedPath, t, type Locale } from '../i18n';
+import { nearbyPath, places } from '../data/nearby';
 type Kind = 'privacidad' | 'terminos' | 'cookies' | 'creditos';
 interface Props { locale?: Locale; kind: Kind; }
 const { locale = 'es', kind } = Astro.props;
@@ -22,7 +23,19 @@ const OFF = U.cookieOff;
     {credit.items.map((it) => <li><strong>{it.strong}</strong>{it.rest} <a class="credit-link" href={it.source}>Wikimedia Commons</a> · <a class="credit-link" href={it.licenceURL}>{it.licence}</a><p>{credit.modifications}</p></li>)}
   </ol>
 )}
-{kind === 'creditos' && <p>{credit.note}</p>}
+{kind === 'creditos' && <>
+  <p>{credit.note}</p>
+  <h2>{locale === 'en' ? 'Nearby attractions' : 'Lugares cercanos'}</h2>
+  <ul>
+    {places.map(({ slug, photo, ...place }) => (
+      <li>
+        <a href={localizedPath(nearbyPath + '/' + slug, locale)}>{place[locale].name}</a>
+        {' · '}<a class="credit-link" href={photo.source}>{photo.author}</a>
+        {' · '}{photo.licenseUrl ? <a class="credit-link" href={photo.licenseUrl}>{photo.license}</a> : photo.license}
+      </li>
+    ))}
+  </ul>
+</>}
 
 {kind === 'cookies' && <p>{cookie.intro}</p>}
 {kind === 'cookies' && (
