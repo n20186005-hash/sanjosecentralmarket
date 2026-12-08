@@ -1,0 +1,66 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { amonStages, amonWalk, amonWalkPath } from '../data/amon-walk';
+import { nearbyPath, places } from '../data/nearby';
+import { localizedPath, type Locale } from '../i18n';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const en = locale === 'en';
+const copy = amonWalk[locale];
+const stagePlaces = amonStages.map((stage) => stage.map((slug) => {
+  const place = places.find((entry) => entry.slug === slug);
+  if (!place) throw new Error('Missing walk stop: ' + slug);
+  return place;
+}));
+const url = (base: string) => localizedPath(base, locale);
+const mapName = (name: string) => name + ', San José, Costa Rica';
+---
+<BaseLayout title={copy.title + ' | San José'} description={copy.description} locale={locale} path={amonWalkPath} image="/images/alrededores/parque-espana.webp" imageAlt={en ? 'España Park' : 'Parque España'} modified="2026-12-08">
+  <article class="wrap legal-page">
+    <nav aria-label={en ? 'Breadcrumb' : 'Ruta de navegación'}>
+      <a href={url('')}>{en ? 'Central Market' : 'Mercado Central'}</a> ›
+      <a href={url(nearbyPath)}>{en ? 'Nearby attractions' : 'Lugares cercanos'}</a>
+    </nav>
+    <h1>{copy.title}</h1>
+    <p>{copy.description}</p>
+    <p>{copy.planning}</p>
+    <p><strong>{en ? 'Starting point' : 'Punto de partida'}.</strong> {copy.start}</p>
+    <ol class="walk-stages">
+      {copy.stages.map((stage, index) => {
+        const stops = stagePlaces[index];
+        const params = new URLSearchParams({
+          api: '1',
+          origin: mapName(index === 0 ? 'Mercado Central' : stagePlaces[index - 1].at(-1)!.es.name),
+          destination: mapName(stops.at(-1)!.es.name),
+          waypoints: stops.slice(0, -1).map((place) => mapName(place.es.name)).join('|'),
+          travelmode: 'walking',
+        });
+        return (
+          <li class="card info-card">
+            <h2>{stage.title}</h2>
+            <p>{stage.directions}</p>
+            <p>{stage.moment}</p>
+            <ol>
+              {stops.map((place) => (
+                <li><a href={url(nearbyPath + '/' + place.slug)}>{place[locale].name}</a> · {place[locale].address}</li>
+              ))}
+            </ol>
+            <p><a class="btn" href={'https://www.google.com/maps/dir/?' + params.toString()}>{en ? 'Walking directions for this stage' : 'Indicaciones a pie de este tramo'}</a></p>
+          </li>
+        );
+      })}
+    </ol>
+    <h2>{en ? 'Getting back downtown' : 'Regreso al centro'}</h2>
+    <p>{copy.return}</p>
+    <p class="source-list">
+      <a href="https://www.visitcostarica.com/things-to-do/culture/historical-walks/san-jose">{en ? 'Historical walks in San José' : 'Paseos históricos por San José'}</a> ·
+      <a href="https://ccecr.aecid.es/cce/contacta-con-el-cce">{en ? 'El Farolito access and transport' : 'Acceso y transporte a El Farolito'}</a>
+    </p>
+  </article>
+</BaseLayout>
+<style>
+  .walk-stages{display:grid;gap:1rem;padding-inline-start:1.75rem}
+  .walk-stages>li::marker{font-weight:800;color:var(--green)}
+  .walk-stages h2{margin-top:0}
+</style>

@@ -3,14 +3,14 @@ import type { Locale } from '../i18n';
 
 export interface NearbyPlace {
   slug: string;
-  es: { name: string; address: string; intro: string; tip: string; manager?: string; hours?: string; admission?: string };
+  es: { name: string; address: string; intro: string; tip: string; manager?: string; hours?: string; admission?: string; transit?: string; question?: string; answer?: string };
   en: NearbyPlace['es'];
   area: string;
   type: 'park' | 'venue' | 'exterior' | 'market' | 'church';
   source: string;
   official?: string;
   coordinates?: { lat: number; lon: number };
-  photo: { path: string; source: string; author: string; license: string; licenseUrl?: string };
+  photo: { path: string; source: string; author: string; license?: string; licenseUrl?: string };
   rating?: { value: number; count: number; date: string; source: string };
 }
 
@@ -33,6 +33,14 @@ export const areas: Record<string, { es: [string, string]; en: [string, string] 
   amon: {
     es: ['Parques de Amón y Otoya', 'Desde el mercado, avance hacia el este y tome Avenida 3 para enlazar los parques del norte del centro.'],
     en: ['Amón and Otoya parks', 'Head east from the market and pick up Avenida 3 for the parks north of the pedestrian center.'],
+  },
+  otoya: {
+    es: ['Barrio Otoya', 'Desde el mercado, siga al este hacia Parque España y suba por calle 11.'],
+    en: ['Barrio Otoya', 'From the market, head east toward España Park and then north on Calle 11.'],
+  },
+  escalante: {
+    es: ['Barrio Escalante', 'Desde el mercado, siga hacia el este hasta la Estación al Atlántico y continúe por los cruces habilitados.'],
+    en: ['Barrio Escalante', 'From the market, head east to Atlantic Railway Station and continue through the marked crossings.'],
   },
   norte: {
     es: ['Al norte del mercado', 'Cruce Avenida 1 desde el mercado. Use calle 8 para Borbón o calle 4 para seguir hacia el Museo de los Niños.'],

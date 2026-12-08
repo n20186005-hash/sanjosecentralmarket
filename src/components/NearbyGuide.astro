@@ -1,4 +1,5 @@
 ---
+import { amonWalk, amonWalkPath, amonWalkStops } from '../data/amon-walk';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { areas, nearbyLinks, nearbyPath, places, type NearbyPlace } from '../data/nearby';
 import { localizedPath, type Locale } from '../i18n';
@@ -8,6 +9,7 @@ const { locale, place } = Astro.props;
 const en = locale === 'en';
 const entry = place[locale];
 const area = areas[place.area][locale];
+const approach = entry.transit ?? area[1];
 const { map, route } = nearbyLinks(place);
 const path = nearbyPath + '/' + place.slug;
 const home = localizedPath('', locale);
@@ -39,16 +41,16 @@ const lodging = ['sabana', 'sur'].includes(place.area)
   : (en ? 'For a walking itinerary, compare accommodation near Avenida Central and check the walking route to the market and this stop.' : 'Para un itinerario a pie, compare alojamiento cerca de Avenida Central y revise el recorrido al mercado y a esta parada.');
 const faq = en ? [
   ['Where do I go?', entry.address + ', San José, Costa Rica.'],
-  ['How do I get there from Central Market?', area[1]],
+  entry.transit ? ['How do I approach on foot?', approach] : ['How do I get there from Central Market?', approach],
   ['When should I visit?', entry.hours ?? scheduling],
   ['How does admission work?', admission],
-  ['What should I look for on a short visit?', entry.tip],
+  [entry.question ?? 'What should I look for on a short visit?', entry.answer ?? entry.tip],
 ] : [
   ['¿Dónde queda?', entry.address + ', San José, Costa Rica.'],
-  ['¿Cómo llego desde el Mercado Central?', area[1]],
+  entry.transit ? ['¿Cómo llego a pie?', approach] : ['¿Cómo llego desde el Mercado Central?', approach],
   ['¿Cuándo conviene ir?', entry.hours ?? scheduling],
   ['¿Cómo funciona la entrada?', admission],
-  ['¿Qué conviene ver en una visita corta?', entry.tip],
+  [entry.question ?? '¿Qué conviene ver en una visita corta?', entry.answer ?? entry.tip],
 ];
 const url = new URL(localizedPath(path, locale), Astro.site);
 const schema = {
@@ -93,8 +95,8 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
       </div>
     </section>
     <p class="wrap photo-credit">
-      <a href={place.photo.source}>{place.photo.author}</a> ·
-      {place.photo.licenseUrl ? <a href={place.photo.licenseUrl}>{place.photo.license}</a> : place.photo.license}
+      <a href={place.photo.source}>{place.photo.author}</a>
+      {place.photo.license && <> · {place.photo.licenseUrl ? <a href={place.photo.licenseUrl}>{place.photo.license}</a> : place.photo.license}</>}
       · {en ? 'Resized and cropped for display' : 'Redimensionada y recortada para la página'}
     </p>
     <section class="section"><div class="wrap">
@@ -122,9 +124,9 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
     </div></section>
     <section class="section journey"><div class="wrap grid2">
       <div>
-        <h2>{en ? 'Getting there from Central Market' : 'Cómo llegar desde el Mercado Central'}</h2>
+        <h2>{en ? 'Getting there' : 'Cómo llegar'}</h2>
         <div class="route">
-          <article><p>{area[1]}</p></article>
+          <article><p>{approach}</p></article>
           <article><p>{entry.address}. <a href={route}>{en ? 'Open directions from the market' : 'Abrir indicaciones desde el mercado'}</a></p></article>
           <article><p>{entry.tip}</p></article>
         </div>
@@ -146,6 +148,7 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
       <p>{entry.address}, San José, Costa Rica</p>
       <p><a class="btn" href={map}>{en ? 'Find this attraction on Google Maps' : 'Ubicar este lugar en Google Maps'}</a></p>
       <p><a href={place.source}>{en ? 'Reference for this attraction' : 'Fuente de información del lugar'}</a>{place.official && <> · <a href={place.official}>{en ? 'Visitor information' : 'Información para visitantes'}</a></>}</p>
+      {amonWalkStops.has(place.slug) && <p><a class="btn" href={localizedPath(amonWalkPath, locale)}>{amonWalk[locale].title}</a></p>}
       <h3>{en ? 'Continue exploring' : 'Siga explorando'}</h3>
       <ul>{related.map((other) => <li><a href={localizedPath(nearbyPath + '/' + other.slug, locale)}>{other[locale].name}</a></li>)}</ul>
       <a href={index}>{en ? 'All nearby attractions' : 'Todos los lugares cercanos'}</a>

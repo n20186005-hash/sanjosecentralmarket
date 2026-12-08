@@ -31,7 +31,7 @@ const OFF = U.cookieOff;
       <li>
         <a href={localizedPath(nearbyPath + '/' + slug, locale)}>{place[locale].name}</a>
         {' · '}<a class="credit-link" href={photo.source}>{photo.author}</a>
-        {' · '}{photo.licenseUrl ? <a class="credit-link" href={photo.licenseUrl}>{photo.license}</a> : photo.license}
+        {photo.license && <> · {photo.licenseUrl ? <a class="credit-link" href={photo.licenseUrl}>{photo.license}</a> : photo.license}</>}
       </li>
     ))}
   </ul>

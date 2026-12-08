@@ -927,5 +927,185 @@
       "author": "User: (WT-shared) Shoestring at wts wikivoyage",
       "license": "Public domain"
     }
+  },
+  {
+    "slug": "alianza-francesa",
+    "area": "amon",
+    "type": "venue",
+    "official": "https://alianzafrancesacostarica.com/contacto/",
+    "source": "https://amon.cr/historia-y-patrimonio/",
+    "photo": {
+      "path": "/images/alrededores/alianza-francesa.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Alianza_Francesa_1.JPG",
+      "author": "Antonio Solera",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    "es": {
+      "name": "Alianza Francesa de Costa Rica",
+      "address": "Avenida 5 y calle 7, Barrio Amón",
+      "manager": "Alianza Francesa de Costa Rica",
+      "hours": "Recepción: lun–jue 8:00–18:00, vie 8:00–17:00, sáb 8:00–12:00. Consulte la agenda para eventos.",
+      "admission": "Consulte las condiciones de la actividad que quiera visitar.",
+      "intro": "Manuel Sandoval Jiménez terminó esta residencia de dos plantas en 1895, cuando el barrio comenzaba a crecer. La madera y el ladrillo conviven con una estructura metálica importada de Bélgica. La Alianza Francesa ocupa la casa desde 1965. Observe desde la esquina cómo la escala de la antigua residencia se distingue de los edificios institucionales cercanos.",
+      "tip": "Párese en la acera de enfrente para encuadrar los dos niveles. Si asiste a una actividad, consulte el acceso y la hora de inicio con la Alianza.",
+      "transit": "Desde Parque Morazán, siga al norte por calle 7 hasta avenida 5. Para continuar hacia Parque España, gire al este y use los pasos peatonales.",
+      "question": "¿Qué puedo ver sin entrar?",
+      "answer": "La fachada y el volumen de dos pisos se aprecian desde la esquina de avenida 5 y calle 7."
+    },
+    "en": {
+      "name": "Alliance Française of Costa Rica",
+      "address": "Avenida 5 and Calle 7, Barrio Amón",
+      "manager": "Alliance Française of Costa Rica",
+      "hours": "Reception: Mon–Thu 8 am–6 pm, Fri 8 am–5 pm, Sat 8 am–noon. Check the programme for event times.",
+      "admission": "Check the terms for the event you plan to attend.",
+      "intro": "Manuel Sandoval Jiménez finished this two-storey house in 1895, as the neighborhood was beginning to grow. Wood and brick surround a metal frame imported from Belgium. The Alliance Française has occupied the house since 1965. From the corner, compare the scale of the former home with the institutional buildings nearby.",
+      "tip": "Stand on the opposite sidewalk to frame both storeys. For an event, ask the Alliance about the entrance and start time.",
+      "transit": "From Morazán Park, follow Calle 7 north to Avenida 5. To continue to España Park, turn east and use the marked crossings.",
+      "question": "What can I see from outside?",
+      "answer": "The façade and two-storey form are visible from the corner of Avenida 5 and Calle 7."
+    }
+  },
+  {
+    "slug": "casa-talentum",
+    "area": "otoya",
+    "type": "venue",
+    "official": "https://galeriatalentum.com/",
+    "source": "https://galeriatalentum.com/",
+    "photo": {
+      "path": "/images/alrededores/casa-talentum.webp",
+      "source": "https://galeriatalentum.com/quienes-somos",
+      "author": "Galería Talentum"
+    },
+    "es": {
+      "name": "Galería Talentum (Casa Brenes Méndez)",
+      "address": "Avenida 9 y calle 11, Barrio Otoya",
+      "manager": "Galería Talentum",
+      "hours": "Lun–mié 11:00–18:00; jue–sáb 11:00–20:00; domingo cerrado.",
+      "admission": "Consulte la agenda de la galería para actividades especiales.",
+      "intro": "La galería ocupa la antigua residencia de la familia Brenes Méndez, construida hacia 1910 y declarada patrimonio en 2016. Los capiteles de madera torneada del corredor muestran la influencia victoriana antillana. Recorra las salas para ver cómo una casa de principios del siglo XX acoge hoy exposiciones de arte.",
+      "tip": "Mire primero las columnas del corredor desde la esquina. En la galería, consulte antes de fotografiar obras o montajes.",
+      "transit": "Desde Casa Amarilla, siga dos avenidas al norte por calle 11 hasta la esquina de avenida 9.",
+      "question": "¿En qué debo fijarme en el corredor?",
+      "answer": "En las columnas y los capiteles de madera. Mírelos desde la esquina antes de entrar a la galería."
+    },
+    "en": {
+      "name": "Talentum Gallery (Casa Brenes Méndez)",
+      "address": "Avenida 9 and Calle 11, Barrio Otoya",
+      "manager": "Talentum Gallery",
+      "hours": "Mon–Wed 11 am–6 pm; Thu–Sat 11 am–8 pm; closed Sunday.",
+      "admission": "Check the gallery programme for special events.",
+      "intro": "The gallery occupies the former Brenes Méndez residence, built around 1910 and declared a heritage property in 2016. The veranda’s turned wooden capitals show a Caribbean Victorian influence. Walk through the rooms to see how an early twentieth-century home now houses art exhibitions.",
+      "tip": "Look at the veranda columns from the corner first. Ask before photographing artworks or installations inside.",
+      "transit": "From Casa Amarilla, follow Calle 11 north for two avenues to the Avenida 9 corner.",
+      "question": "What should I look for on the veranda?",
+      "answer": "Look for the wood columns and capitals. View them from the corner before entering the gallery."
+    }
+  },
+  {
+    "slug": "calderon-guardia",
+    "area": "escalante",
+    "type": "venue",
+    "official": "https://si.cultura.cr/infraestructura/museo-dr-rafael-angel-calderon-guardia",
+    "source": "https://si.cultura.cr/infraestructura/museo-dr-rafael-angel-calderon-guardia",
+    "photo": {
+      "path": "/images/alrededores/calderon-guardia.webp",
+      "source": "https://si.cultura.cr/infraestructura/museo-dr-rafael-angel-calderon-guardia",
+      "author": "Sistema de Información Cultural de Costa Rica"
+    },
+    "es": {
+      "name": "Museo Dr. Rafael Ángel Calderón Guardia",
+      "address": "Barrio Escalante, 100 m al este y 100 m al norte de la iglesia Santa Teresita",
+      "manager": "Ministerio de Cultura y Juventud",
+      "hours": "Lunes a sábado de 9:00 a 17:00.",
+      "admission": "Entrada gratuita.",
+      "intro": "La antigua residencia del médico y presidente Rafael Ángel Calderón Guardia dedica sus salas a su trayectoria y a las reformas sociales de 1940 a 1944. Observe la fachada baja y su corredor antes de entrar. En el interior, dedique tiempo a los materiales sobre las garantías sociales para situar la historia de la casa en el contexto del país.",
+      "tip": "Visite el museo antes de seguir al Farolito. Compare las salas históricas con la exposición temporal cuando haya una en cartelera.",
+      "transit": "Desde el Parque Francia, suba hacia la iglesia Santa Teresita. Desde la iglesia, avance 100 m al este y 100 m al norte hasta la casa del museo.",
+      "question": "¿Qué parte conviene priorizar?",
+      "answer": "Empiece por la historia de las reformas sociales y reserve la galería temporal para el final."
+    },
+    "en": {
+      "name": "Rafael Ángel Calderón Guardia Museum",
+      "address": "Barrio Escalante, 100 m east and 100 m north of Santa Teresita Church",
+      "manager": "Ministry of Culture and Youth",
+      "hours": "Monday to Saturday, 9 am–5 pm.",
+      "admission": "Free admission.",
+      "intro": "The former home of physician and president Rafael Ángel Calderón Guardia traces his life and the social reforms of 1940 to 1944. Take in the low façade and veranda before entering. Inside, spend time with the material on social guarantees to connect the history of the house with that of the country.",
+      "tip": "Visit the museum before continuing to El Farolito. Compare the historical rooms with the temporary exhibition when one is on.",
+      "transit": "From France Park, walk north toward Santa Teresita Church. From the church, go 100 m east and 100 m north to the museum house.",
+      "question": "Which part should I prioritize?",
+      "answer": "Start with the history of the social reforms and save the temporary gallery for the end."
+    }
+  },
+  {
+    "slug": "parque-francia",
+    "area": "escalante",
+    "type": "park",
+    "official": "https://barrioescalante.com/es/barrio-escalante",
+    "source": "https://barrioescalante.com/es/barrio-escalante",
+    "photo": {
+      "path": "/images/alrededores/parque-francia.webp",
+      "source": "https://espacio.co.cr/barrio-escalante/descarga/",
+      "author": "Espacio | Diseño y Arquitectura"
+    },
+    "es": {
+      "name": "Parque Francia",
+      "address": "Avenida 5, Barrio Escalante",
+      "manager": "Municipalidad de San José",
+      "admission": "Acceso al espacio público.",
+      "intro": "El Parque Francia es una pausa al aire libre entre las casas de Escalante. Los caminos convergen en un elemento circular que sirve de referencia para encontrarse. Recorra las aceras perimetrales y observe cómo el parque se integra en un barrio de calles residenciales y comercios de escala pequeña.",
+      "tip": "Busque sombra en los bordes y use el elemento circular como punto de encuentro. Para fotografiar el conjunto, encuadre desde los caminos exteriores.",
+      "transit": "Desde la Estación al Atlántico, tome las aceras y los cruces señalizados hacia avenida 5 y siga al este hasta el parque.",
+      "question": "¿Es un buen punto para hacer una pausa?",
+      "answer": "Sí. Haga una pausa corta a cielo abierto antes de seguir hacia las exposiciones del Farolito."
+    },
+    "en": {
+      "name": "France Park",
+      "address": "Avenida 5, Barrio Escalante",
+      "manager": "Municipality of San José",
+      "admission": "Open public space.",
+      "intro": "France Park makes an outdoor pause among Escalante’s houses. Paths meet at a circular feature that works as a landmark. Walk the surrounding sidewalks and notice how the park fits into a neighborhood of residential streets and small businesses.",
+      "tip": "Look for shade around the edges and use the circular feature as a meeting point. Frame the park from the outer paths for a wider photo.",
+      "transit": "From Atlantic Railway Station, use sidewalks and marked crossings toward Avenida 5, then walk east to the park.",
+      "question": "Is this a good place to take a break?",
+      "answer": "Yes. Take a short outdoor break before heading to the exhibitions at El Farolito."
+    }
+  },
+  {
+    "slug": "el-farolito",
+    "area": "escalante",
+    "type": "venue",
+    "official": "https://ccecr.aecid.es/cce/contacta-con-el-cce",
+    "source": "https://ccecr.aecid.es/cce/contacta-con-el-cce",
+    "photo": {
+      "path": "/images/alrededores/el-farolito.webp",
+      "source": "https://ccecr.aecid.es/cce/contacta-con-el-cce",
+      "author": "Centro Cultural de España en Costa Rica"
+    },
+    "es": {
+      "name": "Centro Cultural de España (El Farolito)",
+      "address": "Frente a la Rotonda del Farolito, Barrio Escalante",
+      "manager": "Centro Cultural de España en Costa Rica (AECID)",
+      "hours": "Lunes a sábado de 9:00 a 21:00; consulte la agenda de cada actividad.",
+      "admission": "Actividades gratuitas; revise si necesitan inscripción.",
+      "intro": "El Farolito es la sede del Centro Cultural de España en San José. La visita puede centrarse en una exposición, una actividad de mediación o la biblioteca según el programa del día. La rotonda frente a la casa sirve como referencia para localizar la entrada al final de la caminata.",
+      "tip": "Elija una actividad antes de salir. Si solo quiere ver la fachada, encuadre desde la acera y deje libres el acceso y el paso de peatones.",
+      "transit": "Desde la iglesia Santa Teresita, avance 200 m al este y luego 200 m al norte. El centro queda frente a la rotonda.",
+      "question": "¿La biblioteca sigue el horario general?",
+      "answer": "Tiene horario propio. Consulte la información de visita del centro si su objetivo es la biblioteca."
+    },
+    "en": {
+      "name": "Spanish Cultural Centre (El Farolito)",
+      "address": "Opposite the El Farolito roundabout, Barrio Escalante",
+      "manager": "Spanish Cultural Centre in Costa Rica (AECID)",
+      "hours": "Monday to Saturday, 9 am–9 pm. Check event times separately.",
+      "admission": "Activities are free. Check whether registration is needed.",
+      "intro": "El Farolito houses the Spanish Cultural Centre in San José. Depending on the day’s programme, plan your visit around an exhibition, a learning activity or the library. The roundabout in front of the house is an easy landmark for locating the entrance at the end of the walk.",
+      "tip": "Choose an activity before leaving. If you only want a look at the façade, photograph it from the sidewalk and keep the entrance and pedestrian path clear.",
+      "transit": "From Santa Teresita Church, walk 200 m east and then 200 m north. The centre faces the roundabout.",
+      "question": "Does the library follow the centre’s opening hours?",
+      "answer": "The library has its own hours. Check the centre’s visitor information if the library is your main stop."
+    }
   }
 ]
