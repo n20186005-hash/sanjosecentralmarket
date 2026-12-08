@@ -1,5 +1,6 @@
 ---
 import { amonWalk, amonWalkPath, amonWalkStops } from '../data/amon-walk';
+import practicalGuides from '../data/nearby-practical.json';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { areas, nearbyEditorial, nearbyLinks, nearbyPath, places, type NearbyPlace } from '../data/nearby';
 import { localizedPath, type Locale } from '../i18n';
@@ -9,6 +10,7 @@ const { locale, place } = Astro.props;
 const en = locale === 'en';
 const entry = place[locale];
 const editorial = nearbyEditorial[place.slug][locale];
+const practical = practicalGuides[place.slug as keyof typeof practicalGuides][locale];
 const area = areas[place.area][locale];
 const approach = entry.transit ?? area[1];
 const { map, route } = nearbyLinks(place);
@@ -25,7 +27,7 @@ const category = {
 }[place.type];
 const scheduling = {
   park: en ? 'Use daylight for the walk and follow signs posted at the entrances.' : 'Haga el paseo de día y siga las indicaciones de los accesos.',
-  venue: en ? 'Check the venue’s programme before going.' : 'Consulte la programación del recinto antes de salir.',
+  venue: en ? 'Use the venue’s calendar for admission, service or performance times.' : 'Use el calendario del recinto para el horario de ingreso, servicio o función.',
   exterior: en ? 'See the exterior in daylight from public space.' : 'Observe el exterior de día desde el espacio público.',
   market: en ? 'Visit during trading hours and allow for variation by stall.' : 'Vaya durante la jornada comercial; cada puesto tiene su propio ritmo.',
   church: en ? 'Plan the interior around services.' : 'Organice la visita interior en torno a las celebraciones.',
@@ -33,13 +35,27 @@ const scheduling = {
 const admission = entry.admission ?? ({
   park: en ? 'Public walk; organized events can have separate admission.' : 'Paseo público; las actividades organizadas pueden tener entrada propia.',
   venue: en ? 'Check admission and booking with the venue before visiting.' : 'Consulte entradas y reservas con el recinto antes de la visita.',
-  exterior: en ? 'Street view from public space.' : 'Vista exterior desde la vía pública.',
+  exterior: en ? 'Free exterior views from public space.' : 'Vista exterior gratuita desde la vía pública.',
   market: en ? 'Pay separately for purchases and food.' : 'Pague las compras y comidas en cada puesto.',
   church: en ? 'Ask the parish about any event or guided visit.' : 'Consulte a la parroquia por actividades o visitas guiadas.',
 }[place.type]);
-const lodging = ['sabana', 'sur'].includes(place.area)
-  ? (en ? 'If this area is your main stop, compare accommodation near its entrance. For a market-first itinerary, start from downtown and leave time for the ride.' : 'Si esta zona es su parada principal, compare alojamiento cerca del acceso. Si empieza en el mercado, salga desde el centro y deje tiempo para el traslado.')
-  : (en ? 'For a walking itinerary, compare accommodation near Avenida Central and check the walking route to the market and this stop.' : 'Para un itinerario a pie, compare alojamiento cerca de Avenida Central y revise el recorrido al mercado y a esta parada.');
+const stayByArea: Record<string, [string, string]> = {
+  centro: ['Avenida Central o Avenida 2 permite ir a pie al Mercado Central y regresar después de una función cerca de la Plaza de la Cultura.', 'Avenida Central or Avenida 2 puts Central Market within walking distance and gives you a short route back after a performance by Culture Square.'],
+  oeste: ['Para combinar La Merced con el mercado, busque alojamiento cerca de Avenida Central. Si su parada principal queda sobre Avenida 10, revise el trayecto desde el hotel hasta ese acceso.', 'For La Merced and Central Market together, look near Avenida Central. If your main stop is on Avenida 10, check the route from your hotel to that entrance.'],
+  este: ['El sector de Cuesta de Moras facilita un día de museos. Busque una entrada al alojamiento sobre una vía que le permita evitar las gradas de Plaza de la Democracia si lleva equipaje.', 'The Cuesta de Moras area is handy for a museum day. If carrying luggage, choose an accommodation entrance on a street approach that avoids the steps of Democracy Square.'],
+  amon: ['Barrio Amón o el entorno de Morazán sirve de base para los parques del centro y la ruta hacia Otoya. Revise el camino hasta el alojamiento si vuelve después de una actividad.', 'Barrio Amón or the Morazán area makes a base for downtown parks and the walk toward Otoya. Check your route back if returning after an event.'],
+  otoya: ['Para enlazar Talentum, CENAC y los parques sin demasiados traslados, compare alojamiento entre Otoya y Amón, cerca de calle 11.', 'For Talentum, CENAC and nearby parks in one walk, look between Otoya and Amón, near Calle 11.'],
+  escalante: ['Alojarse en Escalante deja a pie las paradas de Avenida 5 y El Farolito. Si duerme en el centro, reserve el regreso en bus o taxi después de una actividad nocturna.', 'Staying in Escalante puts Avenida 5 stops and El Farolito within walking distance. From a downtown hotel, allow for a bus or taxi back after an evening event.'],
+  norte: ['Si el Museo de los Niños es su primera visita, busque alojamiento cerca del centro y calcule la subida por calle 4. Para un grupo con niños pequeños, considere un taxi al acceso.', 'If the Children’s Museum is your first stop, stay near downtown and allow time for the Calle 4 climb. A taxi to the entrance is an option for families with small children.'],
+  sabana: ['Elija el lado de La Sabana según su parada principal: este para el Museo de Arte Costarricense, noroeste para el estadio o sur para La Salle.', 'Choose your side of La Sabana by your main stop: east for the Costa Rican Art Museum, northwest for the stadium, or south for La Salle.'],
+  sur: ['Si combina el Parque de la Paz con el mercado, una base en el centro permite hacer el paseo del mercado a pie y dedicar otro tramo al traslado hacia San Sebastián.', 'If combining Peace Park with Central Market, a downtown base lets you walk around the market and plan a separate ride to San Sebastián.'],
+};
+const lodging = stayByArea[place.area][en ? 1 : 0];
+const walkSteps = [
+  en ? 'Start at ' + entry.address + '.' : 'Empiece en ' + entry.address + '.',
+  editorial.walk,
+  entry.tip,
+];
 const faq = en ? [
   ['Where do I go?', entry.address + ', San José, Costa Rica.'],
   entry.transit ? ['How do I approach on foot?', approach] : ['How do I get there from Central Market?', approach],
@@ -48,6 +64,8 @@ const faq = en ? [
   [entry.question ?? 'What should I look for on a short visit?', entry.answer ?? entry.tip],
   ['Where can I take a wider photo?', editorial.photoSpot],
   ['How should I walk through this stop?', editorial.walk],
+  [practical.question, practical.answer],
+  ['How much time should I allow?', practical.duration],
 ] : [
   ['¿Dónde queda?', entry.address + ', San José, Costa Rica.'],
   entry.transit ? ['¿Cómo llego a pie?', approach] : ['¿Cómo llego desde el Mercado Central?', approach],
@@ -56,6 +74,8 @@ const faq = en ? [
   [entry.question ?? '¿Qué conviene ver en una visita corta?', entry.answer ?? entry.tip],
   ['¿Dónde puedo tomar una foto de conjunto?', editorial.photoSpot],
   ['¿Cómo conviene recorrer esta parada a pie?', editorial.walk],
+  [practical.question, practical.answer],
+  ['¿Cuánto tiempo conviene dedicarle?', practical.duration],
 ];
 const url = new URL(localizedPath(path, locale), Astro.site);
 const schema = {
@@ -94,7 +114,7 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
         <p>{editorial.tagline}</p>
         <div class="pill-row">
           <span class="pill">{category}</span>
-          {entry.hours && <span class="pill">{entry.hours}</span>}
+          <a class="pill" href="#horario">{entry.hours && entry.hours.length <= 105 ? entry.hours : (en ? 'Visiting hours' : 'Horario de visita')}</a>
           {place.rating && <a class="pill" href={map}>{ratingText} · Google Maps</a>}
           <a class="pill" href={map}>{en ? 'Open map' : 'Abrir mapa'}</a>
         </div>
@@ -107,6 +127,19 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
     </p>
     <section class="section"><div class="wrap">
       <nav aria-label={en ? 'Breadcrumb' : 'Ruta de navegación'}><a href={home}>{en ? 'Central Market' : 'Mercado Central'}</a> › <a href={index}>{en ? 'Nearby attractions' : 'Lugares cercanos'}</a></nav>
+      <h2>{en ? 'Explore the site' : 'Explore el lugar'}</h2>
+      <p>{entry.intro}</p>
+      <div class="grid2 visit-overview">
+        <section class="card info-card">
+          <h3>{en ? 'Visitor tips' : 'Consejos de visita'}</h3>
+          <p>{entry.tip}</p>
+          <p>{practical.duration}</p>
+        </section>
+        <section class="card info-card">
+          <h3>{en ? 'What to look for' : 'Qué ver'}</h3>
+          <p>{practical.highlights}</p>
+        </section>
+      </div>
       <section class="card info-card place-about" aria-labelledby="place-about-title">
         <h2 id="place-about-title">{en ? 'About this attraction' : 'Sobre el lugar'}</h2>
         {entry.manager ? (
@@ -114,44 +147,50 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
         ) : (
           <p><strong>{en ? 'Exterior visit' : 'Visita exterior'}</strong> · {en ? 'View this commercial building from the public pedestrian area. Each business handles its own visitor access.' : 'Observe este edificio comercial desde el paseo peatonal público. Cada negocio gestiona el acceso a su local.'}</p>
         )}
-        <p>{editorial.history}</p>
       </section>
-      <h2>{en ? 'Explore the site' : 'Explore el lugar'}</h2>
-      <p>{entry.intro}</p>
-      <div class="grid2">
-        <div class="card info-card">
-          <h3>{en ? 'Visitor tips' : 'Consejos de visita'}</h3>
-          <p>{entry.tip}</p>
-        </div>
-        <div class="card info-card">
-          <h3>{en ? 'Essential information' : 'Información básica'}</h3>
-          <table>
-            <tbody>
-              <tr><th scope="row">{en ? 'Address' : 'Ubicación'}</th><td>{entry.address}</td></tr>
-              <tr><th scope="row">{en ? 'Visit type' : 'Tipo de visita'}</th><td>{category}</td></tr>
-              <tr><th scope="row">{en ? 'Opening hours' : 'Horario'}</th><td>{entry.hours ?? scheduling}</td></tr>
-              <tr><th scope="row">{en ? 'Admission' : 'Entrada'}</th><td>{admission}</td></tr>
-            </tbody>
-          </table>
-        </div>
+      <section aria-labelledby="place-facts-title">
+        <h2 id="place-facts-title">{en ? 'Essential information' : 'Información básica'}</h2>
+        <table>
+          <tbody>
+            <tr><th scope="row">{en ? 'Local name' : 'Nombre local'}</th><td lang="es">{place.es.name}</td></tr>
+            <tr><th scope="row">{en ? 'Address' : 'Ubicación'}</th><td>{entry.address}</td></tr>
+            <tr><th scope="row">{en ? 'Area' : 'Zona'}</th><td>{area[0]}</td></tr>
+            <tr><th scope="row">{en ? 'Visit type' : 'Tipo de visita'}</th><td>{category}</td></tr>
+            <tr><th scope="row">{en ? 'Suggested time' : 'Tiempo sugerido'}</th><td>{practical.duration}</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <div class="grid2 visit-overview">
+        <section id="horario" class="card info-card">
+          <h2>{en ? 'Opening hours' : 'Horario de visita'}</h2>
+          <p>{entry.hours ?? scheduling}</p>
+        </section>
+        <section class="card info-card">
+          <h2>{en ? 'Tickets and admission' : 'Entradas y precios'}</h2>
+          <p>{admission}</p>
+        </section>
       </div>
+      <p><a href={place.official ?? place.managerSource ?? place.source}>{en ? 'Check the venue’s visitor information' : 'Consultar la información de visita del lugar'}</a></p>
     </div></section>
     <section class="section journey"><div class="wrap grid2">
-      <div>
-        <h2>{en ? 'Getting there' : 'Cómo llegar'}</h2>
-        <div class="route">
-          <article><p>{approach}</p></article>
-          <article><p>{entry.address}. <a href={route}>{en ? 'Open directions from the market' : 'Abrir indicaciones desde el mercado'}</a></p></article>
-          <article><p>{editorial.walk}</p></article>
-        </div>
-      </div>
-      <div>
-        <h2>{en ? 'Plan your stay' : 'Dónde alojarse'}</h2>
-        <p>{lodging}</p>
-        <h3>{en ? 'Visitor reviews' : 'Opiniones de visitantes'}</h3>
-        {place.rating && <p>{ratingText} · Google Maps · <a href={place.rating.source}>{en ? 'Snapshot via Wanderlog' : 'Referencia de Wanderlog'}</a> · {en ? 'consulted' : 'consulta'} <time datetime={place.rating.date}>{ratingDate}</time>.</p>}
-        <a class="btn" href={map}>{en ? 'See reviews on Google Maps' : 'Ver opiniones en Google Maps'}</a>
-      </div>
+      <section aria-labelledby="place-transport-title">
+        <h2 id="place-transport-title">{en ? 'Getting there' : 'Cómo llegar'}</h2>
+        <p>{approach}</p>
+        <p><a class="btn" href={route}>{en ? 'Open directions from the market' : 'Abrir indicaciones desde el mercado'}</a></p>
+      </section>
+      <section aria-labelledby="place-history-title">
+        <h2 id="place-history-title">{en ? 'History and architecture' : 'Historia y arquitectura'}</h2>
+        <p>{editorial.history}</p>
+      </section>
+    </div></section>
+    <section class="section"><div class="wrap">
+      <h2>{en ? 'Suggested visit route' : 'Recorrido sugerido'}</h2>
+      <ol class="visit-route">
+        {walkSteps.map((step) => <li>{step}</li>)}
+      </ol>
+      {amonWalkStops.has(place.slug) && <p><a href={localizedPath(amonWalkPath, locale)}>{amonWalk[locale].title}</a></p>}
+      <h2>{en ? 'Before you go' : 'Antes de la visita'}</h2>
+      <p>{practical.etiquette}</p>
     </div></section>
     <section class="section"><div class="wrap">
       <h2>{en ? 'Photo spots' : 'Puntos para fotografiar'}</h2>
@@ -163,6 +202,17 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
         </figure>
       ))}
     </div></section>
+    <section class="section journey"><div class="wrap grid2">
+      <section>
+        <h2>{en ? 'Where to stay' : 'Dónde alojarse'}</h2>
+        <p>{lodging}</p>
+      </section>
+      <section>
+        <h2>{en ? 'Visitor reviews' : 'Opiniones de visitantes'}</h2>
+        {place.rating && <p>{ratingText} · Google Maps · <a href={place.rating.source}>{en ? 'Snapshot via Wanderlog' : 'Referencia de Wanderlog'}</a> · {en ? 'consulted' : 'consulta'} <time datetime={place.rating.date}>{ratingDate}</time>.</p>}
+        <a class="btn" href={map}>{en ? 'See reviews on Google Maps' : 'Ver opiniones en Google Maps'}</a>
+      </section>
+    </div></section>
     <section class="section faq"><div class="wrap">
       <h2>{en ? 'Frequently asked questions' : 'Preguntas frecuentes'}</h2>
       {faq.map(([question, answer]) => <details><summary>{question}</summary><p>{answer}</p></details>)}
@@ -172,7 +222,6 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
       <p>{entry.address}, San José, Costa Rica</p>
       <p><a class="btn" href={map}>{en ? 'Find this attraction on Google Maps' : 'Ubicar este lugar en Google Maps'}</a></p>
       <p><a href={place.source}>{en ? 'Reference for this attraction' : 'Fuente de información del lugar'}</a>{place.official && <> · <a href={place.official}>{en ? 'Visitor information' : 'Información para visitantes'}</a></>}</p>
-      {amonWalkStops.has(place.slug) && <p><a class="btn" href={localizedPath(amonWalkPath, locale)}>{amonWalk[locale].title}</a></p>}
       <h3>{en ? 'Continue exploring' : 'Siga explorando'}</h3>
       <ul>{related.map((other) => <li><a href={localizedPath(nearbyPath + '/' + other.slug, locale)}>{other[locale].name}</a></li>)}</ul>
       <a href={index}>{en ? 'All nearby attractions' : 'Todos los lugares cercanos'}</a>
@@ -190,5 +239,10 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
   .journey{background:#efe5d1}
   table{border-collapse:collapse;width:100%;text-align:left}
   th,td{border-bottom:1px solid var(--line);padding:.5rem;vertical-align:top}
-  .route article p{margin:0}
+  .visit-overview{margin:1.25rem 0}
+  .visit-route{padding-inline-start:1.5rem;margin-bottom:2rem}
+  .visit-route li{padding:.4rem 0 .4rem .35rem}
+  .visit-route li::marker{color:var(--green);font-weight:800}
+  #horario{scroll-margin-top:9rem}
+  .info-card h2{font-size:1.45rem}
 </style>

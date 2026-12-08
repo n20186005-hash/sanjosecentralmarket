@@ -1,0 +1,578 @@
+{
+  "teatro-nacional": {
+    "es": {
+      "duration": "15–25 min en el exterior; reserve el tiempo de la visita guiada si entra.",
+      "highlights": "Pórtico hacia la plaza, esculturas de la fachada y vestíbulo monumental.",
+      "etiquette": "Si llega a una función, localice la entrada que figura en su boleto antes de reunirse con su grupo en la plaza.",
+      "question": "¿Puedo combinar el teatro con el Museo del Oro?",
+      "answer": "Sí. Los dos accesos dan a la misma zona peatonal. Elija primero la visita con hora asignada y deje la otra para después."
+    },
+    "en": {
+      "duration": "15–25 min outside; allow the tour’s full slot if going inside.",
+      "highlights": "Portico facing the square, sculptures on the façade and the monumental foyer.",
+      "etiquette": "For a performance, find the entrance shown on your ticket before meeting your group in the square.",
+      "question": "Can I combine the theatre with the Gold Museum?",
+      "answer": "Yes. Both entrances are on the same pedestrian plaza. Put the timed visit first and use the other stop to fill the remaining time."
+    }
+  },
+  "plaza-cultura": {
+    "es": {
+      "duration": "15–20 min para recorrer la superficie de la plaza.",
+      "highlights": "Explanada peatonal, fachada del Teatro Nacional y acceso subterráneo a los museos.",
+      "etiquette": "La explanada es un cruce concurrido. Acuerde el punto de encuentro en uno de los bordes y deje libre el flujo hacia las entradas.",
+      "question": "¿Cómo distingo la plaza del acceso al Museo del Oro?",
+      "answer": "La plaza se recorre al aire libre. Para el museo siga la señalización de Museos del Banco Central hacia el acceso bajo la explanada."
+    },
+    "en": {
+      "duration": "15–20 min to explore the square above ground.",
+      "highlights": "Pedestrian square, National Theatre frontage and underground museum entrance.",
+      "etiquette": "The square is a busy crossing. Pick a meeting point at an edge and keep the routes to the entrances clear.",
+      "question": "How do I distinguish the square from the Gold Museum entrance?",
+      "answer": "The plaza is outdoors. For the museum, follow the Central Bank Museums signs to the entrance below the square."
+    }
+  },
+  "museo-oro": {
+    "es": {
+      "duration": "60–90 min para la sala del oro y una selección de numismática.",
+      "highlights": "Figuras de animales en oro, objetos ceremoniales y monedas históricas.",
+      "etiquette": "Si va con niños, elijan un motivo animal para buscar en las vitrinas y acuerden un punto de reunión cerca del acceso de sala.",
+      "question": "¿Qué salas incluye el boleto general?",
+      "answer": "La boletería general reúne oro precolombino, numismática y muestras temporales de los Museos del Banco Central. Consulte aparte las exhibiciones internacionales."
+    },
+    "en": {
+      "duration": "60–90 min for the gold gallery and part of the coin collection.",
+      "highlights": "Gold animal figures, ceremonial objects and historic coins.",
+      "etiquette": "With children, pick an animal design to find in the cases and agree on a meeting spot by the gallery entrance.",
+      "question": "What does the general ticket cover?",
+      "answer": "The general ticket covers pre-Columbian gold, numismatics and the Central Bank Museums’ temporary displays. Check international exhibitions separately."
+    }
+  },
+  "catedral-metropolitana": {
+    "es": {
+      "duration": "15–30 min para el atrio, el frente y una visita breve a la nave.",
+      "highlights": "Pórtico de columnas, eje de la nave y vitrales.",
+      "etiquette": "Entre en silencio y deje libres las filas y los corredores durante los oficios. Para seguir la visita exterior, vuelva al atrio.",
+      "question": "¿Qué hago si hay misa al llegar?",
+      "answer": "Observe el pórtico desde el atrio y haga el circuito exterior por Parque Central. Regrese a la nave después de la celebración."
+    },
+    "en": {
+      "duration": "15–30 min for the forecourt, frontage and a short look inside.",
+      "highlights": "Columned portico, nave axis and stained glass.",
+      "etiquette": "Enter quietly and keep aisles clear during services. Return to the forecourt to continue outside.",
+      "question": "What if Mass is underway when I arrive?",
+      "answer": "View the portico from the forecourt and walk the public perimeter by Central Park. Return to the nave after the service."
+    }
+  },
+  "parque-central": {
+    "es": {
+      "duration": "10–20 min para el perímetro durante la remodelación.",
+      "highlights": "Quiosco cívico, eje hacia la catedral y frente del Teatro Melico Salazar.",
+      "etiquette": "Haga el circuito por las aceras abiertas. Los desvíos de obra tienen prioridad sobre el trazado habitual del parque.",
+      "question": "¿Cómo funciona la parada mientras duren las obras?",
+      "answer": "Dedique la visita a las vistas desde las aceras. Para sentarse y hacer una pausa en un parque, siga a Morazán."
+    },
+    "en": {
+      "duration": "10–20 min for the perimeter during renovation.",
+      "highlights": "Civic bandstand, cathedral sightline and Melico Salazar Theatre frontage.",
+      "etiquette": "Use the open sidewalks. Construction diversions take precedence over the park’s normal paths.",
+      "question": "How does the stop work during construction?",
+      "answer": "Use this stop for sidewalk views. Continue to Morazán Park if you want to sit down for a break."
+    }
+  },
+  "teatro-melico": {
+    "es": {
+      "duration": "10–20 min para ver el exterior; para una función, use el horario de la cartelera.",
+      "highlights": "Marquesina, acceso de público y perspectiva desde el Parque Central.",
+      "etiquette": "En día de espectáculo, distinga la fila de boletería de la fila de ingreso y revise el sector de su asiento antes de entrar.",
+      "question": "¿Dónde me conviene reunir con el grupo antes de la función?",
+      "answer": "Acuerden un punto en el lado del Parque Central y crucen por el paso habilitado hacia la marquesina."
+    },
+    "en": {
+      "duration": "10–20 min for the exterior; use the published running time for a performance.",
+      "highlights": "Marquee, audience entrance and the view from Central Park.",
+      "etiquette": "On performance days, distinguish the box-office line from the entrance queue and check your seating section before going in.",
+      "question": "Where should our group meet before a performance?",
+      "answer": "Meet on the Central Park side and use the marked crossing to reach the marquee together."
+    }
+  },
+  "correos": {
+    "es": {
+      "duration": "10–20 min para apreciar la fachada; haga aparte el tiempo de ventanilla.",
+      "highlights": "Remates superiores, eje del pórtico y detalles de la antigua oficina de correos.",
+      "etiquette": "Si va a enviar algo, lleve la dirección completa y despeje la puerta mientras prepara la fotografía del edificio.",
+      "question": "¿Puedo parar sólo para ver el edificio?",
+      "answer": "Sí. La acera de enfrente ofrece la vista más amplia de la fachada antes de cruzar hacia las ventanillas."
+    },
+    "en": {
+      "duration": "10–20 min for the frontage; allow separate time for counter service.",
+      "highlights": "Ornate roofline, portico axis and details of the old post office.",
+      "etiquette": "If mailing something, bring the full address and keep the entrance clear when setting up a photo.",
+      "question": "Can I stop just to see the building?",
+      "answer": "Yes. The opposite sidewalk gives the widest view before you cross to the service counters."
+    }
+  },
+  "steinvorth": {
+    "es": {
+      "duration": "10–15 min para los detalles de ambos frentes desde la vía pública.",
+      "highlights": "Relieves de animales y plantas, ventanas altas y esquina sobre la vía peatonal.",
+      "etiquette": "Los comercios tienen sus propios accesos. Para el paseo arquitectónico, manténgase en el espacio peatonal y deje libres sus entradas.",
+      "question": "¿Qué detalle vale la pena buscar desde Avenida Central?",
+      "answer": "Levante la vista por encima de los rótulos de los comercios para encontrar la ornamentación vegetal y animal."
+    },
+    "en": {
+      "duration": "10–15 min for details on both frontages from public space.",
+      "highlights": "Animal and plant reliefs, high windows and a corner on the pedestrian avenue.",
+      "etiquette": "Businesses have their own entrances. For the architecture walk, stay in the pedestrian area and keep doors clear.",
+      "question": "What detail should I look for from Avenida Central?",
+      "answer": "Look above shop signs for the plant and animal ornament."
+    }
+  },
+  "iglesia-merced": {
+    "es": {
+      "duration": "15–25 min para alternar la vista desde el parque y el atrio.",
+      "highlights": "Torre neogótica, vanos apuntados y perspectiva desde el Parque de la Merced.",
+      "etiquette": "Para la vista de la torre completa, quédese en el parque. Use la acera del atrio sólo cuando quiera ver de cerca la puerta.",
+      "question": "¿Desde qué lado se ve mejor la aguja?",
+      "answer": "Desde el parque, abra el encuadre hacia la torre sin retroceder a la calzada. Acérquese al templo para ver los vanos apuntados."
+    },
+    "en": {
+      "duration": "15–25 min for the views from the park and the forecourt.",
+      "highlights": "Gothic Revival tower, pointed openings and the view from La Merced Park.",
+      "etiquette": "Stay in the park for the whole tower. Use the forecourt sidewalk for a closer look at the door.",
+      "question": "Which side gives a better view of the spire?",
+      "answer": "From the park, widen the frame toward the tower without stepping into the street. Approach the church to see the pointed windows."
+    }
+  },
+  "parque-braulio-carrillo": {
+    "es": {
+      "duration": "10–20 min como parada en el paseo del oeste.",
+      "highlights": "Esfera de piedra, senderos cortos y vista hacia la iglesia de La Merced.",
+      "etiquette": "Si sólo quiere cruzar al mercado, use el borde de la plaza. Reserve el paseo interior para observar la esfera desde dos lados.",
+      "question": "¿Por qué también aparece como Parque de la Merced?",
+      "answer": "El nombre de uso común hace referencia a la iglesia que queda enfrente. Busque Parque Braulio Carrillo en el mapa para distinguirlo del parque nacional del mismo apellido."
+    },
+    "en": {
+      "duration": "10–20 min as a stop on the western walk.",
+      "highlights": "Stone sphere, short paths and a view of La Merced Church.",
+      "etiquette": "Use the edge of the square if heading straight to the market. Go inside to see the stone sphere from two sides.",
+      "question": "Why is it also called La Merced Park?",
+      "answer": "The common name refers to the church opposite. Search for Parque Braulio Carrillo in the city to distinguish it from the national park with the same surname."
+    }
+  },
+  "museo-nacional": {
+    "es": {
+      "duration": "90–120 min para patios, historia y una selección de salas.",
+      "highlights": "Muros del Cuartel Bellavista, esferas de piedra y salas de historia.",
+      "etiquette": "Deje los patios y miradores para antes de la última ronda de salas si quiere aprovechar la luz de día.",
+      "question": "¿Qué hago primero si sólo tengo una hora?",
+      "answer": "Combine el patio y los muros del cuartel con una sala histórica. Deje las muestras temporales para una visita más larga."
+    },
+    "en": {
+      "duration": "90–120 min for courtyards, history and selected galleries.",
+      "highlights": "Bellavista barracks walls, stone spheres and history galleries.",
+      "etiquette": "Visit the courtyards and viewpoints before your final galleries to take advantage of daylight.",
+      "question": "What should I do first if I have only an hour?",
+      "answer": "Pair the courtyard and barracks walls with one history gallery. Save temporary exhibitions for a longer visit."
+    }
+  },
+  "museo-jade": {
+    "es": {
+      "duration": "75–120 min para combinar salas de piedra tallada y cerámica.",
+      "highlights": "Bloque arquitectónico inspirado en el jade, adornos pulidos y cerámica precolombina.",
+      "etiquette": "Lleve la identificación para la tarifa que le corresponda y elija dos salas prioritarias al comienzo de la visita.",
+      "question": "¿Conviene visitar Jade y el Museo Nacional el mismo día?",
+      "answer": "Sí, si dispone de medio día largo. Separe ambos con una pausa en la Plaza de la Democracia y elija salas prioritarias en cada museo."
+    },
+    "en": {
+      "duration": "75–120 min to combine carved stone and pottery galleries.",
+      "highlights": "Building shaped like a block of jade, polished ornaments and pre-Columbian pottery.",
+      "etiquette": "Bring identification for the applicable rate and choose two priority galleries at the start.",
+      "question": "Does it make sense to visit Jade and the National Museum on the same day?",
+      "answer": "Yes, with a generous half day. Take a break in Democracy Square in between and choose priority galleries in each."
+    }
+  },
+  "plaza-democracia": {
+    "es": {
+      "duration": "10–20 min para atravesar la plaza y detenerse en un rellano.",
+      "highlights": "Graderías, perspectiva del Cuartel Bellavista y conexión con el Museo del Jade.",
+      "etiquette": "Si prefiere reducir gradas, identifique el acceso de su museo desde la calle antes de bajar a la explanada.",
+      "question": "¿Qué salida enlaza con cada museo?",
+      "answer": "Use calle 13 para el Jade y tome el antiguo cuartel amarillo como referencia visual para el acceso señalizado del Museo Nacional."
+    },
+    "en": {
+      "duration": "10–20 min to cross the square and pause at one landing.",
+      "highlights": "Stepped terraces, view of Bellavista barracks and link to the Jade Museum.",
+      "etiquette": "If you prefer fewer stairs, identify your museum’s street approach before descending to the plaza.",
+      "question": "Which way leads to each museum?",
+      "answer": "Use Calle 13 for the Jade Museum and the former yellow barracks as your landmark for the signed National Museum entrance."
+    }
+  },
+  "iglesia-soledad": {
+    "es": {
+      "duration": "10–25 min para el frente y la plaza peatonal.",
+      "highlights": "Fachada de piedra, torres y perspectiva del Paseo de los Estudiantes.",
+      "etiquette": "Cuando haya una celebración, haga la parada desde la plaza y deje despejada la escalinata.",
+      "question": "¿Se puede combinar con el paseo de calle 9?",
+      "answer": "Sí. Use la plazoleta y la fachada como inicio o remate del tramo peatonal hacia el Paseo de los Estudiantes."
+    },
+    "en": {
+      "duration": "10–25 min for the front and pedestrian square.",
+      "highlights": "Stone façade, towers and a view along Paseo de los Estudiantes.",
+      "etiquette": "During a service, make this an outdoor stop and keep the steps clear.",
+      "question": "Can I combine this with a walk along Calle 9?",
+      "answer": "Yes. Use the square and façade as the beginning or end of the pedestrian stretch toward Paseo de los Estudiantes."
+    }
+  },
+  "colegio-senoritas": {
+    "es": {
+      "duration": "10–15 min para una parada exterior.",
+      "highlights": "Fachada de composición simétrica y columnas en un colegio histórico.",
+      "etiquette": "El edificio funciona como centro educativo. Recorra la acera pública y mantenga despejados portones y cruces escolares.",
+      "question": "¿Dónde puedo ver la fachada sin entrar?",
+      "answer": "La acera opuesta de calle 3 permite ver el eje del acceso y los extremos del frente en una sola parada."
+    },
+    "en": {
+      "duration": "10–15 min for an exterior stop.",
+      "highlights": "Symmetrical frontage and columns of a historic school.",
+      "etiquette": "This is a working school. Stay on public sidewalks and leave gates and school crossings clear.",
+      "question": "Where can I see the front without entering?",
+      "answer": "The opposite Calle 3 sidewalk lets you see the entrance axis and both ends of the frontage together."
+    }
+  },
+  "parque-nacional": {
+    "es": {
+      "duration": "20–30 min para el monumento y la vuelta por los senderos centrales.",
+      "highlights": "Monumento Nacional, senderos con sombra y accesos hacia la biblioteca y el ferrocarril.",
+      "etiquette": "Si continúa hacia la estación, salga por el extremo oriental. La salida hacia la biblioteca queda del lado de Avenida 3.",
+      "question": "¿Este parque requiere entrada de un área protegida?",
+      "answer": "Es un parque urbano del centro de San José. Recorra los senderos públicos y use el Monumento Nacional como orientación."
+    },
+    "en": {
+      "duration": "20–30 min for the monument and a circuit of the central paths.",
+      "highlights": "National Monument, shaded paths and exits for the library and railway.",
+      "etiquette": "For the station, leave from the eastern end. The exit for the library is on the Avenida 3 side.",
+      "question": "Does this park require a protected-area ticket?",
+      "answer": "This is an urban park in downtown San José. Follow the public paths and use the National Monument to orient yourself."
+    }
+  },
+  "parque-espana": {
+    "es": {
+      "duration": "15–25 min entre el Edificio Metálico y Casa Amarilla.",
+      "highlights": "Arbolado, vistas de Casa Amarilla y del Edificio Metálico.",
+      "etiquette": "Para encadenar las paradas a pie, elija una salida distinta de la entrada. Use el costado hacia Casa Amarilla para seguir hacia Otoya.",
+      "question": "¿Qué dos fachadas puedo ver en la misma parada?",
+      "answer": "El Edificio Metálico desde el lado de Avenida 5 y Casa Amarilla desde el borde próximo a calle 11."
+    },
+    "en": {
+      "duration": "15–25 min between the Metal Building and Casa Amarilla.",
+      "highlights": "Tree canopy and views of Casa Amarilla and the Metal Building.",
+      "etiquette": "For a linked walk, leave through a different exit. Use the Casa Amarilla edge for Otoya.",
+      "question": "Which two historic fronts can I see in the same stop?",
+      "answer": "The Metal Building from the Avenida 5 side and Casa Amarilla from the edge by Calle 11."
+    }
+  },
+  "parque-morazan": {
+    "es": {
+      "duration": "15–25 min para el templete y el paseo de salida a Amón.",
+      "highlights": "Templo de la Música, columnas abiertas y conexiones con los parques del centro.",
+      "etiquette": "Si el templete alberga una actividad, manténgase en el perímetro y reserve la vista frontal para un acceso libre.",
+      "question": "¿Por dónde sigo para llegar a Barrio Amón?",
+      "answer": "Tome calle 7 hacia el norte y use Avenida 5 para la casa de la Alianza Francesa y el Edificio Metálico."
+    },
+    "en": {
+      "duration": "15–25 min for the bandstand and departure toward Amón.",
+      "highlights": "Temple of Music, open columns and links to downtown parks.",
+      "etiquette": "If an event is using the bandstand, stay outside the activity area and take a front view from an open approach.",
+      "question": "Which way should I go for Barrio Amón?",
+      "answer": "Take Calle 7 north and use Avenida 5 for the Alliance Française house and Metal Building."
+    }
+  },
+  "edificio-metalico": {
+    "es": {
+      "duration": "10–20 min para la fachada y un vistazo desde el parque.",
+      "highlights": "Piezas metálicas prefabricadas, ventanas repetidas y frente escolar.",
+      "etiquette": "En los horarios de entrada y salida escolar, haga la parada desde el parque y deje libre la acera de los portones.",
+      "question": "¿Qué se distingue mejor desde el lado del parque?",
+      "answer": "El patrón repetido de ventanas y el ensamblaje de las piezas. Una vista oblicua los separa mejor que una toma muy cercana."
+    },
+    "en": {
+      "duration": "10–20 min for the frontage and a look from the park.",
+      "highlights": "Prefabricated metal components, repeating windows and school frontage.",
+      "etiquette": "At school pick-up and drop-off times, make the stop from the park and leave the gate-side sidewalk clear.",
+      "question": "What can I see best from the park side?",
+      "answer": "The repeated window pattern and assembly of the sections. An angled view separates them better than a close-up."
+    }
+  },
+  "casa-amarilla": {
+    "es": {
+      "duration": "10–15 min para una parada exterior entre el parque y Otoya.",
+      "highlights": "Pórtico, jardín delantero y fachada amarilla de la Cancillería.",
+      "etiquette": "Observe desde las aceras de Avenida 7 y calle 11; deje libre el acceso institucional.",
+      "question": "¿Cómo sigo hacia la galería Talentum?",
+      "answer": "Tome calle 11 hacia el norte hasta Avenida 9. La galería ocupa la casa de esa esquina."
+    },
+    "en": {
+      "duration": "10–15 min for an exterior stop between the park and Otoya.",
+      "highlights": "Portico, front garden and yellow foreign ministry frontage.",
+      "etiquette": "View from the Avenida 7 and Calle 11 sidewalks and leave the institutional entrance clear.",
+      "question": "How do I continue to Talentum Gallery?",
+      "answer": "Take Calle 11 north to Avenida 9. The gallery occupies the corner house."
+    }
+  },
+  "museo-arte-diseno": {
+    "es": {
+      "duration": "45–75 min para elegir una muestra y recorrer el conjunto del CENAC.",
+      "highlights": "Volúmenes de la antigua fábrica, instalaciones contemporáneas y espacios del CENAC.",
+      "etiquette": "Siga la señalización interna para distinguir las salas del museo de los demás recintos culturales. Consulte la agenda si va por una obra concreta.",
+      "question": "¿Qué pongo en el mapa para llegar a la entrada correcta?",
+      "answer": "Use el Museo de Arte y Diseño Contemporáneo en el CENAC, Avenida 3 y calle 15. Desde el acceso del complejo siga los rótulos del MADC."
+    },
+    "en": {
+      "duration": "45–75 min for one exhibition and a look around CENAC.",
+      "highlights": "Former factory buildings, contemporary installations and CENAC spaces.",
+      "etiquette": "Follow the internal signs to distinguish museum galleries from the other venues. Check the programme if coming for a specific work.",
+      "question": "Which entrance should I look for on the map?",
+      "answer": "Use the Museum of Contemporary Art and Design in CENAC at Avenida 3 and Calle 15. Follow the MADC signs from the complex entrance."
+    }
+  },
+  "estacion-atlantico": {
+    "es": {
+      "duration": "10–20 min para el exterior; si viaja, rige el horario del tren.",
+      "highlights": "Fachada ferroviaria, volumen de acceso y eje hacia el antiguo corredor al Caribe.",
+      "etiquette": "Las vías y los andenes tienen reglas de acceso. Para una visita de arquitectura, haga las fotos desde la acera pública.",
+      "question": "¿Dónde compruebo el tren que me sirve?",
+      "answer": "Use el itinerario de INCOFER para el sentido, línea y día de su viaje. La parada exterior se hace por Avenida 3."
+    },
+    "en": {
+      "duration": "10–20 min for the exterior; if travelling, follow the train timetable.",
+      "highlights": "Railway frontage, entrance block and axis along the former Caribbean corridor.",
+      "etiquette": "Tracks and platforms have access rules. For an architecture stop, take photos from the public sidewalk.",
+      "question": "Where do I check the service I need?",
+      "answer": "Use INCOFER’s timetable for the direction, line and day you actually need. The exterior stop is on Avenida 3."
+    }
+  },
+  "biblioteca-nacional": {
+    "es": {
+      "duration": "15–20 min para la parada exterior; añada tiempo de consulta si entra.",
+      "highlights": "Fachada frente al Parque Nacional, catálogo y salas de consulta.",
+      "etiquette": "Anote título, autor o signatura antes de ir a una sala de lectura; eso agiliza la consulta en el mostrador.",
+      "question": "¿Qué necesito si busco una publicación concreta?",
+      "answer": "Revise el catálogo del SINABI y lleve la referencia de la obra. Consulte con la sala cómo solicitar el ejemplar."
+    },
+    "en": {
+      "duration": "15–20 min for the exterior; allow extra research time if going inside.",
+      "highlights": "Frontage by National Park, catalog and reading rooms.",
+      "etiquette": "Write down the title, author or call number before going to a reading room to make the desk consultation quicker.",
+      "question": "What do I need when looking for a specific publication?",
+      "answer": "Check the SINABI catalog and bring the item reference. Ask the reading room how to request the copy."
+    }
+  },
+  "museo-ninos": {
+    "es": {
+      "duration": "90–150 min para varias actividades y descansos con niños.",
+      "highlights": "Torres del antiguo penal y salas con actividades interactivas.",
+      "etiquette": "En una visita familiar, elijan las primeras actividades antes de subir y acuerden una pausa en mitad del recorrido.",
+      "question": "¿Cómo organizo la visita con edades distintas?",
+      "answer": "Elijan una actividad en común al comienzo. Luego alternen las salas según lo que más interese a cada niño y mantengan un punto de encuentro."
+    },
+    "en": {
+      "duration": "90–150 min for several activities and breaks with children.",
+      "highlights": "Former penitentiary towers and rooms with interactive activities.",
+      "etiquette": "For a family visit, choose the first activities before the climb and agree on a break halfway through.",
+      "question": "How should I plan a visit with children of different ages?",
+      "answer": "Start with one activity everyone can do. Then take turns choosing rooms and keep a meeting point."
+    }
+  },
+  "la-sabana": {
+    "es": {
+      "duration": "45–90 min para una vuelta parcial; añada una visita aparte al museo.",
+      "highlights": "Campos abiertos, caminos deportivos y antigua terminal al este.",
+      "etiquette": "El parque es amplio. Acuerde el acceso de regreso con el grupo y deje libre el paso alrededor de las áreas deportivas.",
+      "question": "¿Por dónde entro si sólo quiero un paseo corto y el museo?",
+      "answer": "Use el extremo oriental de La Sabana. Haga una vuelta corta por los senderos cercanos a la antigua terminal y vuelva al mismo acceso."
+    },
+    "en": {
+      "duration": "45–90 min for a partial loop, plus separate time for the museum.",
+      "highlights": "Open grounds, sports paths and the former terminal to the east.",
+      "etiquette": "The park is expansive. Agree on a return entrance and leave room around the sports grounds.",
+      "question": "Where should I enter for a short walk and the museum?",
+      "answer": "Use La Sabana’s eastern edge. Make a short loop on the paths near the former terminal and return to the same entrance."
+    }
+  },
+  "museo-arte-costarricense": {
+    "es": {
+      "duration": "45–75 min para las salas y la antigua terminal.",
+      "highlights": "Arquitectura de la terminal, arte costarricense y Salón Dorado.",
+      "etiquette": "Haga el museo al inicio de la visita a La Sabana para dejar el paseo exterior como tramo flexible.",
+      "question": "¿El museo está cerca del Estadio Nacional?",
+      "answer": "Ambos están en La Sabana, pero la terminal está al este y el estadio al noroeste. Reserve tiempo para atravesar el parque si incluye ambos."
+    },
+    "en": {
+      "duration": "45–75 min for the galleries and former airport terminal.",
+      "highlights": "Terminal architecture, Costa Rican art and the Golden Room.",
+      "etiquette": "Put the museum first on a La Sabana visit and keep the outdoor walk flexible.",
+      "question": "Is the museum close to the National Stadium?",
+      "answer": "Both are in La Sabana, but the terminal is on the eastern side and the stadium is in the northwest. Allow time to cross the park if doing both."
+    }
+  },
+  "estadio-nacional": {
+    "es": {
+      "duration": "15–25 min para el exterior; reserve aparte la duración de su evento.",
+      "highlights": "Arcos de cubierta, puertas de acceso y vistas desde los senderos de La Sabana.",
+      "etiquette": "En conciertos o partidos, use la puerta impresa en la entrada y acuerde un punto de salida fuera de los flujos principales.",
+      "question": "¿Dónde me bajo si voy a un partido?",
+      "answer": "Abra la ruta con el estadio como destino y elija el costado que coincide con su puerta. Confirme los desvíos de tránsito previstos para ese evento."
+    },
+    "en": {
+      "duration": "15–25 min outside; allow separate time for your event.",
+      "highlights": "Roof arches, entrance gates and views from the La Sabana paths.",
+      "etiquette": "For concerts or matches, use the gate on your ticket and arrange a meeting spot away from the main exit crowds.",
+      "question": "Where should I get off for a match?",
+      "answer": "Open directions to the stadium and choose the side that matches your gate. Check the road diversions for that event."
+    }
+  },
+  "museo-ciencias-naturales": {
+    "es": {
+      "duration": "45–90 min para una selección de vitrinas y colecciones.",
+      "highlights": "Esqueletos, animales preservados, fósiles y minerales.",
+      "etiquette": "Para mantener ágil la visita con niños, comparen dos ejemplares por sala y alternen los temas en lugar de leer todas las vitrinas.",
+      "question": "¿Es práctico combinarlo con el parque La Sabana?",
+      "answer": "Sí. Planee el acceso por Sabana Sur y deje margen para rodear el parque hacia el lado por el que quiera salir."
+    },
+    "en": {
+      "duration": "45–90 min for a selection of cases and collections.",
+      "highlights": "Skeletons, preserved animals, fossils and minerals.",
+      "etiquette": "To keep children engaged, compare two specimens per room and alternate topics instead of reading every case.",
+      "question": "Is it practical to combine this museum with La Sabana?",
+      "answer": "Yes. Use the Sabana Sur approach and allow time to go around the park toward your intended exit."
+    }
+  },
+  "cementerio-general": {
+    "es": {
+      "duration": "30–45 min para un circuito breve por las calles principales.",
+      "highlights": "Mausoleos, esculturas y símbolos de arte funerario.",
+      "etiquette": "Interrumpa la visita si una ceremonia ocupa el paso. Siga las reglas del camposanto para toma de imágenes y no atraviese sepulturas.",
+      "question": "¿Qué recorrido evita pasar entre las tumbas?",
+      "answer": "Siga las calles principales desde la entrada. Para volver, use el mismo camino en vez de cortar entre sepulturas."
+    },
+    "en": {
+      "duration": "30–45 min for a short circuit along the main lanes.",
+      "highlights": "Mausoleums, sculpture and funerary symbols.",
+      "etiquette": "Pause your visit if a service occupies the route. Follow cemetery photography rules and stay off graves.",
+      "question": "Which route stays out of the burial plots?",
+      "answer": "Follow the main lanes from the entrance. Return the same way instead of cutting through the plots."
+    }
+  },
+  "parque-paz": {
+    "es": {
+      "duration": "40–75 min para un sector del parque, incluidos los caminos y una pausa.",
+      "highlights": "Lagunas, caminos abiertos e instalaciones deportivas.",
+      "etiquette": "Lleve agua para el recorrido y use los caminos habilitados alrededor de las lagunas. La salida por el mismo acceso simplifica el regreso.",
+      "question": "¿Conviene recorrer las lagunas y las canchas en una visita corta?",
+      "answer": "Para una visita breve, elija sólo un sector y abra la ruta hacia el acceso más próximo desde San Sebastián."
+    },
+    "en": {
+      "duration": "40–75 min for one section of the park, including paths and a break.",
+      "highlights": "Ponds, open paths and sports facilities.",
+      "etiquette": "Bring water for the walk and use designated paths by the ponds. Leaving through the same entrance makes the return simpler.",
+      "question": "Should I see the ponds and sports areas in one short visit?",
+      "answer": "For a short visit, choose one section and set directions to the nearest entrance from San Sebastián."
+    }
+  },
+  "gran-hotel": {
+    "es": {
+      "duration": "10–20 min para la fachada y la vista desde la plaza.",
+      "highlights": "Esquina neoclásica, fachada del hotel y conjunto frente al Teatro Nacional.",
+      "etiquette": "Observe el frente desde la plaza sin ocupar la zona de llegada de huéspedes. Si usa el hotel, confirme el ingreso con su reserva.",
+      "question": "¿Dónde se entiende mejor la relación del hotel con el teatro?",
+      "answer": "Desde Plaza Juan Mora Fernández. Gire en el mismo punto para comparar los dos frentes en el eje peatonal."
+    },
+    "en": {
+      "duration": "10–20 min for the frontage and plaza view.",
+      "highlights": "Neoclassical corner, hotel frontage and ensemble opposite the National Theatre.",
+      "etiquette": "View the frontage from the square without standing in the guest drop-off area. If staying, check arrival details with your booking.",
+      "question": "Where can I best see how the hotel relates to the theatre?",
+      "answer": "From Plaza Juan Mora Fernández. Turn in place to compare both frontages along the pedestrian axis."
+    }
+  },
+  "alianza-francesa": {
+    "es": {
+      "duration": "10–20 min para la casa desde fuera; para actividades, use la agenda.",
+      "highlights": "Madera, ladrillo y estructura metálica de una casa temprana de Amón.",
+      "etiquette": "El horario de recepción sirve para consultas. Para una exposición o taller, guíese por la hora y el acceso anunciados para la actividad.",
+      "question": "¿Sirve el horario de recepción para una actividad de noche?",
+      "answer": "La hora del evento figura en su ficha. Consulte esa información antes de usar la visita como última parada del día."
+    },
+    "en": {
+      "duration": "10–20 min outside the house; consult the programme for events.",
+      "highlights": "Wood, brick and a metal frame in an early Barrio Amón home.",
+      "etiquette": "Reception hours are for inquiries. For an exhibition or workshop, use the time and entrance announced for the event.",
+      "question": "Do the reception hours apply to evening events?",
+      "answer": "The event has its own listing. Check it before making the visit your final stop of the day."
+    }
+  },
+  "casa-talentum": {
+    "es": {
+      "duration": "30–50 min para el corredor y una selección de obras.",
+      "highlights": "Corredor de madera torneada, casa victoriana antillana y galería de arte.",
+      "etiquette": "Primero observe el corredor desde la esquina. En interiores, pregunte antes de fotografiar y dé prioridad a quienes circulan entre las salas.",
+      "question": "¿Cuál es la mejor parada anterior si hago la ruta de Otoya?",
+      "answer": "Casa Amarilla. Desde allí sólo tiene que seguir calle 11 hacia el norte hasta la esquina de Avenida 9."
+    },
+    "en": {
+      "duration": "30–50 min for the veranda and selected artworks.",
+      "highlights": "Turned wood veranda, Caribbean Victorian house and art gallery.",
+      "etiquette": "Look at the veranda from the corner first. Ask before taking photos inside and give way between rooms.",
+      "question": "What is the best preceding stop on the Otoya walk?",
+      "answer": "Casa Amarilla. From there, follow Calle 11 north to the Avenida 9 corner."
+    }
+  },
+  "calderon-guardia": {
+    "es": {
+      "duration": "45–75 min para las salas históricas y la muestra en cartelera.",
+      "highlights": "Casa del expresidente, recorrido por las reformas sociales y galería temporal.",
+      "etiquette": "Busque la información de las salas antes de ir directo a la exposición temporal; la secuencia de habitaciones ayuda a seguir la historia de la casa.",
+      "question": "¿Cómo localizo el museo si el nombre de la avenida cambia en el mapa?",
+      "answer": "Use la iglesia Santa Teresita como referencia. Desde allí siga 100 m al este y 100 m al norte hasta la casa."
+    },
+    "en": {
+      "duration": "45–75 min for the historical rooms and current exhibition.",
+      "highlights": "Former president’s house, social reform galleries and a temporary gallery.",
+      "etiquette": "Start with the room information before heading straight to the temporary show; the succession of rooms helps tell the house’s story.",
+      "question": "How do I find the museum if the avenue name varies on the map?",
+      "answer": "Use Santa Teresita Church as a landmark. From there walk 100 m east and 100 m north to the house."
+    }
+  },
+  "parque-francia": {
+    "es": {
+      "duration": "10–25 min entre las visitas a los museos y espacios culturales.",
+      "highlights": "Caminos vecinales, arbolado y elemento circular del centro del parque.",
+      "etiquette": "Si se reúne con un grupo, elija el borde de Avenida 5 y deje los caminos centrales libres.",
+      "question": "¿Qué parada puedo hacer después si sigo a pie?",
+      "answer": "Siga hacia la iglesia Santa Teresita y el museo Calderón Guardia. El Farolito queda como última parada cultural del recorrido."
+    },
+    "en": {
+      "duration": "10–25 min between museum and cultural stops.",
+      "highlights": "Neighborhood paths, tree canopy and the circular feature at the center.",
+      "etiquette": "If meeting a group, choose the Avenida 5 edge and keep the central paths clear.",
+      "question": "What is a good next stop on foot?",
+      "answer": "Continue toward Santa Teresita Church and the Calderón Guardia Museum. El Farolito makes the last cultural stop."
+    }
+  },
+  "el-farolito": {
+    "es": {
+      "duration": "30–60 min para una exposición o una pausa de lectura; para eventos, siga la agenda.",
+      "highlights": "Exposiciones, biblioteca y fachada frente a la rotonda.",
+      "etiquette": "Algunas actividades requieren inscripción. Si va a usar la biblioteca, revise su horario específico y cruce hacia la entrada por el paso peatonal.",
+      "question": "¿Cómo regreso hacia el centro en bus?",
+      "answer": "El centro indica la línea San José–Barrio Escalante–UCR y la parada junto al Fresh Market de Escalante. Compruebe el sentido hacia San José."
+    },
+    "en": {
+      "duration": "30–60 min for an exhibition or reading break; use the event listing for scheduled programmes.",
+      "highlights": "Exhibitions, library and frontage opposite the roundabout.",
+      "etiquette": "Some activities require registration. For the library, check its separate schedule and cross to the entrance at the marked crossing.",
+      "question": "How do I get downtown by bus afterward?",
+      "answer": "The centre lists the San José–Barrio Escalante–UCR line and the stop by Fresh Market in Escalante. Check that the bus is heading toward San José."
+    }
+  }
+}
