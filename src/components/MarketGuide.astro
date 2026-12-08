@@ -1,4 +1,6 @@
 ---
+import { amonWalk, amonWalkPath } from '../data/amon-walk';
+import { nearbyPath } from '../data/nearby';
 import StatusBanner from './StatusBanner.astro';
 import WeatherSection from './WeatherSection.astro';
 import { t, faqItems, localizedPath, type Locale } from '../i18n';
@@ -10,6 +12,7 @@ const U = t(locale);
 const H = U.home;
 const F = U.home.faq;
 const items = faqItems(locale);
+const nearbyFeatured = ['teatro-nacional', 'museo-oro', 'catedral-metropolitana'];
 
 const site = Astro.site;
 const place = site ? placeSchema(site, locale) : null;
@@ -98,12 +101,12 @@ const srcLinks = {
   </div>
   <div class="notice svc-note">{H.servicios.notice}</div>
 </div></section>
-<section class="section" style="background:#efe5d1"><div class="wrap">
+<section class="section" id="alrededores" style="background:#efe5d1"><div class="wrap">
   <span class="eyebrow">{H.cerca.eyebrow}</span><h2>{H.cerca.h2}</h2>
   <div class="grid3">
-    {H.cerca.cards.map((c) => <article class="card info-card"><h3>{c.h3}</h3><p>{c.p}</p></article>)}
+    {H.cerca.cards.map((c, index) => <article class="card info-card"><h3><a href={localizedPath(nearbyPath + '/' + nearbyFeatured[index], locale)}>{c.h3}</a></h3><p>{c.p}</p></article>)}
   </div>
-  <p class="svc-note"><a class="btn btn-solid" href={localizedPath('alrededores',locale)}>{locale === 'en' ? 'See all nearby attractions' : 'Ver todos los lugares cercanos'}</a></p>
+  <p class="svc-note pill-row"><a class="btn btn-solid" href={localizedPath(nearbyPath,locale)}>{locale === 'en' ? 'See all nearby attractions' : 'Ver todos los lugares cercanos'}</a><a class="btn" href={localizedPath(amonWalkPath, locale)}>{amonWalk[locale].title}</a></p>
 </div></section>
 <section class="section faq" id="faq"><div class="wrap" style="max-width:900px">
   <span class="eyebrow">{F.eyebrow}</span><h2>{F.h2}</h2>

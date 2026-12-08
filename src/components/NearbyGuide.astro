@@ -1,13 +1,14 @@
 ---
 import { amonWalk, amonWalkPath, amonWalkStops } from '../data/amon-walk';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { areas, nearbyLinks, nearbyPath, places, type NearbyPlace } from '../data/nearby';
+import { areas, nearbyEditorial, nearbyLinks, nearbyPath, places, type NearbyPlace } from '../data/nearby';
 import { localizedPath, type Locale } from '../i18n';
 
 interface Props { locale: Locale; place: NearbyPlace }
 const { locale, place } = Astro.props;
 const en = locale === 'en';
 const entry = place[locale];
+const editorial = nearbyEditorial[place.slug][locale];
 const area = areas[place.area][locale];
 const approach = entry.transit ?? area[1];
 const { map, route } = nearbyLinks(place);
@@ -45,12 +46,16 @@ const faq = en ? [
   ['When should I visit?', entry.hours ?? scheduling],
   ['How does admission work?', admission],
   [entry.question ?? 'What should I look for on a short visit?', entry.answer ?? entry.tip],
+  ['Where can I take a wider photo?', editorial.photoSpot],
+  ['How should I walk through this stop?', editorial.walk],
 ] : [
   ['¿Dónde queda?', entry.address + ', San José, Costa Rica.'],
   entry.transit ? ['¿Cómo llego a pie?', approach] : ['¿Cómo llego desde el Mercado Central?', approach],
   ['¿Cuándo conviene ir?', entry.hours ?? scheduling],
   ['¿Cómo funciona la entrada?', admission],
   [entry.question ?? '¿Qué conviene ver en una visita corta?', entry.answer ?? entry.tip],
+  ['¿Dónde puedo tomar una foto de conjunto?', editorial.photoSpot],
+  ['¿Cómo conviene recorrer esta parada a pie?', editorial.walk],
 ];
 const url = new URL(localizedPath(path, locale), Astro.site);
 const schema = {
@@ -58,7 +63,7 @@ const schema = {
   '@graph': [
     {
       '@type': 'TouristAttraction', '@id': url.href + '#attraction', url: url.href,
-      name: entry.name, description: entry.intro, image: new URL(place.photo.path, url).href,
+      name: entry.name, description: entry.intro, image: [place.photo, ...(place.gallery ?? [])].map((photo) => new URL(photo.path, url).href),
       address: { '@type': 'PostalAddress', streetAddress: entry.address, addressLocality: 'San José', addressCountry: 'CR' },
       hasMap: map,
       geo: place.coordinates && { '@type': 'GeoCoordinates', latitude: place.coordinates.lat, longitude: place.coordinates.lon },
@@ -86,6 +91,7 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
       <div class="wrap hero-content">
         <span class="eyebrow area">{area[0]}</span>
         <h1>{entry.name}</h1>
+        <p>{editorial.tagline}</p>
         <div class="pill-row">
           <span class="pill">{category}</span>
           {entry.hours && <span class="pill">{entry.hours}</span>}
@@ -101,9 +107,17 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
     </p>
     <section class="section"><div class="wrap">
       <nav aria-label={en ? 'Breadcrumb' : 'Ruta de navegación'}><a href={home}>{en ? 'Central Market' : 'Mercado Central'}</a> › <a href={index}>{en ? 'Nearby attractions' : 'Lugares cercanos'}</a></nav>
+      <section class="card info-card place-about" aria-labelledby="place-about-title">
+        <h2 id="place-about-title">{en ? 'About this attraction' : 'Sobre el lugar'}</h2>
+        {entry.manager ? (
+          <p><strong>{en ? 'Managed by' : 'Administración'}</strong> · <a href={place.managerSource ?? place.official ?? place.source}>{entry.manager}</a></p>
+        ) : (
+          <p><strong>{en ? 'Exterior visit' : 'Visita exterior'}</strong> · {en ? 'View this commercial building from the public pedestrian area. Each business handles its own visitor access.' : 'Observe este edificio comercial desde el paseo peatonal público. Cada negocio gestiona el acceso a su local.'}</p>
+        )}
+        <p>{editorial.history}</p>
+      </section>
       <h2>{en ? 'Explore the site' : 'Explore el lugar'}</h2>
       <p>{entry.intro}</p>
-      {entry.manager && <p><strong>{en ? 'Managed by' : 'Administración'}</strong> · {entry.manager}</p>}
       <div class="grid2">
         <div class="card info-card">
           <h3>{en ? 'Visitor tips' : 'Consejos de visita'}</h3>
@@ -128,7 +142,7 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
         <div class="route">
           <article><p>{approach}</p></article>
           <article><p>{entry.address}. <a href={route}>{en ? 'Open directions from the market' : 'Abrir indicaciones desde el mercado'}</a></p></article>
-          <article><p>{entry.tip}</p></article>
+          <article><p>{editorial.walk}</p></article>
         </div>
       </div>
       <div>
@@ -138,6 +152,16 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
         {place.rating && <p>{ratingText} · Google Maps · <a href={place.rating.source}>{en ? 'Snapshot via Wanderlog' : 'Referencia de Wanderlog'}</a> · {en ? 'consulted' : 'consulta'} <time datetime={place.rating.date}>{ratingDate}</time>.</p>}
         <a class="btn" href={map}>{en ? 'See reviews on Google Maps' : 'Ver opiniones en Google Maps'}</a>
       </div>
+    </div></section>
+    <section class="section"><div class="wrap">
+      <h2>{en ? 'Photo spots' : 'Puntos para fotografiar'}</h2>
+      <p>{editorial.photoSpot}</p>
+      {place.gallery?.map((photo) => (
+        <figure class="place-photo">
+          <img src={photo.path} alt={photo.caption[locale]} loading="lazy" />
+          <figcaption>{photo.caption[locale]} · <a href={photo.source}>{photo.author}</a></figcaption>
+        </figure>
+      ))}
     </div></section>
     <section class="section faq"><div class="wrap">
       <h2>{en ? 'Frequently asked questions' : 'Preguntas frecuentes'}</h2>
@@ -160,6 +184,9 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
   .nearby-hero{min-height:clamp(380px,56vw,620px)}
   .nearby-hero h1{font-size:clamp(2.55rem,7vw,5.2rem)}
   .area{color:#f6cc71}
+  .place-about{margin:1.25rem 0 2rem}
+  .place-photo{margin:1rem 0 0;max-width:36rem}
+  .place-photo figcaption{margin-top:.5rem}
   .journey{background:#efe5d1}
   table{border-collapse:collapse;width:100%;text-align:left}
   th,td{border-bottom:1px solid var(--line);padding:.5rem;vertical-align:top}

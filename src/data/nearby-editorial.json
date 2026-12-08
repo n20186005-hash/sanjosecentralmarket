@@ -1,0 +1,506 @@
+{
+  "teatro-nacional": {
+    "es": {
+      "tagline": "Un teatro de 1897 entre el café y las artes escénicas",
+      "history": "La apertura del Teatro Nacional en 1897 convirtió la sala en un punto de encuentro de la capital cafetalera. Lea la fachada de abajo arriba: el acceso para el público, el ritmo de las columnas y las esculturas de la coronación corresponden a tres escalas distintas.",
+      "photoSpot": "Desde Plaza Juan Mora Fernández, encuadre la fachada de frente; avance a la esquina para separar el pórtico del Gran Hotel.",
+      "walk": "Pase por la plaza y ubique primero la puerta de visitas; después cruce hacia el Gran Hotel para comparar ambos frentes."
+    },
+    "en": {
+      "tagline": "An 1897 theatre between coffee and the performing arts",
+      "history": "When the National Theatre opened in 1897, it became a meeting place for the coffee-era capital. Read the façade from the ground up: the public entrance, the repeated columns and the sculptures above them work at three different scales.",
+      "photoSpot": "Frame the front from Plaza Juan Mora Fernández, then move to the corner to separate the portico from the Gran Hotel.",
+      "walk": "Cross the square and locate the tour entrance first, then walk toward the Gran Hotel to compare the two frontages."
+    }
+  },
+  "plaza-cultura": {
+    "es": {
+      "tagline": "La plaza que enlaza la ciudad peatonal con los museos subterráneos",
+      "history": "La plaza se inauguró en 1982 como parte de un conjunto cultural de varios niveles. El contraste entre la explanada moderna y el Teatro Nacional se entiende mejor al caminar desde la avenida peatonal hacia el lado del teatro.",
+      "photoSpot": "Desde el borde de Avenida Central, deje parte del pavimento en primer plano para mostrar la relación entre plaza y teatro.",
+      "walk": "Cruce la explanada hacia la entrada señalizada de los museos; continúe hacia el teatro si prefiere un recorrido exterior."
+    },
+    "en": {
+      "tagline": "The plaza linking the pedestrian city to its underground museums",
+      "history": "The plaza opened in 1982 as part of a multilevel cultural complex. The contrast between the modern open square and the National Theatre is clearest as you walk from the pedestrian avenue toward the theatre.",
+      "photoSpot": "Start at the Avenida Central edge and leave some paving in the foreground to show how the square relates to the theatre.",
+      "walk": "Cross the square to the signed museum entrance, or continue toward the theatre for an outdoor visit."
+    }
+  },
+  "museo-oro": {
+    "es": {
+      "tagline": "Orfebrería precolombina bajo la Plaza de la Cultura",
+      "history": "La colección permite relacionar la orfebrería con las comunidades que la produjeron. Compare los animales en miniatura con las piezas ceremoniales y fíjese en las diferencias de volumen y acabado al recorrer las vitrinas.",
+      "photoSpot": "El acceso desde la plaza sirve para una foto de contexto. Dentro, acérquese a las vitrinas solo hasta donde permitan las normas de sala.",
+      "walk": "Entre por el acceso de Museos del Banco Central, baje a la sala del oro y use la numismática como segunda parada del mismo boleto general."
+    },
+    "en": {
+      "tagline": "Pre-Columbian goldwork beneath Culture Square",
+      "history": "The collection connects goldwork to the communities that made it. Compare miniature animals with ceremonial pieces and look for differences in volume and finish as you move between cases.",
+      "photoSpot": "Use the entrance from the square for a context photo. Inside, follow gallery rules when approaching cases.",
+      "walk": "Enter through the Central Bank Museums, go down to the gold gallery and make the numismatics collection a second stop on the same general ticket."
+    }
+  },
+  "catedral-metropolitana": {
+    "es": {
+      "tagline": "El pórtico y la nave mayor frente al Parque Central",
+      "history": "La catedral actual ocupa el entorno de la antigua capilla de San José. Las reconstrucciones modificaron el edificio con el paso del tiempo. Observe el pórtico como umbral entre el movimiento de la calle y el eje de la nave.",
+      "photoSpot": "Use la acera pública de enfrente para alinear el pórtico y las torres, sin bajar a la calzada.",
+      "walk": "Rodee el atrio, compare el frente con la capilla lateral y deje la visita interior para un momento sin celebración."
+    },
+    "en": {
+      "tagline": "A columned portico and main nave facing Central Park",
+      "history": "The cathedral stands in the area of San José’s former chapel. Rebuilding transformed it over time. Look at the portico as a threshold between the busy street and the axis of the nave.",
+      "photoSpot": "Use the public sidewalk opposite to line up the portico and towers without stepping into the road.",
+      "walk": "Walk around the forecourt, compare the front with the side chapel and visit the interior between services."
+    }
+  },
+  "parque-central": {
+    "es": {
+      "tagline": "El quiosco cívico visto desde las aceras del casco histórico",
+      "history": "Este espacio pasó de plaza a parque urbano en el siglo XIX. El quiosco reúne las vistas hacia la catedral y el Melico Salazar. Con la remodelación, la lectura del conjunto se hace desde los lados habilitados.",
+      "photoSpot": "Encuadre desde una esquina habilitada hacia la catedral o el teatro. Use los pasos peatonales para cambiar de lado.",
+      "walk": "Siga el perímetro señalizado, cruce hacia la catedral y vuelva por Avenida 2 para detenerse ante la marquesina del teatro."
+    },
+    "en": {
+      "tagline": "A civic bandstand viewed from the historic center’s sidewalks",
+      "history": "This space evolved from a plaza into an urban park in the nineteenth century. The bandstand anchors views toward the cathedral and Melico Salazar Theatre. During renovation, read the ensemble from the open sides.",
+      "photoSpot": "Frame the cathedral or theatre from an open corner. Use marked crossings to change sides.",
+      "walk": "Follow the marked perimeter, cross to the cathedral and return along Avenida 2 for the theatre marquee."
+    }
+  },
+  "teatro-melico": {
+    "es": {
+      "tagline": "Una sala histórica que empezó como Teatro Raventós",
+      "history": "El Teatro Raventós abrió en 1928 y después tomó el nombre de Melico Salazar. La marquesina separa la llegada del público del movimiento de la calle; las funciones dan una segunda forma de conocer el edificio.",
+      "photoSpot": "Desde la acera del Parque Central, encuadre el nombre del teatro y la entrada en una misma toma.",
+      "walk": "Llegue por Avenida 2, localice la puerta bajo la marquesina y deje la visita interior para una función o actividad anunciada."
+    },
+    "en": {
+      "tagline": "A historic venue that began as Teatro Raventós",
+      "history": "Teatro Raventós opened in 1928 and was later named for Melico Salazar. The marquee marks the transition from the street to the audience entrance; a performance offers another way to experience the building.",
+      "photoSpot": "From the Central Park sidewalk, frame the theatre’s name and entrance together.",
+      "walk": "Arrive along Avenida 2, locate the door under the marquee and plan any interior visit around an announced performance or event."
+    }
+  },
+  "correos": {
+    "es": {
+      "tagline": "La fachada postal de 1917 y sus remates ornamentales",
+      "history": "El edificio abrió en 1917 y todavía conserva el carácter de una oficina pública monumental. Mire a distancia para distinguir el eje de la entrada, las molduras y los remates superiores; de cerca se leen mejor los detalles del pórtico.",
+      "photoSpot": "Desde la acera de enfrente, suba el encuadre hacia los remates, dejando la entrada como referencia.",
+      "walk": "Llegue por calle 2; observe primero desde enfrente y cruce solo si necesita la ventanilla o quiere leer la señalización del acceso."
+    },
+    "en": {
+      "tagline": "The ornate façade of the 1917 post office",
+      "history": "The building opened in 1917 and still reads as a monumental public office. Stand back to see the entrance axis, moldings and roofline, then approach to inspect the portico detailing.",
+      "photoSpot": "From the opposite sidewalk, tilt the frame toward the roofline while keeping the entrance as a reference point.",
+      "walk": "Arrive on Calle 2; look from opposite first and cross if you need a counter or want to read the signs at the entrance."
+    }
+  },
+  "steinvorth": {
+    "es": {
+      "tagline": "La esquina comercial con relieves sobre los escaparates",
+      "history": "A comienzos del siglo XX la firma Steinvorth ocupó un amplio inmueble comercial. En la parte conservada, los relieves de animales y plantas aportan una pista sobre la ornamentación modernista que se ve al levantar la vista sobre los escaparates.",
+      "photoSpot": "Desde el área peatonal, use una toma oblicua para mostrar ambos frentes y otra más cerrada para los relieves.",
+      "walk": "Siga Avenida Central hasta calle 1, deténgase antes de la esquina y rodee el frente por el espacio peatonal."
+    },
+    "en": {
+      "tagline": "A commercial corner with reliefs above the storefronts",
+      "history": "The Steinvorth firm occupied a substantial commercial building in the early twentieth century. On the surviving part, reliefs of animals and plants reveal the Art Nouveau ornament above the storefronts.",
+      "photoSpot": "From the pedestrian area, take an angled view of both frontages and a tighter one of the reliefs.",
+      "walk": "Follow Avenida Central to Calle 1, stop before the corner and round the frontage on pedestrian space."
+    }
+  },
+  "iglesia-merced": {
+    "es": {
+      "tagline": "Una torre neogótica al oeste del mercado",
+      "history": "El perfil de La Merced introduce el lenguaje neogótico en el paseo del oeste. Siga la línea de los vanos apuntados hacia la torre; la altura se aprecia mejor con la plaza por delante.",
+      "photoSpot": "Desde el parque de enfrente, deje espacio sobre la aguja y use el arbolado como marco lateral.",
+      "walk": "Avance por Avenida 4, mire la torre desde el parque y cruce hacia el atrio si el templo recibe visitantes."
+    },
+    "en": {
+      "tagline": "A Gothic Revival tower west of the market",
+      "history": "La Merced introduces Gothic Revival architecture to the western walk. Follow the pointed openings up toward the tower; the structure reads best with the open square in front.",
+      "photoSpot": "From the park opposite, leave space above the spire and let the trees frame it at the side.",
+      "walk": "Walk along Avenida 4, view the tower from the park and cross to the forecourt when the church is receiving visitors."
+    }
+  },
+  "parque-braulio-carrillo": {
+    "es": {
+      "tagline": "La plaza de La Merced y su esfera de piedra",
+      "history": "Conocido también como Parque de la Merced, este espacio marca el borde occidental del centro histórico. La esfera de piedra da una referencia a escala humana frente a la verticalidad del templo del otro lado de la calle.",
+      "photoSpot": "Busque un ángulo que incluya la esfera y la torre sin ocultar la una detrás de la otra.",
+      "walk": "Recorra el borde hacia La Merced para la vista de conjunto y regrese por el lado que conecta con el mercado."
+    },
+    "en": {
+      "tagline": "La Merced’s public square and its stone sphere",
+      "history": "Also known as Parque de la Merced, this space marks the western edge of the historic center. Its stone sphere gives a human-scale reference against the vertical church across the street.",
+      "photoSpot": "Find an angle that includes the sphere and tower without letting one obscure the other.",
+      "walk": "Walk the La Merced edge for the wider view and return on the side linking back to the market."
+    }
+  },
+  "museo-nacional": {
+    "es": {
+      "tagline": "Del Cuartel Bellavista a las colecciones nacionales",
+      "history": "El antiguo cuartel se convirtió en sede del museo, y sus muros y patios conservan visible la escala militar del conjunto. Compare ese marco arquitectónico con la historia que cuentan las salas y las esferas de piedra.",
+      "photoSpot": "Desde la Plaza de la Democracia, encuadre el muro amarillo y sus torres; dentro, respete las normas de cada sala.",
+      "walk": "Suba hacia Bellavista, ubique la entrada de visitantes y deje un tramo del tiempo para los patios antes de pasar a las salas."
+    },
+    "en": {
+      "tagline": "From Bellavista barracks to the national collections",
+      "history": "The old barracks became the museum’s home, and their walls and courtyards retain the military scale of the site. Compare that setting with the history told in the galleries and by the stone spheres.",
+      "photoSpot": "From Democracy Square, frame the yellow wall and towers; inside, follow each gallery’s rules.",
+      "walk": "Walk uphill to Bellavista, find the visitor entrance and set aside time for the courtyards before the galleries."
+    }
+  },
+  "museo-jade": {
+    "es": {
+      "tagline": "Piedra tallada, cerámica y un edificio de cinco niveles expositivos",
+      "history": "El edificio actual abrió en 2014 y su volumen macizo alude a la piedra de la colección. En las salas, observe cómo cambian las formas y los usos cuando se pasa de adornos pulidos a cerámica y otros materiales.",
+      "photoSpot": "Aléjese hacia la Plaza de la Democracia para captar el volumen del edificio. Consulte las reglas antes de fotografiar objetos.",
+      "walk": "Entre por calle 13 y organice la visita por niveles; deje la explanada de la plaza para enlazar a pie con el Museo Nacional."
+    },
+    "en": {
+      "tagline": "Carved stone, ceramics and galleries on five levels",
+      "history": "The current building opened in 2014 and its solid volume evokes the stone in the collection. Notice how forms and uses change as you move from polished ornaments to pottery and other materials.",
+      "photoSpot": "Step back toward Democracy Square to capture the building’s form. Check the rules before photographing objects.",
+      "walk": "Enter from Calle 13 and plan your visit floor by floor; use the square to continue on foot to the National Museum."
+    }
+  },
+  "plaza-democracia": {
+    "es": {
+      "tagline": "Gradas y perspectivas frente al antiguo Bellavista",
+      "history": "La plaza se inauguró en 1989 para conmemorar el centenario de los acontecimientos electorales de 1889. Su diseño escalonado abre vistas sobre el antiguo cuartel; la diferencia de nivel marca el paso desde la calle hacia el museo.",
+      "photoSpot": "Use un rellano lateral para incluir el cuartel y las gradas, dejando libre la circulación.",
+      "walk": "Llegue por Avenida Central, recorra un lateral de la plaza y elija la entrada del Jade o de Bellavista según el orden de su visita."
+    },
+    "en": {
+      "tagline": "Steps and sightlines opposite the former Bellavista barracks",
+      "history": "The square opened in 1989 to mark the centenary of the electoral events of 1889. Its stepped layout opens views of the former barracks, and the change in level marks the transition from street to museum.",
+      "photoSpot": "Use a side landing to include the barracks and steps while keeping the route clear.",
+      "walk": "Arrive on Avenida Central, walk a side of the square and choose the Jade or Bellavista entrance according to your visit order."
+    }
+  },
+  "iglesia-soledad": {
+    "es": {
+      "tagline": "Una fachada de piedra junto al Paseo de los Estudiantes",
+      "history": "La iglesia se levantó en el siglo XIX, cuando el sector sureste se estaba consolidando. Distinga los detalles de piedra del pórtico frente a la perspectiva abierta de la plazoleta.",
+      "photoSpot": "Encuadre desde el lado peatonal de la plazoleta con ambas torres y el acceso principal.",
+      "walk": "Suba por calle 9 hasta la plazoleta, rodee el frente y entre únicamente cuando el acceso de visitantes esté abierto."
+    },
+    "en": {
+      "tagline": "A stone façade beside Paseo de los Estudiantes",
+      "history": "The church was built in the nineteenth century as the southeastern sector was developing. Compare the stone details of the entrance with the open view across the square.",
+      "photoSpot": "Frame both towers and the main entrance from the pedestrian side of the square.",
+      "walk": "Follow Calle 9 to the square, walk around the frontage and enter when the visitor entrance is open."
+    }
+  },
+  "colegio-senoritas": {
+    "es": {
+      "tagline": "La fachada de una institución pionera en educación femenina",
+      "history": "El colegio se fundó en 1888 y forma parte de la historia de la educación femenina costarricense. Observe la composición simétrica del frente y sus columnas, que distinguen el acceso del resto de la manzana.",
+      "photoSpot": "Use la acera opuesta para obtener un encuadre frontal; evite fotografiar al alumnado.",
+      "walk": "Llegue por calle 3, compare la fachada desde la acera pública y siga hacia Avenida 4 dejando libre la entrada escolar."
+    },
+    "en": {
+      "tagline": "The frontage of a pioneering institution for women’s education",
+      "history": "Founded in 1888, the school is part of the history of women’s education in Costa Rica. Look at the symmetry and columns that distinguish its entrance from the rest of the block.",
+      "photoSpot": "Use the opposite sidewalk for a straight-on frame and avoid photographing students.",
+      "walk": "Arrive on Calle 3, view the frontage from the public sidewalk and continue toward Avenida 4, keeping the school entrance clear."
+    }
+  },
+  "parque-nacional": {
+    "es": {
+      "tagline": "Monumento Nacional y senderos entre instituciones culturales",
+      "history": "El parque se configuró en el siglo XIX y tiene como centro visual el Monumento Nacional. Rodee el grupo escultórico para leer los gestos de las figuras y observar cómo cambian contra el fondo de árboles.",
+      "photoSpot": "Fotografíe el monumento desde dos lados del sendero para distinguir las figuras superpuestas.",
+      "walk": "Entre por el lado de Avenida 3, rodee el monumento y salga hacia la Biblioteca Nacional o la estación según su recorrido."
+    },
+    "en": {
+      "tagline": "The National Monument and paths between cultural institutions",
+      "history": "The park took shape in the nineteenth century and centers on the National Monument. Circle the sculpture to read the figures’ gestures and see how they change against the trees.",
+      "photoSpot": "Photograph the monument from two sides of the path to distinguish overlapping figures.",
+      "walk": "Enter from Avenida 3, circle the monument and leave toward the library or the railway station depending on your route."
+    }
+  },
+  "parque-espana": {
+    "es": {
+      "tagline": "Sombra y fachadas entre Casa Amarilla y el Edificio Metálico",
+      "history": "El Parque España forma parte del conjunto de parques que acompañó el crecimiento del distrito Carmen. El camino bajo la copa de los árboles crea un contraste con las fachadas abiertas de la escuela y la Cancillería.",
+      "photoSpot": "Busque una abertura entre los árboles hacia Casa Amarilla y otra vista hacia la escuela desde la acera.",
+      "walk": "Entre desde el Edificio Metálico, cruce por los senderos y salga hacia Casa Amarilla para seguir a Otoya."
+    },
+    "en": {
+      "tagline": "Shade and historic fronts between Casa Amarilla and the Metal Building",
+      "history": "España Park is part of the network of parks that accompanied the growth of the Carmen district. Its tree canopy contrasts with the open fronts of the school and foreign ministry.",
+      "photoSpot": "Find a gap in the trees toward Casa Amarilla and a second view toward the school from the sidewalk.",
+      "walk": "Enter from the Metal Building side, follow the paths and exit toward Casa Amarilla for Otoya."
+    }
+  },
+  "parque-morazan": {
+    "es": {
+      "tagline": "El Templete de la Música y sus columnas abiertas",
+      "history": "Morazán es uno de los parques históricos del centro. El templete se entiende mejor en movimiento: el anillo de columnas deja pasar la vista y la cúpula fija el centro de la manzana.",
+      "photoSpot": "Para mostrar la simetría, alinee la cámara con uno de los accesos; luego rodee el templete para una toma diagonal.",
+      "walk": "Entre por Avenida 3, dé una vuelta al templete y salga por calle 7 si continúa a la Alianza Francesa."
+    },
+    "en": {
+      "tagline": "The Temple of Music and its open colonnade",
+      "history": "Morazán is one of the historic downtown parks. The bandstand makes sense in motion: its ring of columns lets views through, while the dome marks the center of the block.",
+      "photoSpot": "For symmetry, line up with one approach, then circle the bandstand for a diagonal view.",
+      "walk": "Enter from Avenida 3, circle the bandstand and leave via Calle 7 for Alliance Française."
+    }
+  },
+  "edificio-metalico": {
+    "es": {
+      "tagline": "Una escuela ensamblada con piezas de hierro belgas",
+      "history": "La Escuela Buenaventura Corrales se levantó con elementos prefabricados en Bélgica. Desde el espacio público, compare las uniones y la repetición de los vanos con la fachada de mampostería de otros edificios del barrio.",
+      "photoSpot": "Use el lado de Parque España para captar las ventanas en diagonal sin acercarse al acceso escolar.",
+      "walk": "Llegue por Avenida 5, observe desde el parque y continúe hacia Casa Amarilla por las aceras."
+    },
+    "en": {
+      "tagline": "A school assembled from Belgian iron components",
+      "history": "Buenaventura Corrales School was built from components prefabricated in Belgium. From public space, compare the joints and repeating openings with the masonry façades elsewhere in the neighborhood.",
+      "photoSpot": "Use the España Park side to frame the windows diagonally without approaching the school entrance.",
+      "walk": "Arrive along Avenida 5, observe from the park and continue toward Casa Amarilla on the sidewalks."
+    }
+  },
+  "casa-amarilla": {
+    "es": {
+      "tagline": "La sede de Cancillería junto al Parque España",
+      "history": "El Palacio de la Paz, conocido como Casa Amarilla, data de comienzos del siglo XX. El pórtico y el retiro del jardín dejan espacio para leer la fachada desde la calle antes de seguir al CENAC.",
+      "photoSpot": "Desde el borde público hacia el parque, encuadre el pórtico amarillo con parte del jardín.",
+      "walk": "Observe la casa desde Avenida 7 y calle 11. Siga al norte para Talentum o al sureste para el CENAC."
+    },
+    "en": {
+      "tagline": "The foreign ministry headquarters beside España Park",
+      "history": "The Palace of Peace, known as Casa Amarilla, dates to the early twentieth century. The portico and garden setback make it possible to read the façade from the street before continuing to CENAC.",
+      "photoSpot": "From the public edge by the park, frame the yellow portico with part of the garden.",
+      "walk": "View the house from Avenida 7 and Calle 11. Head north for Talentum or southeast for CENAC."
+    }
+  },
+  "museo-arte-diseno": {
+    "es": {
+      "tagline": "Arte contemporáneo en una antigua fábrica de licores",
+      "history": "El museo ocupa parte de la antigua Fábrica Nacional de Licores, hoy CENAC. Deténgase entre salas para apreciar la escala industrial del recinto, que cambia la forma de ver las instalaciones y las obras de gran formato.",
+      "photoSpot": "Tome la imagen de contexto en la entrada del CENAC. Pregunte por la política de fotografía de las muestras antes de entrar.",
+      "walk": "Use la entrada señalizada en Avenida 3, ubique las salas del MADC y salga hacia Parque Nacional para continuar la ruta."
+    },
+    "en": {
+      "tagline": "Contemporary art in a former liquor factory",
+      "history": "The museum occupies part of the former National Liquor Factory, now CENAC. Pause between galleries to take in the industrial scale that shapes how installations and large works are seen.",
+      "photoSpot": "Take your context photo at the CENAC entrance. Ask about current exhibition photography rules before entering.",
+      "walk": "Use the signed Avenida 3 entrance, find the MADC galleries and exit toward National Park to continue the route."
+    }
+  },
+  "estacion-atlantico": {
+    "es": {
+      "tagline": "La estación que mira hacia el antiguo corredor ferroviario al Caribe",
+      "history": "El Ferrocarril al Atlántico vinculó San José con la costa caribeña. Lea la estación desde la calle: el volumen central señala el acceso, mientras la planta se prolonga junto al corredor ferroviario.",
+      "photoSpot": "Encuadre la fachada desde la acera pública; nunca use la vía o el borde del andén como punto de cámara.",
+      "walk": "Siga Avenida 3 desde Parque Nacional, vea el exterior y use los accesos autorizados solo si viaja."
+    },
+    "en": {
+      "tagline": "The station facing the historic rail corridor to the Caribbean",
+      "history": "The Atlantic railway linked San José to the Caribbean coast. Read the station from the street: the central volume marks the entrance, while the plan extends along the rail corridor.",
+      "photoSpot": "Frame the frontage from the public sidewalk and keep away from the tracks and platform edge.",
+      "walk": "Follow Avenida 3 from National Park, see the outside and use authorized entrances if travelling."
+    }
+  },
+  "biblioteca-nacional": {
+    "es": {
+      "tagline": "La memoria impresa de Costa Rica junto al Parque Nacional",
+      "history": "La Biblioteca Nacional conserva publicaciones costarricenses y lleva el nombre de Miguel Obregón Lizano. Aquí la experiencia interior es de consulta: ubique primero el catálogo y distinga las salas de lectura de las áreas de trabajo.",
+      "photoSpot": "Desde el parque, use las ramas como marco y mantenga visible el acceso. Respete las reglas de las salas para las fotos interiores.",
+      "walk": "Llegue por Avenida 3 desde el parque; si busca una obra, consulte el catálogo antes de pasar al mostrador."
+    },
+    "en": {
+      "tagline": "Costa Rica’s printed record beside National Park",
+      "history": "The National Library preserves Costa Rican publications and is named for Miguel Obregón Lizano. An interior visit centers on research: locate the catalog first and distinguish the reading rooms from work areas.",
+      "photoSpot": "From the park, use branches as a frame while keeping the entrance visible. Follow reading-room rules for interior photography.",
+      "walk": "Arrive along Avenida 3 from the park; if seeking a work, check the catalog before heading to the desk."
+    }
+  },
+  "museo-ninos": {
+    "es": {
+      "tagline": "Una antigua penitenciaría convertida en museo interactivo",
+      "history": "La silueta de la antigua penitenciaría destaca en lo alto del acceso. Antes de recorrer las actividades, muestre a los niños cómo el edificio cambió de uso y compare las torres exteriores con los espacios que ahora invitan a jugar y aprender.",
+      "photoSpot": "Desde el tramo bajo del acceso, encuadre las torres y la subida sin detenerse en los carriles de circulación.",
+      "walk": "Suba por el acceso señalizado, elija las salas según las edades del grupo y deje margen para la bajada."
+    },
+    "en": {
+      "tagline": "A former penitentiary transformed into an interactive museum",
+      "history": "The former penitentiary stands above the uphill approach. Before the activities, show children how the building changed use and compare its outer towers with the spaces now set aside for play and learning.",
+      "photoSpot": "From the lower approach, frame the towers and climb while staying out of traffic lanes.",
+      "walk": "Climb the signed approach, choose rooms for your group’s ages and allow time for the descent."
+    }
+  },
+  "la-sabana": {
+    "es": {
+      "tagline": "Del antiguo campo de aviación al parque deportivo de la ciudad",
+      "history": "La amplitud de La Sabana se explica en parte por su pasado como aeródromo. Observe el terreno abierto entre las áreas deportivas y relacione esa escala con la antigua terminal, hoy Museo de Arte Costarricense.",
+      "photoSpot": "Desde un sendero público, combine la zona abierta con árboles del borde; para la terminal, reserve una segunda foto en el extremo oriental.",
+      "walk": "Para una salida corta, comience en el extremo oriental y regrese al mismo acceso después del museo y un paseo por los senderos próximos."
+    },
+    "en": {
+      "tagline": "From the former airfield to the city’s sports park",
+      "history": "La Sabana’s openness owes much to its former use as an airfield. Look across the open ground between sports areas and relate that scale to the former terminal, now the Costa Rican Art Museum.",
+      "photoSpot": "From a public path, frame the open ground with trees along the edge; save a second shot for the terminal at the east end.",
+      "walk": "For a short outing, start at the eastern edge and return to the same entrance after the museum and nearby paths."
+    }
+  },
+  "museo-arte-costarricense": {
+    "es": {
+      "tagline": "Una antigua terminal aérea convertida en museo de arte",
+      "history": "La antigua terminal de La Sabana se adapta hoy a exposiciones de arte costarricense. Busque el Salón Dorado para conectar la visita con la decoración histórica del edificio, además del recorrido por las salas.",
+      "photoSpot": "Desde el parque, encuadre el frente de la terminal; dentro, consulte las reglas de fotografía antes de entrar a las salas.",
+      "walk": "Entre por el extremo oriental de La Sabana, recorra las salas y reserve una parada para el Salón Dorado si está incluido en el recorrido."
+    },
+    "en": {
+      "tagline": "A former airport terminal turned into an art museum",
+      "history": "La Sabana’s former terminal now houses Costa Rican art. Look for the Golden Room to connect the galleries with the building’s historic decoration.",
+      "photoSpot": "Frame the former terminal from the park; inside, check photography rules before entering the galleries.",
+      "walk": "Enter at La Sabana’s eastern edge, tour the galleries and set aside time for the Golden Room if it is on the visitor route."
+    }
+  },
+  "estadio-nacional": {
+    "es": {
+      "tagline": "Los grandes arcos del estadio en el borde de La Sabana",
+      "history": "El estadio actual abrió en 2011 y destaca en el paisaje por los arcos de la cubierta. El exterior se lee mejor desde los senderos del parque; en días de partido o concierto, la puerta asignada en la entrada marca un recorrido distinto.",
+      "photoSpot": "Desde un sendero abierto del parque, retroceda dentro del espacio peatonal para que quepa la cubierta completa.",
+      "walk": "Ubique el lado noroeste de La Sabana y elija entre una vuelta exterior por el parque o el acceso de público indicado para su evento."
+    },
+    "en": {
+      "tagline": "The stadium’s sweeping arches on the edge of La Sabana",
+      "history": "The current stadium opened in 2011 and stands out for its sweeping roof arches. The exterior reads best from the park paths; on event days, the gate printed on the ticket determines your approach.",
+      "photoSpot": "From an open park path, step back within pedestrian space to include the entire roof.",
+      "walk": "Find the northwest side of La Sabana and choose an exterior park loop or the public entrance designated for your event."
+    }
+  },
+  "museo-ciencias-naturales": {
+    "es": {
+      "tagline": "Historia natural en las vitrinas de La Salle",
+      "history": "La colección permite comparar esqueletos, animales preservados, fósiles y minerales. En lugar de seguir todas las vitrinas de una sola vez, elija primero un grupo y compare dos ejemplares por tamaño, postura o material.",
+      "photoSpot": "Busque una vista oblicua para reducir reflejos en el vidrio, siempre según las reglas de la sala.",
+      "walk": "Llegue por Sabana Sur, entre por el acceso señalizado y elija dos salas para una visita con escolares."
+    },
+    "en": {
+      "tagline": "Natural history in the display cases at La Salle",
+      "history": "The collection brings skeletons, preserved animals, fossils and minerals together. Instead of trying to cover every case, choose one group first and compare two specimens by size, posture or material.",
+      "photoSpot": "Try an angled view to reduce glass reflections, subject to the gallery’s rules.",
+      "walk": "Arrive via Sabana Sur, use the signed entrance and choose two galleries for a visit with school-age children."
+    }
+  },
+  "cementerio-general": {
+    "es": {
+      "tagline": "Mausoleos y escultura funeraria en el oeste de San José",
+      "history": "Las calles del cementerio alternan sepulturas sencillas con mausoleos de mayor escala. Observe desde los caminos cómo se diferencian los materiales y los símbolos de las fachadas, dejando prioridad a las familias que visitan las tumbas.",
+      "photoSpot": "Si las normas permiten tomar fotos, elija un plano de conjunto desde el camino y evite personas y ceremonias.",
+      "walk": "Use la entrada señalizada de Avenida 10, siga un camino principal y regrese por el mismo acceso sin cruzar entre sepulturas."
+    },
+    "en": {
+      "tagline": "Mausoleums and funerary sculpture in western San José",
+      "history": "The cemetery lanes alternate simple graves and larger mausoleums. From the paths, notice how materials and symbols vary across the frontages, always giving priority to families visiting graves.",
+      "photoSpot": "If photography is permitted, take a wider view from the path and keep people and services out of the frame.",
+      "walk": "Use the signed Avenida 10 entrance, follow a main path and return by the same entrance without cutting between graves."
+    }
+  },
+  "parque-paz": {
+    "es": {
+      "tagline": "Lagunas y áreas deportivas al sur del centro",
+      "history": "A diferencia de las plazas del centro, el parque se recorre por zonas abiertas y caminos largos. Los cuerpos de agua y las áreas deportivas marcan dos formas distintas de organizar una visita breve.",
+      "photoSpot": "Encuadre el agua desde un sendero permitido, con árboles o terreno abierto en el fondo.",
+      "walk": "Elija antes el acceso en San Sebastián, siga los senderos del sector deseado y vuelva por el mismo punto si su transporte sale de allí."
+    },
+    "en": {
+      "tagline": "Ponds and sports grounds south of downtown",
+      "history": "Unlike the downtown squares, the park is laid out with open areas and longer paths. The water features and sports grounds offer two distinct ways to plan a short visit.",
+      "photoSpot": "Frame the water from an authorized path, with trees or open ground behind it.",
+      "walk": "Choose your San Sebastián entrance first, follow the paths in your preferred section and return to the same point if your transport leaves there."
+    }
+  },
+  "gran-hotel": {
+    "es": {
+      "tagline": "Un hotel histórico frente al Teatro Nacional",
+      "history": "El Gran Hotel Costa Rica se construyó entre 1928 y 1930. La esquina y la fachada de aire neoclásico ayudan a entender cómo la plaza se volvió un salón urbano entre el hotel, la calle y el Teatro Nacional.",
+      "photoSpot": "Desde el lado del teatro, incluya la esquina del hotel y una franja de plaza en primer plano.",
+      "walk": "Siga Avenida 2 hasta Plaza Juan Mora Fernández, observe el exterior del hotel y cruce la plaza al teatro."
+    },
+    "en": {
+      "tagline": "A historic hotel facing the National Theatre",
+      "history": "Gran Hotel Costa Rica was built between 1928 and 1930. Its corner and neoclassical frontage show how the square became an urban gathering place between the hotel, street and National Theatre.",
+      "photoSpot": "From the theatre side, include the hotel corner and a strip of the plaza in the foreground.",
+      "walk": "Follow Avenida 2 to Plaza Juan Mora Fernández, see the hotel exterior and cross the square to the theatre."
+    }
+  },
+  "alianza-francesa": {
+    "es": {
+      "tagline": "Una casa de 1895 que sigue activa como centro cultural",
+      "history": "El inmueble conserva la escala de las primeras residencias de Amón. Desde calle 7, compare las dos plantas y el volumen de esquina con las fachadas más monumentales que encontrará hacia Parque España.",
+      "photoSpot": "Use la acera de enfrente para encuadrar los dos pisos de la casa; deje libre el acceso de recepción.",
+      "walk": "Desde Morazán, suba por calle 7 hasta Avenida 5. Continúe al este por esa avenida para el Edificio Metálico."
+    },
+    "en": {
+      "tagline": "An 1895 house still active as a cultural center",
+      "history": "The property retains the scale of Barrio Amón’s early homes. From Calle 7, compare its two storeys and corner form with the more monumental buildings toward España Park.",
+      "photoSpot": "Use the opposite sidewalk to frame both storeys and keep the reception entrance clear.",
+      "walk": "From Morazán Park, follow Calle 7 north to Avenida 5, then continue east for the Metal Building."
+    }
+  },
+  "casa-talentum": {
+    "es": {
+      "tagline": "Una galería de Otoya en la antigua Casa Brenes Méndez",
+      "history": "Construida hacia 1910, la casa conserva elementos de influencia victoriana antillana. Compare los capiteles torneados del corredor con la escala íntima de las habitaciones que hoy se usan para exponer arte.",
+      "photoSpot": "Use la esquina de Avenida 9 y calle 11 para encuadrar el corredor sin entrar en la propiedad.",
+      "walk": "Desde Casa Amarilla, siga al norte por calle 11 hasta Avenida 9. Regrese al sur para enlazar con el CENAC."
+    },
+    "en": {
+      "tagline": "An Otoya gallery in the former Casa Brenes Méndez",
+      "history": "Built around 1910, the house retains Caribbean Victorian details. Compare the veranda’s turned capitals with the intimate scale of the rooms now used for exhibitions.",
+      "photoSpot": "Use the Avenida 9 and Calle 11 corner to frame the veranda without entering the property.",
+      "walk": "From Casa Amarilla, head north along Calle 11 to Avenida 9. Retrace your steps south to continue to CENAC."
+    }
+  },
+  "calderon-guardia": {
+    "es": {
+      "tagline": "Una casa museo para entender las reformas sociales de los años cuarenta",
+      "history": "La antigua residencia enlaza la trayectoria del presidente y médico Calderón Guardia con las garantías sociales. Observe el corredor y las habitaciones en secuencia para entender la escala doméstica que conserva el museo.",
+      "photoSpot": "Desde el acceso público, encuadre el corredor y la puerta en la misma imagen. Consulte antes de hacer fotos dentro.",
+      "walk": "Tome Santa Teresita como referencia, avance 100 m al este y 100 m al norte, y empiece por las salas históricas antes del Farolito."
+    },
+    "en": {
+      "tagline": "A house museum explaining the social reforms of the 1940s",
+      "history": "The former residence ties the life of president and physician Calderón Guardia to the social guarantees. Look at the veranda and rooms in sequence to understand the domestic scale the museum retains.",
+      "photoSpot": "From the public approach, frame the veranda and door together. Ask before taking photos inside.",
+      "walk": "Use Santa Teresita as a landmark, walk 100 m east and 100 m north, and begin with the historical rooms before heading to El Farolito."
+    }
+  },
+  "parque-francia": {
+    "es": {
+      "tagline": "Una pausa al aire libre en las calles de Escalante",
+      "history": "El parque forma un punto de encuentro barrial en Avenida 5. Los caminos y el elemento circular del centro organizan las vistas: recorra dos de los bordes para comparar los árboles y el frente de las casas vecinas.",
+      "photoSpot": "Desde el sendero exterior, incluya el círculo y parte del arbolado; espere un espacio libre si hay gente alrededor.",
+      "walk": "Llegue por Avenida 5 desde el oeste, rodee el centro del parque y salga al norte si sigue al museo Calderón Guardia."
+    },
+    "en": {
+      "tagline": "An outdoor pause among Escalante’s streets",
+      "history": "The park is a neighborhood meeting point on Avenida 5. Its paths and central circular feature organize the views: walk two sides to compare the trees and the neighboring house fronts.",
+      "photoSpot": "From the outer path, include the circle and part of the canopy; wait for a clear frame if people are nearby.",
+      "walk": "Arrive on Avenida 5 from the west, circle the center of the park and exit north toward the Calderón Guardia Museum."
+    }
+  },
+  "el-farolito": {
+    "es": {
+      "tagline": "Exposiciones y biblioteca frente a la rotonda de Escalante",
+      "history": "La sede cultural está abierta desde 1992 y el nombre del Farolito identifica tanto el centro como su referencia vecinal. Distinga la casa del espacio vial de la rotonda y planifique el interior según la exposición, biblioteca o actividad de su interés.",
+      "photoSpot": "En la acera frente a la casa, use una toma panorámica para incluir el frente y los árboles sin situarse en la rotonda.",
+      "walk": "Desde Santa Teresita, use la ruta indicada por el centro y cruce por los pasos habilitados al llegar a la rotonda."
+    },
+    "en": {
+      "tagline": "Exhibitions and a library opposite Escalante’s roundabout",
+      "history": "The cultural center has been open since 1992, and the name El Farolito identifies both the center and its neighborhood landmark. Distinguish the house from the traffic circle and plan your interior visit around an exhibition, the library or an event.",
+      "photoSpot": "From the sidewalk facing the house, take a wide view with the frontage and trees without stepping into the roundabout.",
+      "walk": "From Santa Teresita, follow the center’s directions and use the marked crossings when you reach the roundabout."
+    }
+  }
+}

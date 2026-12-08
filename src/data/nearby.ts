@@ -1,5 +1,21 @@
+import rawEditorial from './nearby-editorial.json';
 import rawPlaces from './nearby-places.json';
 import type { Locale } from '../i18n';
+
+interface PlacePhoto {
+  path: string;
+  source: string;
+  author: string;
+  license?: string;
+  licenseUrl?: string;
+}
+
+interface Editorial {
+  tagline: string;
+  history: string;
+  photoSpot: string;
+  walk: string;
+}
 
 export interface NearbyPlace {
   slug: string;
@@ -10,11 +26,14 @@ export interface NearbyPlace {
   source: string;
   official?: string;
   coordinates?: { lat: number; lon: number };
-  photo: { path: string; source: string; author: string; license?: string; licenseUrl?: string };
+  photo: PlacePhoto;
+  gallery?: (PlacePhoto & { caption: Record<Locale, string> })[];
+  managerSource?: string;
   rating?: { value: number; count: number; date: string; source: string };
 }
 
 export const places: NearbyPlace[] = rawPlaces as NearbyPlace[];
+export const nearbyEditorial: Record<string, Record<Locale, Editorial>> = rawEditorial;
 export const nearbyPath = 'alrededores';
 
 export const areas: Record<string, { es: [string, string]; en: [string, string] }> = {
@@ -57,7 +76,7 @@ export const areas: Record<string, { es: [string, string]; en: [string, string] 
 };
 
 export function nearbyLinks(place: NearbyPlace) {
-  const destination = encodeURIComponent(place.es.name + ', San José, Costa Rica');
+  const destination = encodeURIComponent([place.es.name, place.es.address, 'San José, Costa Rica'].join(', '));
   const origin = encodeURIComponent('Mercado Central, San José, Costa Rica');
   const travelmode = ['sabana', 'sur'].includes(place.area) ? 'transit' : 'walking';
   return {

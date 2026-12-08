@@ -41,13 +41,15 @@
       "name": "Plaza de la Cultura",
       "address": "Avenida Central y calle 5",
       "intro": "La explanada une el paseo peatonal, el Teatro Nacional y la entrada a los museos subterráneos. Es un punto práctico para reagruparse antes de elegir museo o teatro.",
-      "tip": "Para una foto del conjunto, retroceda hacia el borde de la avenida peatonal."
+      "tip": "Para una foto del conjunto, retroceda hacia el borde de la avenida peatonal.",
+      "manager": "Fundación para Administrar los Museos del Banco Central de Costa Rica; el Banco Central se encarga de la limpieza y las áreas verdes."
     },
     "en": {
       "name": "Culture Square",
       "address": "Avenida Central y calle 5",
       "intro": "The square links the pedestrian avenue, National Theatre and entrance to the underground museums. It is a practical meeting point before heading to a museum or the theatre.",
-      "tip": "For a wide photo, step back toward the pedestrian avenue."
+      "tip": "For a wide photo, step back toward the pedestrian avenue.",
+      "manager": "Foundation for the Administration of the Central Bank Museums of Costa Rica; the Central Bank handles cleaning and greenery."
     },
     "area": "centro",
     "type": "park",
@@ -62,7 +64,8 @@
     "coordinates": {
       "lat": 9.93359,
       "lon": -84.07696
-    }
+    },
+    "managerSource": "https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/R/2020-2029/2025-2029/2026/1A0BC/1801AA.HTML"
   },
   {
     "slug": "museo-oro",
@@ -108,13 +111,15 @@
       "name": "Catedral Metropolitana de San José",
       "address": "Avenida 2, frente al Parque Central",
       "intro": "Cruce desde el parque para ver el pórtico de columnas y las torres. Dentro, los vitrales y la nave se aprecian mejor cuando no hay celebraciones.",
-      "tip": "Durante misa, observe desde la plaza y reserve el interior para otro momento."
+      "tip": "Durante misa, observe desde la plaza y reserve el interior para otro momento.",
+      "manager": "Arquidiócesis de San José"
     },
     "en": {
       "name": "Metropolitan Cathedral of San José",
       "address": "Avenida 2, opposite Central Park",
       "intro": "Cross from the park for a view of the columned portico and towers. Inside, the stained glass and nave are easiest to appreciate between services.",
-      "tip": "During Mass, view the cathedral from the square and come back later for the interior."
+      "tip": "During Mass, view the cathedral from the square and come back later for the interior.",
+      "manager": "Archdiocese of San José"
     },
     "area": "centro",
     "type": "church",
@@ -129,7 +134,8 @@
     "coordinates": {
       "lat": 9.93275,
       "lon": -84.07878889
-    }
+    },
+    "managerSource": "https://arquisanjose.com/parroquias/vicaria-san-jose/"
   },
   {
     "slug": "parque-central",
@@ -270,13 +276,15 @@
       "name": "Iglesia de La Merced",
       "address": "Avenida 4 y calle 12",
       "intro": "La torre neogótica de La Merced se ve desde el Parque Braulio Carrillo. Acérquese por la avenida 4 para combinar la fachada con las copas de los árboles.",
-      "tip": "El parque es un buen punto para encuadrar la torre completa sin retroceder hacia el tránsito."
+      "tip": "El parque es un buen punto para encuadrar la torre completa sin retroceder hacia el tránsito.",
+      "manager": "Parroquia Nuestra Señora de la Merced, Arquidiócesis de San José"
     },
     "en": {
       "name": "La Merced Church",
       "address": "Avenida 4 y calle 12",
       "intro": "La Merced’s Gothic Revival tower is visible from Braulio Carrillo Park. Approach along Avenida 4 to frame the façade above the trees.",
-      "tip": "Use the park to frame the entire tower without stepping back into traffic."
+      "tip": "Use the park to frame the entire tower without stepping back into traffic.",
+      "manager": "Our Lady of La Merced Parish, Archdiocese of San José"
     },
     "area": "oeste",
     "type": "church",
@@ -287,7 +295,8 @@
       "author": "Pequeño mar",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
+    },
+    "managerSource": "https://arquisanjose.com/parroquias/vicaria-san-jose/"
   },
   {
     "slug": "parque-braulio-carrillo",
@@ -399,13 +408,15 @@
       "name": "Plaza de la Democracia",
       "address": "Avenida Central, Cuesta de Moras",
       "intro": "La explanada escalonada conecta el Museo del Jade y el antiguo Cuartel Bellavista. Sus niveles permiten ver el museo desde varios ángulos.",
-      "tip": "Si prefiere evitar gradas, consulte el acceso de su museo antes de atravesar la explanada."
+      "tip": "Si prefiere evitar gradas, consulte el acceso de su museo antes de atravesar la explanada.",
+      "manager": "Museo Nacional de Costa Rica"
     },
     "en": {
       "name": "Democracy Square",
       "address": "Avenida Central, Cuesta de Moras",
       "intro": "The stepped public square connects the Jade Museum and the former Bellavista barracks. Its levels give several views of the museum building.",
-      "tip": "If you prefer to avoid steps, check your museum’s entrance before crossing the square."
+      "tip": "If you prefer to avoid steps, check your museum’s entrance before crossing the square.",
+      "manager": "National Museum of Costa Rica"
     },
     "area": "este",
     "type": "park",
@@ -420,7 +431,8 @@
     "coordinates": {
       "lat": 9.93278,
       "lon": -84.07218
-    }
+    },
+    "managerSource": "https://sinalevi.go.cr/ResultadosPronunciamiento/Informacion?param1=12602&param2=0"
   },
   {
     "slug": "iglesia-soledad",
@@ -428,13 +440,15 @@
       "name": "Iglesia de la Soledad",
       "address": "Calle 9, entre avenidas 4 y 6",
       "intro": "La fachada de La Soledad se abre hacia la plazoleta del Paseo de los Estudiantes. Mire las torres y el acceso desde el espacio peatonal.",
-      "tip": "Combine el exterior con un paseo por calle 9 y respete el silencio durante las celebraciones."
+      "tip": "Combine el exterior con un paseo por calle 9 y respete el silencio durante las celebraciones.",
+      "manager": "Parroquia Nuestra Señora de la Soledad, Arquidiócesis de San José"
     },
     "en": {
       "name": "La Soledad Church",
       "address": "Calle 9, between Avenida 4 and Avenida 6",
       "intro": "La Soledad’s façade opens onto the square at Paseo de los Estudiantes. Look at the towers and entrance from the pedestrian space.",
-      "tip": "Pair the exterior with a walk along Calle 9 and keep quiet during services."
+      "tip": "Pair the exterior with a walk along Calle 9 and keep quiet during services.",
+      "manager": "Our Lady of La Soledad Parish, Archdiocese of San José"
     },
     "area": "este",
     "type": "church",
@@ -445,7 +459,8 @@
       "author": "Rodtico21",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
+    },
+    "managerSource": "https://arquisanjose.com/parroquias/vicaria-san-jose/"
   },
   {
     "slug": "colegio-senoritas",
@@ -453,13 +468,15 @@
       "name": "Colegio Superior de Señoritas",
       "address": "Calle 3, entre avenidas 4 y 6",
       "intro": "La fachada del colegio permite incluir un capítulo de la historia de la educación femenina en el paseo del centro. Compare su frente con el entorno de la avenida 4.",
-      "tip": "Observe desde la acera pública y mantenga despejado el acceso escolar."
+      "tip": "Observe desde la acera pública y mantenga despejado el acceso escolar.",
+      "manager": "Colegio Superior de Señoritas, centro educativo público"
     },
     "en": {
       "name": "Colegio Superior de Señoritas",
       "address": "Calle 3, between Avenida 4 and Avenida 6",
       "intro": "The school façade adds a chapter of women’s education to a downtown walk. Compare its frontage with the surrounding buildings on Avenida 4.",
-      "tip": "View from the public sidewalk and keep the school entrance clear."
+      "tip": "View from the public sidewalk and keep the school entrance clear.",
+      "manager": "Colegio Superior de Señoritas, a public school"
     },
     "area": "este",
     "type": "exterior",
@@ -470,7 +487,8 @@
       "author": "Asamblea Legislativa de la República de Costa Rica",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
-    }
+    },
+    "managerSource": "https://www.visitcostarica.com/things-to-do/culture/historical-walks/san-jose"
   },
   {
     "slug": "parque-nacional",
@@ -478,13 +496,15 @@
       "name": "Parque Nacional de San José",
       "address": "Avenidas 1 y 3, calles 15 y 19",
       "intro": "El Monumento Nacional es la referencia principal del parque. Dé una vuelta para ver las figuras desde distintos lados y siga hacia la Biblioteca Nacional.",
-      "tip": "Este Parque Nacional está en el centro de la ciudad; use el enlace del parque urbano para orientarse."
+      "tip": "Este Parque Nacional está en el centro de la ciudad; use el enlace del parque urbano para orientarse.",
+      "manager": "Municipalidad de San José, Parques y Arboricultura Urbana"
     },
     "en": {
       "name": "San José National Park",
       "address": "Avenidas 1 y 3, calles 15 y 19",
       "intro": "The National Monument is the park’s main landmark. Circle it to see the figures from different sides, then carry on toward the National Library.",
-      "tip": "This National Park is downtown; use the urban park’s map link for directions."
+      "tip": "This National Park is downtown; use the urban park’s map link for directions.",
+      "manager": "Municipality of San José, Parks and Urban Forestry"
     },
     "area": "amon",
     "type": "park",
@@ -495,7 +515,8 @@
       "author": "Mariordo (Mario Roberto Durán Ortiz)",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
+    },
+    "managerSource": "https://www.msj.go.cr/servciud/servambi/Paginas/parques_arboricultura.aspx"
   },
   {
     "slug": "parque-espana",
@@ -503,13 +524,15 @@
       "name": "Parque España",
       "address": "Avenidas 3 y 7, junto a Casa Amarilla",
       "intro": "Los árboles del Parque España ofrecen sombra entre el Edificio Metálico y la Cancillería. Recórralo despacio para alternar las vistas del follaje y los edificios.",
-      "tip": "Busque el borde hacia Casa Amarilla para ver el contraste entre la vegetación y la fachada."
+      "tip": "Busque el borde hacia Casa Amarilla para ver el contraste entre la vegetación y la fachada.",
+      "manager": "Municipalidad de San José, Parques y Arboricultura Urbana"
     },
     "en": {
       "name": "España Park",
       "address": "Avenidas 3 y 7, beside Casa Amarilla",
       "intro": "España Park’s trees offer shade between the Metal Building and the foreign ministry. Take a slow walk to alternate leafy views with those of the neighboring buildings.",
-      "tip": "Use the edge near Casa Amarilla to frame the greenery against its façade."
+      "tip": "Use the edge near Casa Amarilla to frame the greenery against its façade.",
+      "manager": "Municipality of San José, Parks and Urban Forestry"
     },
     "area": "amon",
     "type": "park",
@@ -524,7 +547,8 @@
     "coordinates": {
       "lat": 9.93595,
       "lon": -84.073694
-    }
+    },
+    "managerSource": "https://www.msj.go.cr/servciud/servambi/Paginas/parques_arboricultura.aspx"
   },
   {
     "slug": "parque-morazan",
@@ -532,13 +556,15 @@
       "name": "Parque Morazán",
       "address": "Avenida 3, entre calles 5 y 9",
       "intro": "El Templo de la Música marca el centro del parque. Recorra su perímetro para ver la cúpula sobre las columnas y luego siga hacia el Parque España.",
-      "tip": "Para una foto simétrica del templete, sitúese al pie de su eje de acceso."
+      "tip": "Para una foto simétrica del templete, sitúese al pie de su eje de acceso.",
+      "manager": "Municipalidad de San José, Parques y Arboricultura Urbana"
     },
     "en": {
       "name": "Morazán Park",
       "address": "Avenida 3, entre calles 5 y 9",
       "intro": "The Temple of Music anchors the park. Walk around it for views of the dome above the columns before continuing to España Park.",
-      "tip": "For a symmetrical photo of the pavilion, line up with its approach."
+      "tip": "For a symmetrical photo of the pavilion, line up with its approach.",
+      "manager": "Municipality of San José, Parks and Urban Forestry"
     },
     "area": "amon",
     "type": "park",
@@ -549,7 +575,8 @@
       "author": "C T Johansson",
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
-    }
+    },
+    "managerSource": "https://www.msj.go.cr/servciud/servambi/Paginas/parques_arboricultura.aspx"
   },
   {
     "slug": "edificio-metalico",
@@ -557,13 +584,15 @@
       "name": "Edificio Metálico",
       "address": "Avenida 5 y calle 9",
       "intro": "Las piezas metálicas del edificio se fabricaron en Bélgica y se armaron en San José. Mire las uniones y el ritmo de las ventanas desde el lado del Parque España.",
-      "tip": "El edificio tiene uso escolar; el recorrido se hace desde la vía pública."
+      "tip": "El edificio tiene uso escolar; el recorrido se hace desde la vía pública.",
+      "manager": "Escuela Buenaventura Corrales, centro educativo público"
     },
     "en": {
       "name": "Metal Building",
       "address": "Avenida 5 y calle 9",
       "intro": "The building’s metal components were made in Belgium and assembled in San José. Look for the joints and repeated windows from the España Park side.",
-      "tip": "The building is used as a school; view it from the public street."
+      "tip": "The building is used as a school; view it from the public street.",
+      "manager": "Buenaventura Corrales School, a public school"
     },
     "area": "amon",
     "type": "exterior",
@@ -578,7 +607,8 @@
     "coordinates": {
       "lat": 9.93611111,
       "lon": -84.07444444
-    }
+    },
+    "managerSource": "https://www.visitcostarica.com/things-to-do/culture/historical-walks/san-jose"
   },
   {
     "slug": "casa-amarilla",
@@ -809,13 +839,15 @@
       "name": "Estadio Nacional de Costa Rica",
       "address": "Sector noroeste de La Sabana",
       "intro": "El estadio se reconoce por los grandes arcos de la cubierta. Desde La Sabana se puede encuadrar la estructura completa antes de acercarse a las puertas.",
-      "tip": "En día de partido o concierto, siga la puerta indicada en su boleto y acuerde dónde reunirse al salir."
+      "tip": "En día de partido o concierto, siga la puerta indicada en su boleto y acuerde dónde reunirse al salir.",
+      "manager": "Fideicomiso del Estadio Nacional, constituido por ICODER y el Banco Nacional de Costa Rica"
     },
     "en": {
       "name": "National Stadium of Costa Rica",
       "address": "Northwest La Sabana",
       "intro": "The stadium is recognizable by the large arches of its roof. Frame the entire structure from La Sabana before approaching the gates.",
-      "tip": "On a match or concert day, follow the gate on your ticket and arrange a meeting point for afterward."
+      "tip": "On a match or concert day, follow the gate on your ticket and arrange a meeting point for afterward.",
+      "manager": "National Stadium Trust, established by ICODER and Banco Nacional de Costa Rica"
     },
     "area": "sabana",
     "type": "venue",
@@ -826,7 +858,8 @@
       "author": "MadriCR",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
+    },
+    "managerSource": "https://www.icoder.go.cr/fileadmin/documentos/comisiones/ambiental/pgai_2021_2025/Plan_de_Gesti%C3%B3n_Ambiental_2021-2025.pdf"
   },
   {
     "slug": "museo-ciencias-naturales",
@@ -834,13 +867,17 @@
       "name": "Museo de Ciencias Naturales La Salle",
       "address": "Sabana Sur, Mata Redonda",
       "intro": "La colección de La Salle permite comparar animales, fósiles y minerales en una misma visita. Las vitrinas funcionan bien para un paseo con escolares.",
-      "tip": "Para combinarlo con La Sabana, deje margen para rodear el parque hasta el acceso de Sabana Sur."
+      "tip": "Para combinarlo con La Sabana, deje margen para rodear el parque hasta el acceso de Sabana Sur.",
+      "manager": "Museo de Ciencias Naturales La Salle",
+      "hours": "Lun–sáb 8:00–16:00; domingos y feriados 9:00–17:00."
     },
     "en": {
       "name": "La Salle Natural Sciences Museum",
       "address": "Sabana Sur, Mata Redonda",
       "intro": "La Salle’s collection brings animals, fossils and minerals into one visit. The display cases make it a good stop with school-age children.",
-      "tip": "To pair it with La Sabana, allow time to get around the park to the Sabana Sur approach."
+      "tip": "To pair it with La Sabana, allow time to get around the park to the Sabana Sur approach.",
+      "manager": "La Salle Natural Sciences Museum",
+      "hours": "Mon–Sat 8 am–4 pm; Sundays and holidays 9 am–5 pm."
     },
     "area": "sabana",
     "type": "venue",
@@ -852,7 +889,8 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
-    "official": "https://si.cultura.cr/es/infraestructura/museo-de-ciencias-naturales-la-salle"
+    "official": "https://si.cultura.cr/es/infraestructura/museo-de-ciencias-naturales-la-salle",
+    "managerSource": "https://si.cultura.cr/es/infraestructura/museo-de-ciencias-naturales-la-salle"
   },
   {
     "slug": "cementerio-general",
@@ -860,13 +898,15 @@
       "name": "Cementerio General de San José",
       "address": "Avenida 10, sector oeste",
       "intro": "Las esculturas y mausoleos muestran distintos estilos de arte funerario. Recorra las calles internas con calma y deje paso a las familias.",
-      "tip": "Respete las ceremonias y pregunte por las normas de fotografía antes de acercarse a las tumbas."
+      "tip": "Respete las ceremonias y pregunte por las normas de fotografía antes de acercarse a las tumbas.",
+      "manager": "Junta de Protección Social (JPS)"
     },
     "en": {
       "name": "San José General Cemetery",
       "address": "Avenida 10, west side",
       "intro": "Sculptures and mausoleums display different styles of funerary art. Walk the internal lanes slowly and give families space.",
-      "tip": "Respect ceremonies and ask about photography rules before approaching graves."
+      "tip": "Respect ceremonies and ask about photography rules before approaching graves.",
+      "manager": "Social Protection Board (JPS)"
     },
     "area": "oeste",
     "type": "exterior",
@@ -877,7 +917,8 @@
       "author": "Antonio Solera",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
-    }
+    },
+    "managerSource": "https://admin.app.jps.go.cr/quienes-somos"
   },
   {
     "slug": "parque-paz",
@@ -885,13 +926,15 @@
       "name": "Parque de la Paz",
       "address": "San Sebastián, al sur del centro",
       "intro": "Los espacios abiertos y las instalaciones deportivas hacen de este parque una salida distinta del circuito de museos. Elija la zona del parque antes de iniciar el traslado.",
-      "tip": "Para caminar en el parque, empiece por los senderos cercanos al acceso que usará al regresar."
+      "tip": "Para caminar en el parque, empiece por los senderos cercanos al acceso que usará al regresar.",
+      "manager": "Instituto Costarricense del Deporte y la Recreación (ICODER)"
     },
     "en": {
       "name": "Peace Park",
       "address": "south of downtown",
       "intro": "Open spaces and sports facilities make this park a different outing from the museum circuit. Choose the area you want to visit before traveling.",
-      "tip": "For a walk, start with the paths near the entrance you will use on the way back."
+      "tip": "For a walk, start with the paths near the entrance you will use on the way back.",
+      "manager": "Costa Rican Institute of Sport and Recreation (ICODER)"
     },
     "area": "sur",
     "type": "park",
@@ -902,7 +945,8 @@
       "author": "Emabcr",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-    }
+    },
+    "managerSource": "https://icoder.go.cr/parques-recreativos/parque-la-paz"
   },
   {
     "slug": "gran-hotel",
@@ -910,13 +954,15 @@
       "name": "Gran Hotel Costa Rica",
       "address": "Avenida 2 y calle 3, Plaza Juan Mora Fernández",
       "intro": "El Gran Hotel enmarca la plaza frente al Teatro Nacional. Desde el espacio público, mire cómo el hotel y la fachada del teatro forman dos frentes enfrentados del mismo paseo.",
-      "tip": "Para fotografiar la esquina del hotel y su relación con la plaza, colóquese hacia el borde del teatro."
+      "tip": "Para fotografiar la esquina del hotel y su relación con la plaza, colóquese hacia el borde del teatro.",
+      "manager": "Gran Hotel Costa Rica, Curio Collection by Hilton"
     },
     "en": {
       "name": "Gran Hotel Costa Rica",
       "address": "Avenida 2 and Calle 3, Plaza Juan Mora Fernández",
       "intro": "The Gran Hotel frames the square opposite the National Theatre. From public space, see how the hotel and the theatre façade face each other across the same pedestrian area.",
-      "tip": "To photograph the hotel corner in context, take a position near the theatre side of the square."
+      "tip": "To photograph the hotel corner in context, take a position near the theatre side of the square.",
+      "manager": "Gran Hotel Costa Rica, Curio Collection by Hilton"
     },
     "area": "centro",
     "type": "exterior",
@@ -926,7 +972,8 @@
       "source": "https://commons.wikimedia.org/wiki/File:GranHotelCostaRica.JPG",
       "author": "User: (WT-shared) Shoestring at wts wikivoyage",
       "license": "Public domain"
-    }
+    },
+    "managerSource": "https://www.hilton.com/en/hotels/sjocuqq-gran-hotel-costa-rica/"
   },
   {
     "slug": "alianza-francesa",
@@ -1000,7 +1047,18 @@
       "transit": "From Casa Amarilla, follow Calle 11 north for two avenues to the Avenida 9 corner.",
       "question": "What should I look for on the veranda?",
       "answer": "Look for the wood columns and capitals. View them from the corner before entering the gallery."
-    }
+    },
+    "gallery": [
+      {
+        "path": "/images/alrededores/casa-talentum-interior.webp",
+        "source": "https://galeriatalentum.com/quienes-somos",
+        "author": "Galería Talentum",
+        "caption": {
+          "es": "Pasillo interior de Casa Talentum con obras expuestas",
+          "en": "Interior hallway at Casa Talentum with artwork on display"
+        }
+      }
+    ]
   },
   {
     "slug": "calderon-guardia",
