@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import { localizedPath, hreflangAlternates, t, type Locale } from '../i18n';
 interface Props {
+  attraction?: string;
   title: string;
   description: string;
   locale?: Locale;
@@ -12,6 +13,7 @@ interface Props {
   noindex?: boolean;
 }
 const {
+  attraction,
   title,
   description,
   locale = 'es',
@@ -75,22 +77,30 @@ const webPageSchema = site && canonical ? {
 <body>
 <header class="site-header">
   <div class="wrap nav">
-    <a class="brand" href={localizedPath('', locale)}><img src="/icons/logo.svg" alt="Logo Guía Mercado Central" /><span>Mercado Central<br/><small>San José</small></span></a>
+    {attraction ? <a class="brand attraction" href="#inicio">{attraction}</a> : (<a class="brand" href={localizedPath('', locale)}><img src="/icons/logo.svg" alt="Logo Guía Mercado Central" /><span>Mercado Central<br/><small>San José</small></span></a>)}
     <nav class="nav-links" aria-label={locale==='en'?'Main navigation':'Navegación principal'}>
-      <a href={navHref('historia')}>{U.nav.historia}</a><a href={navHref('historias')}>{U.nav.historias}</a><a href={navHref('visita')}>{U.nav.visita}</a><a href={navHref('comer')}>{U.nav.comer}</a><a href={navHref('servicios')}>{U.nav.servicios}</a><a href={navHref('llegar')}>{U.nav.llegar}</a><a href={navHref('faq')}>{U.nav.faq}</a>
+      {attraction ? <>
+        <a href="#ver">{locale==='en'?'Highlights':'Qué ver'}</a>
+        <a href="#ruta">{locale==='en'?'Itinerary':'Recorrido'}</a>
+        <a href="#horario">{locale==='en'?'Hours':'Horario'}</a>
+        <a href="#mapa">{locale==='en'?'Map':'Mapa'}</a>
+        <a href="#faq">{U.nav.faq}</a>
+      </> : <><a href={navHref('historia')}>{U.nav.historia}</a><a href={navHref('historias')}>{U.nav.historias}</a><a href={navHref('visita')}>{U.nav.visita}</a><a href={navHref('comer')}>{U.nav.comer}</a><a href={navHref('servicios')}>{U.nav.servicios}</a><a href={navHref('llegar')}>{U.nav.llegar}</a><a href={navHref('faq')}>{U.nav.faq}</a></>}
       <a href={localizedPath('alrededores', locale)}>{locale === 'en' ? 'Nearby' : 'Alrededores'}</a>
       <a class="lang-switch" href={switchHref} hreflang={otherLocale} aria-label={U.langSwitch.label}>{U.langSwitch.to}</a>
     </nav>
   </div>
 </header>
-<main><slot /></main>
+<main id="inicio"><slot /></main>
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
+      {attraction ? <p><strong>{attraction}</strong></p> : <>
       <img src="/icons/logo.svg" alt="" width="54" height="54" />
       <p><strong>{U.siteName}</strong></p>
       <p>{U.footer.disclaimer1}</p>
       <p>{U.footer.disclaimer2}</p>
+      </>}
       <p>{U.footer.imageRightsPrefix}<a href={localizedPath('creditos-fotograficos', locale)}>{U.footer.imageRightsPage}</a>{U.footer.imageRightsSuffix}</p>
     </div>
     <div>
@@ -99,7 +109,7 @@ const webPageSchema = site && canonical ? {
         <a href={localizedPath('terminos', locale)}>{U.footer.legalLinks.terminos}</a>
         <a href={localizedPath('configuracion-de-cookies', locale)}>{U.footer.legalLinks.cookies}</a>
       </div>
-      <p style="margin-top:26px">{U.footer.copyright}</p>
+      <p style="margin-top:26px">{attraction ? '© 2026 · ' + attraction : U.footer.copyright}</p>
       <p>{U.footer.nonofficial}</p>
     </div>
   </div>
@@ -110,3 +120,9 @@ if('serviceWorker' in navigator){ window.addEventListener('load',function(){ nav
 </script>
 </body>
 </html>
+
+<style>
+  .attraction{line-height:1.18;max-width:34ch}
+  .nav:has(.attraction){flex-wrap:wrap;padding-block:12px;gap:12px}
+  @media(max-width:900px){.site-header:has(.attraction){position:static}}
+</style>

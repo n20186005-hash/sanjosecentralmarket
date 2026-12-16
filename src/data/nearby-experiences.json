@@ -1,0 +1,542 @@
+{
+  "teatro-nacional": {
+    "next": "gran-hotel",
+    "es": {
+      "title": "El café en el escenario",
+      "experience": "Busque en la pintura de la cosecha quién trabaja en primer plano y qué paisaje queda detrás. Al salir, mire las esculturas de la fachada y piense qué imagen del país recibía al público de 1897.",
+      "when": "Llegue antes del recorrido para ver el pórtico sin la fila de una función.",
+      "choice": "Para ver el vestíbulo elija la visita guiada. Para escuchar la sala en uso, reserve una función y deje la arquitectura exterior para antes."
+    },
+    "en": {
+      "title": "Coffee on stage",
+      "experience": "In the harvest painting, look at who is working in the foreground and what lies behind them. Back outside, consider how the figures on the façade presented the country to audiences in 1897.",
+      "when": "Arrive before your tour to study the portico without a performance queue.",
+      "choice": "Choose a tour for the foyer. To hear the hall in use, book a performance and see the exterior beforehand."
+    }
+  },
+  "plaza-cultura": {
+    "next": "museo-oro",
+    "es": {
+      "title": "Dos niveles de ciudad",
+      "experience": "Siga con la vista a quienes cruzan la plaza desde Avenida Central. Luego busque el descenso a los museos. El techo de las salas subterráneas es también un espacio de encuentro cotidiano.",
+      "when": "Pase a primera hora para encuadrar el teatro y vuelva al mediodía para ver el movimiento peatonal.",
+      "choice": "Quédese arriba para observar la vida de la avenida. Si busca objetos precolombinos, reserve la mayor parte del tiempo para bajar."
+    },
+    "en": {
+      "title": "A city on two levels",
+      "experience": "Follow the flow of pedestrians from Avenida Central, then find the descent to the museums. The roof over the underground galleries doubles as an everyday meeting place.",
+      "when": "Come early to frame the theatre and return at lunchtime to see the pedestrian traffic.",
+      "choice": "Stay above ground to watch street life. For pre-Columbian objects, save most of your time for the galleries below."
+    }
+  },
+  "museo-oro": {
+    "next": "teatro-nacional",
+    "es": {
+      "title": "Cómo se llevaba el oro",
+      "experience": "Elija un animal pequeño y busque el punto de suspensión. Imagine cómo colgaría sobre el cuerpo y compare su silueta con otra figura de frente. La orientación cambia lo que se distingue a distancia.",
+      "when": "Baje al comienzo de su franja de entrada y deje la plaza para después.",
+      "choice": "Si le atrae la orfebrería, dedique más tiempo a las uniones y superficies. Para seguir la historia del dinero, pase antes a la colección numismática."
+    },
+    "en": {
+      "title": "How gold was worn",
+      "experience": "Pick a small animal pendant and find its suspension point. Imagine how it hung on the body, then compare its outline with a front-facing figure. Orientation changes what reads clearly at a distance.",
+      "when": "Go downstairs at the beginning of your ticket slot and save the square for later.",
+      "choice": "For metalwork, linger over joints and surface finishes. For the history of money, move on to the coin collection sooner."
+    }
+  },
+  "catedral-metropolitana": {
+    "next": "parque-central",
+    "es": {
+      "title": "De la calle a la nave",
+      "experience": "Desde el pórtico siga la línea de las columnas hacia el altar. Mire después el color que proyectan los vitrales en los laterales. Vuelva a la puerta para apreciar cuánto se atenúa el ruido del centro.",
+      "when": "Entre después de que salga la congregación y antes de la siguiente celebración.",
+      "choice": "Si solo busca la silueta urbana, basta el frente del parque. Para apreciar la luz de los vitrales, vuelva de día entre misas."
+    },
+    "en": {
+      "title": "From street to nave",
+      "experience": "Follow the line of columns from the portico toward the altar. Look for colour from the stained glass along the sides. Return to the door to hear how much downtown noise falls away inside.",
+      "when": "Enter after the congregation has dispersed and before the next service.",
+      "choice": "The park side gives you the skyline. For light through the stained glass, return between services during daylight."
+    }
+  },
+  "parque-central": {
+    "next": "teatro-melico",
+    "es": {
+      "title": "La plaza desde sus bordes",
+      "experience": "Ubique primero las columnas de la catedral y después la marquesina del teatro. Esos dos frentes ayudan a orientarse incluso cuando las vallas impiden ver el quiosco.",
+      "when": "Recorra el perímetro con luz y evite coincidir con la salida de una función.",
+      "choice": "Mientras haya obras, incorpore el parque al trayecto entre edificios. Para descansar bajo árboles elija Morazán."
+    },
+    "en": {
+      "title": "Reading the square from its edges",
+      "experience": "Find the cathedral columns and then the theatre marquee. These two façades help you get your bearings even when barriers obscure the bandstand.",
+      "when": "Walk the perimeter in daylight, away from the rush after a show.",
+      "choice": "During construction use the park as a link between buildings. For a shaded break, head to Morazán."
+    }
+  },
+  "teatro-melico": {
+    "next": "catedral-metropolitana",
+    "es": {
+      "title": "Una esquina de teatro",
+      "experience": "Lea la cartelera a nivel de calle y retroceda por la acera para distinguir los pisos superiores. Compare el tamaño de las letras pensado para el peatón con el del edificio visto desde el parque.",
+      "when": "Vea la fachada de día y vuelva a la hora de apertura de puertas indicada para su función.",
+      "choice": "La esquina se aprecia en un paseo breve. Si le interesa el teatro popular, escoja primero una obra y organice la cena según su duración."
+    },
+    "en": {
+      "title": "A theatre on the corner",
+      "experience": "Read the programme at street level, then step back along the pavement to pick out the upper floors. Compare the lettering aimed at passers-by with the scale of the building seen from the park.",
+      "when": "See the façade in daylight and return when doors open for your show.",
+      "choice": "A short walk covers the corner. For a taste of popular theatre, choose a production first and time dinner around its running time."
+    }
+  },
+  "correos": {
+    "next": "steinvorth",
+    "es": {
+      "title": "El correo a dos escalas",
+      "experience": "Desde la acera opuesta siga el remate del edificio hasta el eje de la entrada. Al acercarse, observe cómo la decoración enmarca la puerta por donde todavía se hacen trámites cotidianos.",
+      "when": "Para enviar una postal, consulte primero la jornada de ventanilla y haga las fotos al salir.",
+      "choice": "Si colecciona sellos, pregunte por servicios filatélicos antes de hacer fila. Para ver la arquitectura basta el paseo exterior."
+    },
+    "en": {
+      "title": "The post office at two scales",
+      "experience": "Trace the roofline from the opposite pavement to the entrance axis. Up close, notice how the decoration frames the door people still use for everyday errands.",
+      "when": "To mail a postcard, check counter hours first and take photographs afterwards.",
+      "choice": "Stamp collectors should ask about philatelic services before joining a queue. The architecture can be enjoyed entirely from outside."
+    }
+  },
+  "steinvorth": {
+    "next": "correos",
+    "es": {
+      "title": "Un safari sobre los escaparates",
+      "experience": "Elija un relieve animal y siga las hojas que lo rodean hasta la ventana siguiente. Doble la esquina para comprobar dónde se repite el motivo y dónde cambia al pasar de una fachada a otra.",
+      "when": "Busque luz lateral para que las sombras dibujen los relieves sobre las tiendas.",
+      "choice": "Merece una pausa si le gusta descubrir detalles pequeños. Si va de compras, consulte el horario del local concreto antes de entrar."
+    },
+    "en": {
+      "title": "A safari above the shopfronts",
+      "experience": "Pick an animal relief and trace the surrounding leaves to the next window. Turn the corner to see where the pattern repeats and where it changes between façades.",
+      "when": "Look for side light that casts shadows across the reliefs above the shops.",
+      "choice": "Pause here for small decorative discoveries. If shopping is your aim, check the hours of the individual business."
+    }
+  },
+  "iglesia-merced": {
+    "next": "parque-braulio-carrillo",
+    "es": {
+      "title": "De la aguja al arco",
+      "experience": "Desde el parque dibuje con la mirada la silueta de la torre. Acérquese por el cruce y busque la misma punta en los arcos de las ventanas. Esa repetición une la escala del barrio con la del peatón.",
+      "when": "Aproveche un claro de día para distinguir la aguja contra el cielo antes de acercarse.",
+      "choice": "Para comparar estilos religiosos combine este perfil neogótico con el pórtico clásico de la catedral. Si hay culto, haga la comparación desde fuera."
+    },
+    "en": {
+      "title": "From spire to arch",
+      "experience": "Trace the outline of the tower from the park. Use the crossing and find the same point in the window arches up close. The repetition links the skyline to details at street level.",
+      "when": "Choose a bright spell to pick out the spire against the sky before approaching.",
+      "choice": "For contrasting church styles, pair this Gothic Revival outline with the cathedral’s classical portico. During worship compare them from outside."
+    }
+  },
+  "parque-braulio-carrillo": {
+    "next": "iglesia-merced",
+    "es": {
+      "title": "La esfera y la torre",
+      "experience": "Cambie de sendero hasta que la esfera de piedra quede delante de la torre. Dé unos pasos a un lado y verá separarse las dos formas, una a ras de suelo y otra sobre los árboles.",
+      "when": "Vaya de día después de pasar por los puestos del mercado para hacer una pausa corta.",
+      "choice": "Es una parada útil para ver La Merced completa. Si quiere recorrer senderos largos, reserve otro tramo para La Sabana."
+    },
+    "en": {
+      "title": "Sphere and tower",
+      "experience": "Change paths until the stone sphere sits in front of the church tower. Take a few steps sideways to separate the two shapes, one at ground level and the other above the trees.",
+      "when": "Stop in daylight after browsing the market stalls for a short break.",
+      "choice": "This is a useful stop for a full view of La Merced. For longer trails set aside a separate outing to La Sabana."
+    }
+  },
+  "museo-nacional": {
+    "next": "plaza-democracia",
+    "es": {
+      "title": "Del cuartel a las vitrinas",
+      "experience": "Observe el grosor del muro de Bellavista antes de entrar. En las salas, elija una pieza de piedra y lea dónde apareció. Al salir, compare esa escala humana con la función defensiva del conjunto.",
+      "when": "Entre al inicio de la jornada y deje las terrazas para el regreso, sin presión por la última admisión.",
+      "choice": "Elija este museo para situar varias épocas en un mismo recorrido. Para estudiar un material en profundidad, dé más tiempo al Jade."
+    },
+    "en": {
+      "title": "From barracks to display cases",
+      "experience": "Look at the thickness of the Bellavista walls on arrival. Inside, choose a stone object and read where it was found. On leaving, compare that human scale with the defensive character of the complex.",
+      "when": "Enter early in the day and leave the terraces for the return without worrying about last admission.",
+      "choice": "Choose this museum for several periods in one visit. To explore one material in depth, give more time to the Jade Museum."
+    }
+  },
+  "museo-jade": {
+    "next": "museo-nacional",
+    "es": {
+      "title": "El trabajo detrás del brillo",
+      "experience": "Compare dos colgantes de tonos distintos. Localice las perforaciones y los bordes pulidos antes de leer las fichas. Busque luego una figura parecida en cerámica para ver qué cambia con el material.",
+      "when": "Empiece temprano si piensa entrar también en Bellavista y compruebe primero qué museo cierra antes.",
+      "choice": "Es la mejor de las dos paradas para mirar piezas pequeñas con calma. Para una historia general del país, empiece en el Museo Nacional."
+    },
+    "en": {
+      "title": "The work behind the shine",
+      "experience": "Compare pendants of two different shades. Find the drill holes and polished edges before reading the labels. Then look for a similar figure in pottery to see what changes with the material.",
+      "when": "Start early if also visiting Bellavista and first check which museum closes earlier.",
+      "choice": "This is the stronger choice for close study of small objects. For a broad history of the country, start at the National Museum."
+    }
+  },
+  "plaza-democracia": {
+    "next": "museo-jade",
+    "es": {
+      "title": "Dos museos frente a frente",
+      "experience": "Desde un descanso mire el volumen compacto del Jade y gire hacia los muros del antiguo cuartel. Cambie de nivel para ver cómo la pendiente altera la altura aparente de ambos edificios.",
+      "when": "Use la plaza antes de la primera entrada de museo, cuando aún puede cambiar el orden de la visita.",
+      "choice": "Para una panorámica basta un descanso intermedio. Si lleva equipaje, busque la calle lateral de su museo antes de subir gradas."
+    },
+    "en": {
+      "title": "Two museums in view",
+      "experience": "From a landing look at the compact mass of the Jade Museum, then turn toward the old barracks walls. Change level to see how the slope alters the apparent height of both buildings.",
+      "when": "Use the square before your first museum entry while you can still change the order.",
+      "choice": "A middle landing is enough for a panorama. With luggage, locate the side street for your museum before tackling the steps."
+    }
+  },
+  "iglesia-soledad": {
+    "next": "colegio-senoritas",
+    "es": {
+      "title": "Las torres como referencia",
+      "experience": "Camine unos pasos por el paseo y vuelva la vista hacia las torres. De cerca se aprecia la textura de la piedra, mientras que a distancia el frente sirve para orientarse entre comercios.",
+      "when": "Pase con luz natural entre celebraciones para ver la piedra y, si está abierta, la nave.",
+      "choice": "Inclúyala si recorre el Paseo de los Estudiantes. Para una pausa silenciosa, espere a que termine la actividad en la puerta."
+    },
+    "en": {
+      "title": "The towers as a landmark",
+      "experience": "Walk a short way down the promenade and look back toward the towers. Up close the stone texture stands out, while from a distance the front helps you navigate among the shops.",
+      "when": "Come in daylight between services for the stonework and, if open, the nave.",
+      "choice": "Include it on a Paseo de los Estudiantes walk. For a quiet pause wait until the doorway clears."
+    }
+  },
+  "colegio-senoritas": {
+    "next": "iglesia-soledad",
+    "es": {
+      "title": "El ritmo del colegio",
+      "experience": "Cuente las ventanas a cada lado del eje central. Pase luego a una vista oblicua para apreciar cómo las columnas marcan la entrada frente a las series de aulas.",
+      "when": "Evite las horas de entrada y salida de estudiantes para observar el edificio sin ocupar el acceso.",
+      "choice": "Súmelo a una caminata de arquitectura educativa junto al Edificio Metálico. Si busca interiores históricos, elija un museo."
+    },
+    "en": {
+      "title": "The rhythm of a school façade",
+      "experience": "Count the windows either side of the central axis. Move to an oblique view to see how the columns distinguish the entrance from the repeated classroom bays.",
+      "when": "Avoid school arrival and dismissal times so the entrance stays clear.",
+      "choice": "Pair it with the Metal Building for school architecture. For historic interiors choose a museum."
+    }
+  },
+  "parque-nacional": {
+    "next": "biblioteca-nacional",
+    "es": {
+      "title": "Dar la vuelta al monumento",
+      "experience": "Rodee el grupo escultórico sin perder de vista los gestos de las figuras. Desde atrás se distinguen cuerpos que se superponen en la vista frontal. Lea la placa al final para identificar la escena.",
+      "when": "Aproveche la mañana para caminar bajo los árboles antes de entrar en la biblioteca.",
+      "choice": "Vale la pena detenerse si le interesa la memoria cívica. Para seguir la historia del transporte salga hacia la estación."
+    },
+    "en": {
+      "title": "Walking around the monument",
+      "experience": "Circle the sculpture group, following the figures’ gestures. From behind you can separate bodies that overlap in the frontal view. Read the plaque last to identify the scene.",
+      "when": "Use the morning for a walk under the trees before going to the library.",
+      "choice": "Pause here for civic history. For transport history take the exit toward the station."
+    }
+  },
+  "parque-espana": {
+    "next": "casa-amarilla",
+    "es": {
+      "title": "Marcos entre las ramas",
+      "experience": "Busque una abertura en la copa de los árboles para aislar el amarillo de la Cancillería. Cambie de sendero hasta que aparezcan las ventanas alineadas de la escuela. El parque funciona como mirador a ambos edificios.",
+      "when": "Pase cuando haya luz sobre las fachadas y sombra en los senderos para distinguir los colores.",
+      "choice": "Elija este parque para una pausa arbolada. Si quiere una vista abierta de columnas y cielo, siga a Morazán."
+    },
+    "en": {
+      "title": "Frames between the branches",
+      "experience": "Find a gap in the canopy to isolate the yellow of the foreign ministry. Change paths until the rows of school windows appear. The park doubles as a viewpoint for both buildings.",
+      "when": "Look for sun on the façades and shade on the paths to bring out the colours.",
+      "choice": "Choose this park for a leafy break. For an open view of columns against sky, continue to Morazán."
+    }
+  },
+  "parque-morazan": {
+    "next": "parque-espana",
+    "es": {
+      "title": "La música sin paredes",
+      "experience": "Mire a través de dos columnas del templo y cambie de posición hasta que la calle quede enmarcada entre ellas. Escuche cómo cambia el sonido del tránsito al alejarse hacia los árboles.",
+      "when": "Para apreciar la planta del templo vaya antes de un montaje. Para oír música consulte la programación cultural.",
+      "choice": "Es una buena primera parada para entender cómo se usa una plaza para espectáculos. Para ver arquitectura escolar siga al Parque España."
+    },
+    "en": {
+      "title": "Music without walls",
+      "experience": "Look through two columns of the temple and shift until they frame the street. Listen to how the sound of traffic changes as you move toward the trees.",
+      "when": "Come before event setup to see the layout. For live music check the cultural programme.",
+      "choice": "Start here to see how a square accommodates performances. Continue to Parque España for school architecture."
+    }
+  },
+  "edificio-metalico": {
+    "next": "parque-espana",
+    "es": {
+      "title": "Una escuela por piezas",
+      "experience": "Escoja un tramo entre ventanas y busque otro idéntico. Observe las juntas que separan las piezas metálicas y cómo el mismo módulo se adapta junto a la entrada.",
+      "when": "Busque luz oblicua fuera de los movimientos de alumnos para distinguir las juntas.",
+      "choice": "Es una parada para quien disfruta descifrando cómo se construyó un edificio. Para sentarse a dibujarlo use el parque."
+    },
+    "en": {
+      "title": "A school assembled in pieces",
+      "experience": "Pick a bay between windows and find its twin. Look for joints separating the metal parts and see how the same module changes near the entrance.",
+      "when": "Choose angled light outside school arrival and dismissal times to pick out the seams.",
+      "choice": "Stop if you enjoy working out how a building was assembled. Use the park to sit and sketch it."
+    }
+  },
+  "casa-amarilla": {
+    "next": "casa-talentum",
+    "es": {
+      "title": "El jardín como antesala",
+      "experience": "Alinee el jardín con el pórtico desde el espacio público. Muévase hacia un costado para distinguir cuánto retrocede la entrada con respecto al plano amarillo de la fachada.",
+      "when": "Pase de día antes de seguir hacia las casas de Otoya, con tiempo para mirar desde el parque.",
+      "choice": "Interesa por el contraste entre la sede diplomática y las viviendas del barrio. Para entrar en una casa con arte, siga hacia Talentum durante su horario."
+    },
+    "en": {
+      "title": "The garden as a forecourt",
+      "experience": "Line up the garden and portico from public space. Move sideways to see how far the entrance recedes from the yellow plane of the façade.",
+      "when": "Visit in daylight before heading to the houses of Otoya, leaving time for the view from the park.",
+      "choice": "The contrast between diplomatic headquarters and neighbourhood homes is the draw. To enter a house displaying art, continue to Talentum during gallery hours."
+    }
+  },
+  "museo-arte-diseno": {
+    "next": "parque-nacional",
+    "es": {
+      "title": "Arte dentro de la fábrica",
+      "experience": "Elija una instalación y observe dónde termina la obra y empieza la arquitectura industrial. Dé unos pasos atrás para incluir techo y suelo. Lea la ficha y vuelva a mirar el espacio vacío alrededor.",
+      "when": "Revise las fechas de exposición antes de salir para evitar un cambio de montaje.",
+      "choice": "Si le interesa una obra concreta, confirme la sala abierta. Si le atrae el pasado industrial, incluya los espacios habilitados del CENAC."
+    },
+    "en": {
+      "title": "Art inside a factory",
+      "experience": "Choose an installation and look for the boundary between artwork and industrial architecture. Step back to include ceiling and floor. Read the label and look again at the empty space around it.",
+      "when": "Check exhibition dates before leaving to avoid a changeover.",
+      "choice": "For a particular work, confirm its gallery is open. For industrial history include the accessible parts of CENAC."
+    }
+  },
+  "estacion-atlantico": {
+    "next": "parque-nacional",
+    "es": {
+      "title": "La llegada en tren",
+      "experience": "Observe el cuerpo de entrada desde la calle y siga la dirección de la fachada hacia las vías visibles. Imagine el cambio de escala entre el andén de llegada y los senderos del parque cercano.",
+      "when": "Si viaja, deje el paseo exterior para después de comprobar la salida y el andén.",
+      "choice": "El edificio basta para un paseo ferroviario breve. Para subir al tren organice el día según el servicio concreto de INCOFER."
+    },
+    "en": {
+      "title": "Arriving by train",
+      "experience": "Study the entrance block from the street and follow the façade toward the visible tracks. Picture the change in scale between an arrival platform and the paths of the nearby park.",
+      "when": "If travelling, check departure and platform before spending time outside.",
+      "choice": "The building is enough for a brief railway walk. To ride, plan around the specific INCOFER service."
+    }
+  },
+  "biblioteca-nacional": {
+    "next": "estacion-atlantico",
+    "es": {
+      "title": "Una ciudad en los periódicos",
+      "experience": "Elija una fecha de la historia local y búsquela en el catálogo de prensa. Anote el título y la edición y pregunte por la copia disponible. Después busque en el parque un lugar citado en la noticia.",
+      "when": "Consulte el catálogo antes de salir y llegue con margen para solicitar material en sala.",
+      "choice": "Dedique una sesión a la biblioteca si lleva una pregunta de investigación. Para una parada visual basta la fachada frente al parque."
+    },
+    "en": {
+      "title": "A city in the newspapers",
+      "experience": "Choose a date in local history and search the newspaper catalogue. Note the title and issue and ask which copy is available. Afterwards look in the park for a place mentioned in the report.",
+      "when": "Search before leaving and allow time to request material in the reading room.",
+      "choice": "Allow a full session if you have a research question. For a visual stop the frontage facing the park is enough."
+    }
+  },
+  "museo-ninos": {
+    "next": "correos",
+    "es": {
+      "title": "Un experimento en familia",
+      "experience": "Antes de tocar un módulo, pida a cada niño que anticipe qué pasará. Repitan la prueba cambiando una sola cosa y dejen que expliquen el resultado al salir entre las torres.",
+      "when": "Entre temprano y haga la actividad que más ilusión les hace antes de la primera pausa.",
+      "choice": "Elija pocas salas si los niños disfrutan repitiendo experimentos. Para ver animales conservados y fósiles considere La Salle."
+    },
+    "en": {
+      "title": "A family experiment",
+      "experience": "Before using an exhibit, ask each child to predict what will happen. Repeat the test changing one thing and let them explain the result as you leave between the towers.",
+      "when": "Arrive early and do the activity the children most look forward to before the first break.",
+      "choice": "Choose fewer rooms if the children like repeating experiments. For preserved animals and fossils consider La Salle."
+    }
+  },
+  "la-sabana": {
+    "next": "museo-arte-costarricense",
+    "es": {
+      "title": "Del aeropuerto al parque",
+      "experience": "Comience junto a la antigua terminal y mire la extensión abierta que hoy ocupan deportistas. Siga un sendero paralelo a las canchas y vuelva la vista hacia el museo para medir la distancia recorrida.",
+      "when": "Camine temprano y deje las salas del museo para la parte más calurosa del paseo.",
+      "choice": "El sector este combina arte y paseo corto. Para una caminata deportiva elija como meta los arcos del estadio."
+    },
+    "en": {
+      "title": "From airport to park",
+      "experience": "Start beside the old terminal and look across the open ground now used by athletes. Follow a path alongside the pitches and look back at the museum to gauge how far you have walked.",
+      "when": "Walk early and save the museum galleries for the hottest part of the outing.",
+      "choice": "The eastern side combines art with a short stroll. For a longer fitness walk aim for the stadium arches."
+    }
+  },
+  "museo-arte-costarricense": {
+    "next": "la-sabana",
+    "es": {
+      "title": "Leer el Salón Dorado",
+      "experience": "Siga una escena del relieve hasta el punto donde empieza la siguiente. Compare la narración continua con una obra individual de las salas y salga a mirar el edificio como antigua terminal.",
+      "when": "Visite el salón al principio si está disponible y vuelva al parque con luz para ver la terminal.",
+      "choice": "Elija este museo si quiere unir arte e historia de la aviación en una visita. Para instalaciones actuales consulte también el MADC."
+    },
+    "en": {
+      "title": "Reading the Golden Room",
+      "experience": "Follow one relief scene to the point where the next begins. Compare the continuous narrative with a single gallery work, then go outside to see the building as a former terminal.",
+      "when": "Visit the room first if available and return to the park in daylight for the terminal view.",
+      "choice": "Choose this museum to combine art with aviation history. For current installations also check MADC."
+    }
+  },
+  "estadio-nacional": {
+    "next": "la-sabana",
+    "es": {
+      "title": "Los arcos en movimiento",
+      "experience": "Siga el sendero exterior y observe cuándo los dos arcos parecen juntarse. Al llegar al siguiente ángulo busque la numeración de puertas para relacionar la cubierta con el recorrido de la afición.",
+      "when": "Para fotos elija un día sin evento. Para un partido calcule la llegada según la apertura de su puerta.",
+      "choice": "Vaya por la arquitectura si ya recorre La Sabana. Si desea ver las gradas desde dentro, planifique la visita alrededor de un evento con entrada."
+    },
+    "en": {
+      "title": "Arches in motion",
+      "experience": "Follow the outside path and watch for the point where the two arches appear to meet. From the next angle find the gate numbers to connect the roof structure with the route supporters take.",
+      "when": "Choose a day without an event for photos. For a match plan arrival around your gate opening.",
+      "choice": "See the architecture while walking La Sabana. To see the stands from inside, plan around a ticketed event."
+    }
+  },
+  "museo-ciencias-naturales": {
+    "next": "la-sabana",
+    "es": {
+      "title": "Pistas en los esqueletos",
+      "experience": "Compare dos mandíbulas antes de leer los nombres de las especies. Busque dientes planos o puntiagudos y trate de deducir la dieta. Compruebe la respuesta con la información de sala.",
+      "when": "Empiece con las vitrinas que exigen más atención y reserve una pausa al aire libre para después.",
+      "choice": "Es una buena elección para niños que disfrutan buscando diferencias. Para manipular módulos elija el Museo de los Niños."
+    },
+    "en": {
+      "title": "Clues in skeletons",
+      "experience": "Compare two jaws before reading the species names. Look for flat or pointed teeth and try to infer the diet. Check your guess against the gallery information.",
+      "when": "Start with the cases that demand close attention and plan an outdoor break afterwards.",
+      "choice": "A good choice for children who enjoy spotting differences. For hands-on exhibits choose the Children’s Museum."
+    }
+  },
+  "cementerio-general": {
+    "next": "iglesia-merced",
+    "es": {
+      "title": "Escultura en silencio",
+      "experience": "Desde el camino principal compare la postura de dos figuras y el trabajo de los pliegues. Fíjese en la piedra y las sombras sin acercarse a inscripciones familiares ni cruzar parcelas.",
+      "when": "Vaya con suficiente luz y margen antes del cierre. Cambie de sector si hay una despedida.",
+      "choice": "Reserve esta parada para una visita tranquila de arte funerario. Para conversar en grupo continúe hacia el parque de La Merced."
+    },
+    "en": {
+      "title": "Sculpture in silence",
+      "experience": "From the main path compare the poses of two figures and the carving of the folds. Study stone and shadow without approaching family inscriptions or crossing plots.",
+      "when": "Go in good light well before closing. Move to another section if a funeral is taking place.",
+      "choice": "Save this stop for quiet study of funerary art. For group conversation continue toward La Merced park."
+    }
+  },
+  "parque-paz": {
+    "next": "parque-central",
+    "es": {
+      "title": "Una vuelta junto al agua",
+      "experience": "Elija un punto de referencia en la orilla y observe cómo cambia el reflejo al avanzar. Regrese por el mismo camino si el grupo prefiere una vuelta corta a cruzar hasta las canchas.",
+      "when": "Aproveche las primeras horas de luz para recorrer las zonas abiertas antes del calor.",
+      "choice": "Vale el traslado desde el centro para caminar con espacio. Si solo queda un intervalo entre visitas urbanas, quédese en el centro."
+    },
+    "en": {
+      "title": "A walk beside the water",
+      "experience": "Pick a landmark on the bank and watch how its reflection changes as you walk. Retrace your steps if the group prefers a shorter walk to crossing over to the pitches.",
+      "when": "Use the early daylight hours for open stretches before the heat builds.",
+      "choice": "The trip from downtown pays off for a spacious walk. For a short gap between city visits, stay downtown."
+    }
+  },
+  "gran-hotel": {
+    "next": "teatro-nacional",
+    "es": {
+      "title": "Dos fachadas de una plaza",
+      "experience": "Desde la esquina del hotel observe cómo las ventanas siguen la línea de la calle. Gire hacia el teatro para comparar esa serie horizontal con la entrada monumental que concentra las miradas.",
+      "when": "Pase antes de la llegada del público al teatro para ver la esquina despejada.",
+      "choice": "Incluya el hotel en la vuelta a la plaza por su relación con el teatro. Para usar el restaurante consulte directamente al establecimiento."
+    },
+    "en": {
+      "title": "Two façades on one square",
+      "experience": "From the hotel corner see how the windows follow the line of the street. Turn to the theatre to compare that horizontal sequence with a monumental entrance that draws the eye to one point.",
+      "when": "Come before the theatre audience arrives for a clear view of the corner.",
+      "choice": "Include the hotel on a circuit of the square for its relationship to the theatre. For dining enquire directly with the hotel."
+    }
+  },
+  "alianza-francesa": {
+    "next": "parque-morazan",
+    "es": {
+      "title": "Una casa que habla francés",
+      "experience": "Busque el encuentro entre ladrillo, metal y madera. Después lea el programa cultural y elija una actividad en la que pueda escuchar francés en una casa histórica de Amón.",
+      "when": "Compare el horario de recepción con la hora de la actividad antes de subir desde Morazán.",
+      "choice": "La fachada justifica una parada arquitectónica. Para practicar el idioma elija una actividad abierta y confirme el nivel y la inscripción."
+    },
+    "en": {
+      "title": "A house that speaks French",
+      "experience": "Find where brick, metal and wood meet. Then read the cultural programme and choose an activity where you can hear French in a historic Amón home.",
+      "when": "Compare reception hours with the event time before walking up from Morazán.",
+      "choice": "The façade warrants an architecture stop. For language practice choose a public activity and confirm the level and registration."
+    }
+  },
+  "casa-talentum": {
+    "next": "casa-amarilla",
+    "es": {
+      "title": "De la galería al corredor",
+      "experience": "Elija una obra y mire cómo la enmarca una habitación doméstica. Al volver al corredor compare las líneas del marco con la repetición de las piezas torneadas de madera.",
+      "when": "Llegue con luz para ver el corredor antes de entrar, incluso si la galería abre hasta la noche.",
+      "choice": "Pase por aquí para ver arte a escala doméstica. Si busca salas industriales amplias, combine la visita con el MADC."
+    },
+    "en": {
+      "title": "From gallery to veranda",
+      "experience": "Pick a work and see how a domestic room frames it. Back on the veranda compare the lines of the frame with the repeated turned wooden elements.",
+      "when": "Arrive in daylight for the veranda even when the gallery stays open into the evening.",
+      "choice": "Come for art on a domestic scale. For large industrial spaces pair the visit with MADC."
+    }
+  },
+  "calderon-guardia": {
+    "next": "parque-francia",
+    "es": {
+      "title": "Una casa y las reformas sociales",
+      "experience": "Elija una reforma en la exposición histórica y anote a quién afectó. Al pasar a la siguiente habitación busque cómo se relaciona la vida privada del presidente con esa historia pública.",
+      "when": "Llegue con tiempo para las salas históricas antes de dedicar el tramo final a la muestra temporal.",
+      "choice": "Priorice la casa para entender la política social costarricense. Si vuelve por arte, compruebe primero qué exposición temporal está instalada."
+    },
+    "en": {
+      "title": "A house and social reform",
+      "experience": "Pick one reform from the history displays and note who it affected. In the next room look for links between the president’s private life and that public history.",
+      "when": "Allow time for the history rooms before spending the last part of your visit on the temporary show.",
+      "choice": "Prioritize the house for Costa Rican social policy. If returning for art, check which temporary exhibition is on first."
+    }
+  },
+  "parque-francia": {
+    "next": "el-farolito",
+    "es": {
+      "title": "El centro del barrio",
+      "experience": "Desde el elemento circular siga con la vista las salidas hacia las calles. Recorra solo media vuelta bajo los árboles y elija el ramal que mejor enlaza con su próxima parada en Escalante.",
+      "when": "Intercale la pausa entre el museo y una actividad en El Farolito mientras quede luz.",
+      "choice": "Es una pausa vecinal breve. Si quiere dedicar toda la mañana a caminar por un parque, La Sabana ofrece más recorrido."
+    },
+    "en": {
+      "title": "The neighbourhood centre",
+      "experience": "From the circular feature trace the exits toward the streets. Make a half circuit under the trees and choose the branch that best connects with your next Escalante stop.",
+      "when": "Fit the break between the museum and an event at El Farolito while daylight lasts.",
+      "choice": "This is a short neighbourhood pause. For a whole morning of park walking, La Sabana offers more ground."
+    }
+  },
+  "el-farolito": {
+    "next": "parque-francia",
+    "es": {
+      "title": "Una tarde de cultura en Escalante",
+      "experience": "Escoja una pieza de la exposición y anote el nombre del artista. Si la biblioteca está abierta, pregunte por un catálogo relacionado antes de pasar a la actividad de la tarde.",
+      "when": "Consulte por separado la muestra, la biblioteca y el inicio de la actividad para decidir cuándo llegar a la rotonda.",
+      "choice": "Venga por una actividad concreta si viaja desde el centro. Si ya está en Escalante, una exposición breve encaja antes de cenar."
+    },
+    "en": {
+      "title": "A cultural afternoon in Escalante",
+      "experience": "Choose an exhibition piece and note the artist’s name. If the library is open, ask about a related catalogue before the afternoon event.",
+      "when": "Check the exhibition, library and event times separately to decide when to arrive at the roundabout.",
+      "choice": "Choose a specific event if travelling from downtown. If already in Escalante, a short exhibition fits well before dinner."
+    }
+  }
+}

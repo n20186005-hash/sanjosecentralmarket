@@ -1,5 +1,6 @@
 ---
 import { amonWalk, amonWalkPath, amonWalkStops } from '../data/amon-walk';
+import experiences from '../data/nearby-experiences.json';
 import practicalGuides from '../data/nearby-practical.json';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { areas, nearbyEditorial, nearbyLinks, nearbyPath, places, type NearbyPlace } from '../data/nearby';
@@ -11,6 +12,12 @@ const en = locale === 'en';
 const entry = place[locale];
 const editorial = nearbyEditorial[place.slug][locale];
 const practical = practicalGuides[place.slug as keyof typeof practicalGuides][locale];
+const guide = experiences[place.slug as keyof typeof experiences];
+const story = guide[locale];
+const next = places.find(p => p.slug === guide.next)!;
+const nextUrl = localizedPath(nearbyPath + '/' + next.slug, locale);
+const nextInfo = practicalGuides[next.slug as keyof typeof practicalGuides][locale];
+const title = en ? 'Things to do at ' + entry.name : 'Qué hacer en ' + entry.name;
 const area = areas[place.area][locale];
 const approach = entry.transit ?? area[1];
 const { map, route } = nearbyLinks(place);
@@ -54,7 +61,6 @@ const lodging = stayByArea[place.area][en ? 1 : 0];
 const walkSteps = [
   en ? 'Start at ' + entry.address + '.' : 'Empiece en ' + entry.address + '.',
   editorial.walk,
-  entry.tip,
 ];
 const faq = en ? [
   ['Where do I go?', entry.address + ', San José, Costa Rica.'],
@@ -77,6 +83,15 @@ const faq = en ? [
   [practical.question, practical.answer],
   ['¿Cuánto tiempo conviene dedicarle?', practical.duration],
 ];
+faq.push(...(en ? [
+  ['Where should I stay to combine nearby sights?', lodging],
+  ['What practical detail should I plan for?', practical.etiquette],
+  ['How much extra time should I budget for ' + next.en.name + '?', nextInfo.duration + ' Allow travel time separately.'],
+] : [
+  ['¿En qué zona conviene alojarse para combinar visitas?', lodging],
+  ['¿Qué detalle práctico debo prever?', practical.etiquette],
+  ['¿Cuánto tiempo adicional reservo para ' + next.es.name + '?', nextInfo.duration + ' Sume el traslado aparte.'],
+]));
 const url = new URL(localizedPath(path, locale), Astro.site);
 const schema = {
   '@context': 'https://schema.org',
@@ -104,13 +119,13 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
   dateStyle: 'medium', timeZone: 'UTC',
 }).format(new Date(place.rating.date));
 ---
-<BaseLayout title={entry.name + (en ? ' | San José visitor guide' : ' | Guía de visita en San José')} description={entry.intro} locale={locale} path={path} image={place.photo.path} imageAlt={entry.name} modified="2026-12-08">
+<BaseLayout attraction={entry.name} title={title + (en ? ' | San José visitor guide' : ' | Guía de visita en San José')} description={entry.intro} locale={locale} path={path} image={place.photo.path} imageAlt={entry.name} modified="2026-12-16">
   <article>
     <section class="hero nearby-hero">
       <img src={place.photo.path} alt={entry.name} fetchpriority="high" />
       <div class="wrap hero-content">
         <span class="eyebrow area">{area[0]}</span>
-        <h1>{entry.name}</h1>
+        <h1>{title}</h1>
         <p>{editorial.tagline}</p>
         <div class="pill-row">
           <span class="pill">{category}</span>
@@ -127,19 +142,11 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
     </p>
     <section class="section"><div class="wrap">
       <nav aria-label={en ? 'Breadcrumb' : 'Ruta de navegación'}><a href={home}>{en ? 'Central Market' : 'Mercado Central'}</a> › <a href={index}>{en ? 'Nearby attractions' : 'Lugares cercanos'}</a></nav>
-      <h2>{en ? 'Explore the site' : 'Explore el lugar'}</h2>
+      <h2>{en ? 'Why visit ' + entry.name + '?' : '¿Por qué visitar ' + entry.name + '?'}</h2>
       <p>{entry.intro}</p>
-      <div class="grid2 visit-overview">
-        <section class="card info-card">
-          <h3>{en ? 'Visitor tips' : 'Consejos de visita'}</h3>
-          <p>{entry.tip}</p>
-          <p>{practical.duration}</p>
-        </section>
-        <section class="card info-card">
-          <h3>{en ? 'What to look for' : 'Qué ver'}</h3>
-          <p>{practical.highlights}</p>
-        </section>
-      </div>
+      <p><strong>{en ? 'At a glance' : 'De un vistazo'}</strong> · {practical.duration} <a href="#ver">{en ? 'Highlights' : 'Qué ver'}</a> · <a href="#ruta">{en ? 'Itinerary' : 'Itinerario'}</a> · <a href="#faq">{en ? 'Questions' : 'Preguntas'}</a></p>
+      <h3>{en ? "History and design" : "Historia y diseño"}</h3>
+      <p>{editorial.history}</p>
       <section class="card info-card place-about" aria-labelledby="place-about-title">
         <h2 id="place-about-title">{en ? 'About this attraction' : 'Sobre el lugar'}</h2>
         {entry.manager ? (
@@ -148,6 +155,31 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
           <p><strong>{en ? 'Exterior visit' : 'Visita exterior'}</strong> · {en ? 'View this commercial building from the public pedestrian area. Each business handles its own visitor access.' : 'Observe este edificio comercial desde el paseo peatonal público. Cada negocio gestiona el acceso a su local.'}</p>
         )}
       </section>
+      <h2 id="ver">{en ? 'What to see and do' : 'Qué ver y hacer'}</h2>
+      <div class="grid2 visit-overview">
+        <section class="card info-card">
+          <h3>1. {story.title}</h3>
+          <p>{practical.highlights}</p>
+          <p>{story.experience}</p>
+        </section>
+        <section class="card info-card">
+          <h3>2. {en ? 'Find the best angle' : 'Busque el mejor ángulo'}</h3>
+          <p>{editorial.photoSpot}</p>
+          <p>{entry.tip}</p>
+        </section>
+      </div>
+      <h2>{en ? 'Local experiences: extend your visit' : 'Experiencias para completar la visita'}</h2>
+      <h3><a href={nextUrl}>{next[locale].name}</a></h3>
+      <p>{next[locale].intro}</p>
+      <p>{nearbyEditorial[next.slug][locale].walk}</p>
+      <h2 id="ruta">{en ? 'Suggested itinerary' : 'Itinerario sugerido'}</h2>
+      <ol class="visit-route">
+        {walkSteps.map((step) => <li>{step}</li>)}
+        <li><a href={nextUrl}>{next[locale].name}</a> · {next[locale].address}. {nextInfo.duration}</li>
+      </ol>
+      {amonWalkStops.has(place.slug) && <p><a href={localizedPath(amonWalkPath, locale)}>{amonWalk[locale].title}</a></p>}
+      <h2>{en ? 'Best time to visit' : 'Cuándo conviene ir'}</h2>
+      <p>{story.when}</p>
       <section aria-labelledby="place-facts-title">
         <h2 id="place-facts-title">{en ? 'Essential information' : 'Información básica'}</h2>
         <table>
@@ -178,23 +210,20 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
         <p>{approach}</p>
         <p><a class="btn" href={route}>{en ? 'Open directions from the market' : 'Abrir indicaciones desde el mercado'}</a></p>
       </section>
-      <section aria-labelledby="place-history-title">
-        <h2 id="place-history-title">{en ? 'History and architecture' : 'Historia y arquitectura'}</h2>
-        <p>{editorial.history}</p>
+      <section>
+        <h2>{en ? 'How long to stay' : 'Cuánto tiempo dedicarle'}</h2>
+        <p><strong>{entry.name}</strong> · {practical.duration}</p>
+        <p><strong>{next[locale].name}</strong> · {nextInfo.duration}</p>
+        <p>{en ? 'Budget separately for the journey to the next stop.' : 'Calcule aparte el traslado a la siguiente parada.'}</p>
       </section>
     </div></section>
     <section class="section"><div class="wrap">
-      <h2>{en ? 'Suggested visit route' : 'Recorrido sugerido'}</h2>
-      <ol class="visit-route">
-        {walkSteps.map((step) => <li>{step}</li>)}
-      </ol>
-      {amonWalkStops.has(place.slug) && <p><a href={localizedPath(amonWalkPath, locale)}>{amonWalk[locale].title}</a></p>}
       <h2>{en ? 'Before you go' : 'Antes de la visita'}</h2>
       <p>{practical.etiquette}</p>
     </div></section>
     <section class="section"><div class="wrap">
-      <h2>{en ? 'Photo spots' : 'Puntos para fotografiar'}</h2>
-      <p>{editorial.photoSpot}</p>
+      <h2>{en ? 'Is ' + entry.name + ' worth visiting?' : '¿Vale la pena visitar ' + entry.name + '?'}</h2>
+      <p>{story.choice}</p>
       {place.gallery?.map((photo) => (
         <figure class="place-photo">
           <img src={photo.path} alt={photo.caption[locale]} loading="lazy" />
@@ -213,11 +242,11 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
         <a class="btn" href={map}>{en ? 'See reviews on Google Maps' : 'Ver opiniones en Google Maps'}</a>
       </section>
     </div></section>
-    <section class="section faq"><div class="wrap">
+    <section class="section faq" id="faq"><div class="wrap">
       <h2>{en ? 'Frequently asked questions' : 'Preguntas frecuentes'}</h2>
       {faq.map(([question, answer]) => <details><summary>{question}</summary><p>{answer}</p></details>)}
     </div></section>
-    <section class="section journey"><div class="wrap source-list">
+    <section class="section journey"><div class="wrap source-list" id="mapa">
       <h2>{en ? 'Address and map' : 'Dirección y mapa'}</h2>
       <p>{entry.address}, San José, Costa Rica</p>
       <p><a class="btn" href={map}>{en ? 'Find this attraction on Google Maps' : 'Ubicar este lugar en Google Maps'}</a></p>
@@ -230,8 +259,9 @@ const ratingDate = place.rating && new Intl.DateTimeFormat(en ? 'en-US' : 'es-CR
   <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)}></script>
 </BaseLayout>
 <style>
+  [id]{scroll-margin-top:9rem}
   .nearby-hero{min-height:clamp(380px,56vw,620px)}
-  .nearby-hero h1{font-size:clamp(2.55rem,7vw,5.2rem)}
+  .nearby-hero h1{font-size:clamp(2rem,5vw,4.4rem);overflow-wrap:anywhere;line-height:1.06;font-weight:800}
   .area{color:#f6cc71}
   .place-about{margin:1.25rem 0 2rem}
   .place-photo{margin:1rem 0 0;max-width:36rem}
