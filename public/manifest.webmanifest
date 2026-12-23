@@ -1,7 +1,7 @@
 {
   "name": "Guía del Mercado Central de San José",
   "short_name": "Mercado Central",
-  "description": "Guía independiente y sin fines de lucro del Mercado Central de San José (Costa Rica): historia, horarios, gastronomía, transporte y consejos para visitantes.",
+  "description": "Guía independiente del Mercado Central de San José (Costa Rica): historia, horarios, gastronomía, transporte y consejos para visitantes.",
   "id": "/",
   "start_url": "/",
   "scope": "/",

@@ -1,47 +1,29 @@
 ---
 import type { Locale } from '../i18n';
+
 interface Props { locale?: Locale; }
 const { locale = 'es' } = Astro.props;
-const WEATHER_LINK = 'https://www.imn.ac.cr';
-const w = locale === 'en' ? {
-  eyebrow: 'Live weather',
-  h2: 'Weather for your visit',
-  intro: 'San José combines a mountain climate with a dry season (December–April) and a well-marked rainy season (May–November). This regional forecast is requested by your browser from Open-Meteo for the market’s fixed coordinates; for the country’s official forecast consult the National Meteorological Institute (IMN).',
-  sourceNote: 'Data source: ',
-  imn: 'National Meteorological Institute',
-  loading: 'Loading current data…',
-  loadingFc: 'Loading forecast…',
-  fail: 'The forecast could not be loaded right now. Try again or consult the official forecast of the ',
-  retry: 'Retry',
-  updated: 'Updated at ',
-  forecastHeading: 'Forecast for the next few days',
-  today: 'Today',
-  days: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
-  feels: 'Feels like', humidity: 'Humidity', wind: 'Wind', precip: 'Precip'
+const forecastUrl = 'https://www.imn.ac.cr/es/web/imn/pronostico';
+const copy = locale === 'en' ? {
+  heading: 'Weather for your visit',
+  intro: 'San José combines a mountain climate with a dry season (December–April) and a well-marked rainy season (May–November). For San José, look for the Central Valley (Valle Central) in Costa Rica’s National Meteorological Institute (IMN) forecast.',
+  link: 'See the official IMN forecast (in Spanish)',
 } : {
-  eyebrow: 'Clima en vivo',
-  h2: 'El tiempo para su visita',
-  intro: 'San José combina un clima de montaña con una estación seca (diciembre–abril) y una lluviosa bien marcada (mayo–noviembre). Su navegador solicita este pronóstico regional a Open-Meteo para las coordenadas fijas del mercado; para el pronóstico oficial del país consulte al Instituto Meteorológico Nacional (IMN).',
-  sourceNote: 'Fuente de datos: ',
-  imn: 'Instituto Meteorológico Nacional',
-  loading: 'Cargando datos actuales…',
-  loadingFc: 'Cargando pronóstico…',
-  fail: 'No se pudo cargar el pronóstico en este momento. Pruebe de nuevo o consulte el pronóstico oficial del ',
-  retry: 'Reintentar',
-  updated: 'Actualizado a las ',
-  forecastHeading: 'Pronóstico para los próximos días',
-  today: 'Hoy',
-  days: ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'],
-  feels: 'Sensación térmica', humidity: 'Humedad', wind: 'Viento', precip: 'Precipitación'
+  heading: 'El tiempo para su visita',
+  intro: 'San José combina un clima de montaña con una estación seca (diciembre–abril) y una lluviosa bien marcada (mayo–noviembre). Para San José, consulte el Valle Central en el pronóstico del Instituto Meteorológico Nacional (IMN).',
+  link: 'Consultar el pronóstico oficial del IMN',
 };
 ---
-<section class="section" id="tiempo" data-locale={locale} data-weather-config={JSON.stringify(w)} style="background:#efe5d1"><div class="wrap">
-  <span class="eyebrow">{w.eyebrow}</span><h2>{w.h2}</h2>
-  <p style="max-width:880px">{w.intro}</p>
-  <div class="weather-grid">
-    <div class="weather-now card"><div id="wt-now" aria-live="polite"><p class="muted">{w.loading}</p></div></div>
-    <div class="wt-fc card"><div id="wt-fc" aria-live="polite"><p class="muted">{w.loadingFc}</p></div></div>
-  </div>
-  <p class="muted svc-note">{w.sourceNote}<a href="https://open-meteo.com" target="_blank" rel="noopener" style="color:var(--green);font-weight:800">Open-Meteo</a> — {locale === 'en' ? 'regional forecast, not a live report from individual stalls. Conditions can change quickly; for important decisions consult the official forecast of the ' : 'pronóstico regional, no un informe de cada puesto. Las condiciones pueden cambiar con rapidez; para decisiones importantes consulte el pronóstico oficial del '}<a href={WEATHER_LINK} target="_blank" rel="noopener" style="color:var(--green);font-weight:800">{w.imn}</a>.</p>
+<section class="section" id="tiempo" style="background:#efe5d1"><div class="wrap">
+  <h2>{copy.heading}</h2>
+  <p style="max-width:880px">{copy.intro}</p>
+  <a class="btn" href={forecastUrl}>{copy.link}</a>
 </div></section>
-<script is:inline src="/weather.js"></script>
+
+<script>
+  try {
+    sessionStorage.removeItem('mc-sj-weather-v2');
+  } catch {
+    // Storage can be unavailable in privacy mode.
+  }
+</script>

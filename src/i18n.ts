@@ -298,7 +298,7 @@ export const ui = {
       "privacidad": {
         "eyebrow": "Información legal",
         "h1": "Política de privacidad",
-        "updated": "Actualizado: 23 de octubre de 2026",
+        "updated": "Actualizado: 23 de diciembre de 2026",
         "sections": [
           {
             "h": "Servicios del sitio",
@@ -306,15 +306,19 @@ export const ui = {
           },
           {
             "h": "Google Analytics y su elección",
-            "p": "Google Analytics G-HXM22WWPKP sólo se activa con una elección analítica guardada y verificada en mc-sj-cookie-preferences. Puede retirarla desde la configuración de cookies. El rechazo desactiva esta página inmediatamente; si el almacenamiento falla, una preferencia antigua puede seguir disponible para otras páginas. Retirar la elección no borra datos ya enviados."
+            "p": "Google Analytics G-HXM22WWPKP sólo se activa con una elección analítica guardada y verificada en mc-sj-cookie-preferences. Puede retirarla desde la configuración de cookies. El rechazo desactiva los nuevos eventos analíticos en esta página de inmediato. Los eventos que Google Analytics ya tenía en cola podrían enviarse, y retirar la elección no borra los datos enviados. Si falla el almacenamiento, una preferencia antigua puede seguir disponible en otras páginas."
           },
           {
             "h": "Medición independiente del alojamiento",
             "p": "Cloudflare puede incorporar su propio beacon de rendimiento, separado de Google Analytics. La elección de GA no controla la medición del alojamiento. La presencia de una etiqueta no prueba que una petición concreta haya enviado métricas con éxito."
           },
           {
-            "h": "Pronóstico, mapas y almacenamiento",
-            "p": "El pronóstico se obtiene en su navegador de Open-Meteo para las coordenadas fijas del mercado, sin pedir GPS. Esa conexión y el mapa de Google comunican datos de conexión a sus proveedores. El pronóstico válido puede guardarse diez minutos en sessionStorage; si el almacenamiento falla, la consulta puede funcionar sin caché. Las preferencias analíticas usan localStorage."
+            "h": "Mapas, pronóstico y almacenamiento",
+            "p": "El mapa de Google incorporado comunica datos de conexión a Google. El enlace de pronóstico abre la web del IMN solo cuando lo selecciona. Esta guía no obtiene datos del pronóstico ni pide acceso al GPS. Las preferencias analíticas usan localStorage."
+          },
+          {
+            "h": "Reservas de afiliados con Viator",
+            "p": "Al abrir el enlace de afiliado, su navegador conecta con Viator. El enlace incluye identificadores de referencia que Viator puede usar para atribuir la reserva y calcular una posible comisión para esta guía. Viator puede usar cookies conforme a su propia política. Los datos de reserva y pago se introducen en Viator, que procesa esos datos para la reserva."
           },
           {
             "h": "Servicios externos",
@@ -348,8 +352,8 @@ export const ui = {
       "cookies": {
         "eyebrow": "Privacidad",
         "h1": "Configuración de cookies",
-        "updated": "Actualizado: 23 de octubre de 2026",
-        "intro": "Esta elección controla Google Analytics. No controla Google Maps, la conexión a Open-Meteo ni una medición independiente añadida por el alojamiento. Consulte la política de privacidad.",
+        "updated": "Actualizado: 23 de diciembre de 2026",
+        "intro": "Esta elección solo controla Google Analytics. Consulte la política de privacidad para informarse sobre Google Maps, la medición independiente del alojamiento y los servicios externos que abra, como Viator.",
         "rows": [
           {
             "key": "necessary",
@@ -703,7 +707,7 @@ export const ui = {
       "privacidad": {
         "eyebrow": "Legal information",
         "h1": "Privacy policy",
-        "updated": "Updated: 23 October 2026",
+        "updated": "Updated: 23 December 2026",
         "sections": [
           {
             "h": "Site services",
@@ -711,15 +715,19 @@ export const ui = {
           },
           {
             "h": "Google Analytics and your choice",
-            "p": "Google Analytics G-HXM22WWPKP is enabled only after a saved choice is verified in mc-sj-cookie-preferences. Withdraw it through cookie settings. Rejection immediately disables this page; if storage fails, an old permission may remain available to other pages. Withdrawal does not erase previously sent data."
+            "p": "Google Analytics G-HXM22WWPKP is enabled only after a saved choice is verified in mc-sj-cookie-preferences. Withdraw it through cookie settings. Rejection immediately disables new analytics events on this page. Google Analytics may still send events already queued, and withdrawal does not erase data already sent. If storage fails, an old permission may remain available to other pages."
           },
           {
             "h": "Separate hosting measurement",
             "p": "Cloudflare may add its own performance beacon, separate from Google Analytics. The GA choice does not control hosting measurement. A script tag’s presence does not prove that a particular request successfully sent metrics."
           },
           {
-            "h": "Forecast, maps and storage",
-            "p": "Your browser requests Open-Meteo for the market’s fixed coordinates without asking for GPS. That connection and the Google map communicate connection information to their providers. Valid weather may be cached for ten minutes in sessionStorage; a storage failure does not have to prevent a forecast. Analytics choices use localStorage."
+            "h": "Maps, forecast and storage",
+            "p": "The embedded Google map sends connection information to Google. The forecast link opens the IMN website only when you follow it. This guide does not fetch weather data or ask for GPS access. Analytics choices use localStorage."
+          },
+          {
+            "h": "Viator affiliate bookings",
+            "p": "Following the affiliate link connects your browser to Viator. The link carries referral identifiers that Viator may use to attribute a booking and calculate a possible commission for this guide. Viator may use cookies under its own policy. You enter booking and payment details on Viator, which processes them for the booking."
           },
           {
             "h": "External services",
@@ -753,8 +761,8 @@ export const ui = {
       "cookies": {
         "eyebrow": "Privacy",
         "h1": "Cookie settings",
-        "updated": "Updated: 23 October 2026",
-        "intro": "This choice controls Google Analytics. It does not control Google Maps, the Open-Meteo connection or separate measurement added by the host. See the privacy policy.",
+        "updated": "Updated: 23 December 2026",
+        "intro": "This choice applies only to Google Analytics. See the privacy policy for information about Google Maps, separate hosting measurement and external services you open, such as Viator.",
         "rows": [
           {
             "key": "necessary",

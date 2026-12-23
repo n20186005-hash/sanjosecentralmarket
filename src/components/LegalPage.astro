@@ -56,7 +56,7 @@ const OFF = U.cookieOff;
 {(kind === 'privacidad' || kind === 'terminos') && sections.map((s) => (
   <><h2>{s.h}</h2><p>{s.p}</p></>
 ))}
-{kind==='privacidad' && <p><a class="credit-link" href="https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/">Cloudflare: data origin and collection</a> · <a class="credit-link" href="https://policies.google.com/privacy">Google</a> · <a class="credit-link" href="https://open-meteo.com/en/terms">Open-Meteo</a></p>}
+{kind==='privacidad' && <p><a class="credit-link" href="https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/">Cloudflare: data origin and collection</a> · <a class="credit-link" href="https://policies.google.com/privacy">Google</a> · <a class="credit-link" href={locale === 'en' ? 'https://www.viator.com/en-IE/support/privacyPolicy' : 'https://www.viator.com/es-ES/support/privacyPolicy'}>{locale === 'en' ? 'Viator Privacy and Cookies Statement' : 'Política de privacidad y cookies de Viator'}</a></p>}
 </div></section>
 
 {kind === 'cookies' && (

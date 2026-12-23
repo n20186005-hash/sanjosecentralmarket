@@ -1,0 +1,58 @@
+---
+import type { Locale } from '../i18n';
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const tourUrl = 'https://www.viator.com/en-IE/tours/San-Jose/San-Jose-around-Bites-Sigths-and-Markets/d793-298743P5?pid=P00339361&mcid=42383&medium=link&campaign=sanjosecentralmarket-food-walk';
+const copy = locale === 'en' ? {
+  title: 'Optional guided food walk in San José',
+  itinerary: 'Viator’s listed itinerary spends about an hour at the Central Market and includes a local ice cream tasting. The group meets at Los Presentes in front of the Central Bank of Costa Rica and finishes at Mr. Sloth Coffee Shop. Confirm the itinerary and availability on Viator when booking.',
+  entry: 'You can explore the market on your own for free. The paid booking covers the guided walk only.',
+  booking: 'Check availability and book on Viator',
+  disclosure: 'Affiliate link. We may earn a commission if you book through this link. You book and pay on Viator.',
+} : {
+  title: 'Paseo gastronómico guiado opcional en San José',
+  itinerary: 'El itinerario publicado en Viator dedica aproximadamente una hora al Mercado Central e incluye una degustación de helado local. El grupo se reúne en el monumento Los Presentes, frente al Banco Central de Costa Rica, y termina en Mr. Sloth Coffee Shop. Confirme el itinerario y la disponibilidad en Viator al reservar.',
+  entry: 'Puede recorrer el mercado por su cuenta y de forma gratuita. La reserva de pago corresponde al paseo guiado.',
+  booking: 'Consultar disponibilidad y reservar en Viator',
+  disclosure: 'Enlace de afiliado. Podemos recibir una comisión si reserva a través de este enlace. La reserva y el pago se hacen en Viator.',
+};
+---
+<article class="card food-walk" aria-labelledby="food-walk-title" id="paseo-gastronomico">
+  <h3 id="food-walk-title">{copy.title}</h3>
+  <p>{copy.itinerary}</p>
+  <p>{copy.entry}</p>
+  <p class="disclosure" id="food-walk-disclosure">{copy.disclosure}</p>
+  <a class="btn btn-solid" href={tourUrl} rel="sponsored" aria-describedby="food-walk-disclosure">{copy.booking}</a>
+</article>
+
+<style>
+  .food-walk {
+    max-width: 46rem;
+    margin-top: 1.5rem;
+    padding: clamp(1rem, 3vw, 1.75rem);
+    color: var(--ink);
+    background: var(--cream);
+  }
+
+  h3 { margin-top: 0; }
+
+  .disclosure {
+    margin: 1rem 0 .5rem;
+    font-size: .9rem;
+  }
+
+  .btn {
+    min-height: 48px;
+    text-align: center;
+  }
+
+  .btn:focus-visible {
+    outline: 3px solid var(--green);
+    outline-offset: 4px;
+  }
+
+  @media (max-width: 600px) {
+    .btn { width: 100%; }
+  }
+</style>
