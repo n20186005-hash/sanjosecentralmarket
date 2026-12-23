@@ -85,8 +85,8 @@ export const ui = {
         },
         {
           "eyebrow": "Visita sugerida",
-          "b": "1½–2 horas",
-          "muted": "Propuesta flexible"
+          "b": "60–90 minutos",
+          "muted": "Vuelta corta y comida"
         },
         {
           "eyebrow": "Ubicación",
@@ -133,8 +133,8 @@ export const ui = {
             "p": "El mercado es un espacio de comercio, no un paquete turístico. Las fuentes consultadas no establecen una tarifa general de entrada vigente. Compras, comidas, guías y transportes se pagan según el servicio; un anuncio de excursión no es un boleto del mercado. Consulte condiciones antes de contratar."
           },
           {
-            "h3": "🕘 Mejor momento",
-            "p": "Google Maps mostraba lunes–sábado 09:00–18:00 y domingo cerrado el 23 de octubre de 2026. Visit Costa Rica publica lunes–sábado 08:00–17:00. El texto indexado de la página municipal indica lunes–sábado 07:30–19:00 y domingo 08:00–18:00, pero su vigencia no pudo confirmarse. Las fuentes discrepan: confirme con la administración antes de salir, especialmente domingos y feriados. Cada puesto puede tener un horario distinto."
+            "h3": "🕘 Cuándo ir",
+            "p": "Para recorrer pasillos y comer, pruebe de lunes a sábado a media mañana o antes del mediodía. Así llega dentro del tramo en que coinciden los horarios publicados. Si va por un plato concreto, confirme con el puesto cuándo empieza a servirlo."
           },
           {
             "h3": "🚗 Estacionamiento",
@@ -148,15 +148,15 @@ export const ui = {
         "cards": [
           {
             "h3": "Sodas tradicionales",
-            "p": "Busque menús caseros con casados, arroz con pollo, sopas y olla de carne. El mercado es especialmente valioso para probar cocina cotidiana, no sólo “platos turísticos”."
+            "p": "En una soda, busque un casado si quiere un plato con arroz, frijoles y acompañamientos. Si prefiere una sopa, pregunte por la olla de carne, un caldo con carne de res y verduras. Consulte qué incluye el plato del día y su precio antes de pedir."
           },
           {
             "h3": "Café y refrescos",
-            "p": "Una taza de café costarricense o un fresco de fruta funciona bien como pausa entre pasillos. Pregunte por preparaciones del día y especialidades de cada puesto."
+            "p": "Una taza de café costarricense o un fresco de fruta funciona bien como pausa entre pasillos. Pregunte si hay café chorreado, filtrado por una bolsa de tela, o por la fruta que tienen para los frescos del día."
           },
           {
             "h3": "Helado de sorbetera",
-            "p": "Pregunte por los sabores y preparaciones disponibles el día de su visita."
+            "p": "El helado tradicional de sorbetera del mercado se prepara con lácteos y especias como canela, clavo y nuez moscada. Si evita los lácteos, pregunte por los ingredientes antes de pedir."
           }
         ],
         "note": "Son sugerencias de visita, no una reserva ni un menú confirmado. Verifique disponibilidad, ingredientes y precios con cada local."
@@ -221,7 +221,7 @@ export const ui = {
           }
         ],
         "address": "El mercado ocupa la manzana entre avenidas Central (0) y 1, calles 6 y 8, en San José. Referencia de Maps: C. 8, Paso de la Vaca; Plus Code WWM9+R59. El punto del lugar es 9.9345435, -84.0820042; el acceso concreto puede estar en otra puerta del edificio.",
-        "phone": "Google Maps mostraba +506 2222 5981 el 23 de octubre de 2026. Es un teléfono de ficha de terceros; no se ha confirmado aquí como contacto vigente de la administración.",
+        "phone": "La Municipalidad publica el +506 2547 6381 para la administración del mercado. Llame para confirmar el horario de su visita.",
         "sourceIntro": "Fuente oficial:",
         "sourceMunicipality": "Municipalidad de San José",
         "sourceIct": "Visit Costa Rica ·paseo histórico",
@@ -285,7 +285,7 @@ export const ui = {
         "eyebrow": "Fuentes",
         "h2": "Fuentes, fechas y horarios distintos",
         "p": "La historia y la ubicación se contrastan con Visit Costa Rica y la Universidad de Costa Rica. Los horarios de fuentes distintas se identifican con sus límites y fecha de consulta.",
-        "note": "Google Maps mostraba lunes–sábado 09:00–18:00 y domingo cerrado el 23 de octubre de 2026. Visit Costa Rica publica lunes–sábado 08:00–17:00. El texto indexado de la página municipal indica lunes–sábado 07:30–19:00 y domingo 08:00–18:00, pero su vigencia no pudo confirmarse. Las fuentes discrepan: confirme con la administración antes de salir, especialmente domingos y feriados. Cada puesto puede tener un horario distinto.",
+        "note": "La Municipalidad publica lunes a sábado de 07:30 a 19:00 y domingo de 08:00 a 18:00. Visit Costa Rica indica lunes a sábado de 08:00 a 17:00, y Google Maps mostraba lunes a sábado de 09:00 a 18:00 y domingo cerrado el 23 de octubre de 2026. Confirme la apertura con la administración para domingos y feriados, y con el puesto si va a propósito por él.",
         "sourceLabels": {
           "municipality": "Municipalidad de San José — Mercado Central",
           "culture": "Universidad de Costa Rica ·Alimentación y Cultura",
@@ -494,8 +494,8 @@ export const ui = {
         },
         {
           "eyebrow": "Suggested visit",
-          "b": "1½–2 hours",
-          "muted": "Flexible suggestion"
+          "b": "60–90 minutes",
+          "muted": "Short loop and a meal"
         },
         {
           "eyebrow": "Location",
@@ -542,8 +542,8 @@ export const ui = {
             "p": "The market is a place of trade, not a tour package. The consulted sources do not establish a current general admission tariff. Purchases, meals, guides and transport are separate services; an excursion advertisement is not a market entry ticket. Check conditions before booking."
           },
           {
-            "h3": "🕘 Best time",
-            "p": "Google Maps listed Monday–Saturday 09:00–18:00 and Sunday closed on 23 October 2026. Visit Costa Rica publishes Monday–Saturday 08:00–17:00. Indexed text from the municipal page gives Monday–Saturday 07:30–19:00 and Sunday 08:00–18:00, but its current applicability could not be confirmed. The sources disagree: check with the administration before travelling, especially on Sundays and holidays. Individual stalls can have different hours."
+            "h3": "🕘 When to go",
+            "p": "For a walk and a meal, try midmorning or before noon on a Monday to Saturday. This falls within the overlap of the published opening times. If you are after a particular dish, ask the stall when it starts serving."
           },
           {
             "h3": "🚗 Parking",
@@ -557,15 +557,15 @@ export const ui = {
         "cards": [
           {
             "h3": "Traditional sodas",
-            "p": "Look for home-style menus with casados, arroz con pollo, soups and olla de carne. The market is especially valuable for tasting everyday cooking, not only “tourist dishes”."
+            "p": "At a soda, look for a casado if you want a plate with rice, beans and sides. If you prefer soup, ask about olla de carne, a beef and vegetable soup. Check what comes with the daily plate and its price before ordering."
           },
           {
             "h3": "Coffee and refrescos",
-            "p": "A cup of Costa Rican coffee or a fruit fresco works well as a pause between aisles. Ask about the day’s preparations and each stall’s specialties."
+            "p": "A cup of Costa Rican coffee or a fruit fresco makes a good pause between aisles. Ask whether they serve café chorreado, coffee filtered through a cloth bag, or which fruit they have for today’s drink."
           },
           {
-            "h3": "Sorbet ice cream",
-            "p": "Ask about flavours and preparations available on your visit day."
+            "h3": "Spiced sorbetera ice cream",
+            "p": "The market’s traditional sorbetera ice cream contains dairy and spices such as cinnamon, cloves and nutmeg. If you avoid dairy, ask about the ingredients before ordering."
           }
         ],
         "note": "These are visiting suggestions, not a reservation or confirmed menu. Check availability, ingredients and prices with each stall."
@@ -630,7 +630,7 @@ export const ui = {
           }
         ],
         "address": "The market occupies the block between Central Avenue (0) and Avenue 1, streets 6 and 8, San José. Maps reference: C.8, Paso de la Vaca; Plus Code WWM9+R59. The place point is 9.9345435, -84.0820042; your actual entrance may be another door of the building.",
-        "phone": "Google Maps listed +50622225981 on 23 October 2026. This is a third-party listing number, not independently confirmed here as the administration’s current contact.",
+        "phone": "The municipality lists +506 2547 6381 for market administration. Call to confirm the hours for your visit.",
         "sourceIntro": "Official source:",
         "sourceMunicipality": "Municipality of San José",
         "sourceIct": "Visit Costa Rica ·historic walk",
@@ -694,7 +694,7 @@ export const ui = {
         "eyebrow": "Sources",
         "h2": "Sources, dates and conflicting hours",
         "p": "History and location are checked against Visit Costa Rica and the University of Costa Rica. Information from different opening-hour sources is identified with its limitations and check date.",
-        "note": "Google Maps listed Monday–Saturday 09:00–18:00 and Sunday closed on 23 October 2026. Visit Costa Rica publishes Monday–Saturday 08:00–17:00. Indexed text from the municipal page gives Monday–Saturday 07:30–19:00 and Sunday 08:00–18:00, but its current applicability could not be confirmed. The sources disagree: check with the administration before travelling, especially on Sundays and holidays. Individual stalls can have different hours.",
+        "note": "The municipality lists Monday to Saturday 07:30–19:00 and Sunday 08:00–18:00. Visit Costa Rica lists Monday to Saturday 08:00–17:00, and Google Maps showed Monday to Saturday 09:00–18:00 and Sunday closed on 23 October 2026. Confirm Sunday or holiday opening with the administration, and check directly with any stall you are making a special trip for.",
         "sourceLabels": {
           "municipality": "Municipality of San José — Central Market",
           "culture": "Universidad de Costa Rica ·Alimentación y Cultura",
@@ -849,76 +849,112 @@ export function t(locale: Locale) {
   return ui[locale];
 }
 
-// FAQ entries per locale (drive both the visible FAQ and the FAQPage JSON-LD).
-export function faqItems(locale:Locale):[string,string][]{const items:Record<Locale,[string,string][]>={
+// A shared localized list drives the visible FAQ and FAQPage JSON-LD.
+const marketFaq: Record<Locale, [string, string][]> = {
   "es": [
     [
-      "¿Dónde está el Mercado Central de San José?",
-      "El mercado ocupa la manzana entre avenidas Central (0) y 1, calles 6 y 8, en San José. Referencia de Maps: C. 8, Paso de la Vaca; Plus Code WWM9+R59. El punto del lugar es 9.9345435, -84.0820042; el acceso concreto puede estar en otra puerta del edificio."
+      "¿Por dónde conviene entrar desde la Plaza de la Cultura?",
+      "Siga la Avenida Central al oeste hasta la calle 6 y use una puerta abierta al llegar a la manzana del mercado. El edificio se extiende hasta la calle 8 y la Avenida 1. La chincheta de un mapa identifica el edificio, no qué puertas están abiertas."
     ],
     [
-      "¿Cuáles son los horarios y abre los domingos?",
-      "Google Maps mostraba lunes–sábado 09:00–18:00 y domingo cerrado el 23 de octubre de 2026. Visit Costa Rica publica lunes–sábado 08:00–17:00. El texto indexado de la página municipal indica lunes–sábado 07:30–19:00 y domingo 08:00–18:00, pero su vigencia no pudo confirmarse. Las fuentes discrepan: confirme con la administración antes de salir, especialmente domingos y feriados. Cada puesto puede tener un horario distinto."
+      "¿Abre el Mercado Central los domingos y feriados?",
+      "La página municipal indica los domingos de 08:00 a 18:00, pero la ficha de Maps consultada el 23 de octubre de 2026 indicaba cerrado. Antes de desplazarse un domingo o feriado, confirme con la administración en el +506 2547 6381. Si va por un puesto concreto, consulte también su horario."
     ],
     [
-      "¿Está abierto hoy?",
-      "El indicador sólo compara la hora de Costa Rica con el horario de Maps del 23 de octubre de 2026. No consulta a la administración en vivo. Como las fuentes discrepan, confirme la apertura del día y del puesto que quiere visitar."
+      "¿Dónde conviene reencontrarse si el grupo se separa?",
+      "Acuerden la calle y avenida de una puerta exterior antes de entrar; pueden guardar el punto en el teléfono. Si el pasillo está lleno o se pierde la referencia, vuelvan a ese punto en vez de buscarse dentro."
     ],
     [
-      "¿Se paga una entrada o un tour?",
-      "El mercado es un espacio de comercio, no un paquete turístico. Las fuentes consultadas no establecen una tarifa general de entrada vigente. Compras, comidas, guías y transportes se pagan según el servicio; un anuncio de excursión no es un boleto del mercado. Consulte condiciones antes de contratar."
+      "¿Hay que reservar o pagar para entrar al mercado?",
+      "La visita por cuenta propia es gratuita y no requiere reserva. Pague sólo lo que elija comprar o comer. La reserva del paseo de Viator paga una actividad guiada y no es una entrada del mercado."
     ],
     [
-      "¿Qué se puede comer o comprar?",
-      "Las fuentes de la UCR describen productos frescos, café, condimentos, artesanías, sodas y cafeterías. Los menús y productos dependen del local y del día; consulte precios e ingredientes."
+      "¿Qué pido si es mi primera visita y tengo poco tiempo?",
+      "Elija una soda con el menú a la vista y pregunte por el casado del día, o haga una sola parada en una sorbetería si sólo quiere probar un postre. Con poco tiempo, evite contar con una mesa y varias compras en la misma vuelta."
     ],
     [
-      "¿Hay acceso adaptado y servicios?",
-      "Si necesita baños, una ruta accesible, estacionamiento o una forma de pago concreta, confirme directamente antes de desplazarse. Esta guía no certifica la disponibilidad de esas instalaciones."
+      "¿El helado de sorbetera es un sorbete sin leche?",
+      "La preparación tradicional del mercado lleva leche y crema. Si evita los lácteos o tiene una alergia, describa qué ingrediente necesita evitar y confirme con el puesto qué contiene la preparación que le ofrecen."
     ],
     [
-      "¿Es esta la web oficial del mercado?",
-      "Guía independiente para visitantes; no es la administración del mercado ni un sitio oficial de la Municipalidad de San José o del Instituto Costarricense de Turismo."
+      "¿Cuánto cuesta comer y cómo organizo el presupuesto?",
+      "No hay un precio único para comer: deciden los puestos y varía según lo que pida. Pregunte el precio en colones, si incluye bebida o acompañamientos y cómo puede pagar. Separe ese gasto de cualquier reserva del paseo guiado."
     ],
     [
-      "¿Cuánto tiempo conviene reservar?",
-      "Como propuesta de itinerario, reserve entre una y dos horas si quiere recorrer pasillos y comer; ajuste el tiempo a su movilidad, compras y apertura real de los puestos."
+      "¿Cómo llego si vengo en tren desde Cartago?",
+      "La ruta de INCOFER llega a la Estación al Atlántico. Desde allí, diríjase al oeste hacia la Plaza de la Cultura y siga por el paseo de la Avenida Central hasta la calle 6. Consulte a INCOFER el servicio y el regreso de ese día antes de salir."
+    ],
+    [
+      "¿Qué conviene confirmar si necesito un acceso sin escalones?",
+      "La Municipalidad indica que el mercado cuenta con una instalación accesible. Pregunte qué puerta está habilitada ese día y si desde ella puede llegar al puesto o baño que necesita. Viator indica por separado que el paseo guiado no es accesible en silla de ruedas."
+    ],
+    [
+      "¿Dónde se reúne el paseo de Viator y cuánto dura dentro del mercado?",
+      "La ficha indica Los Presentes, frente al Banco Central en calle 4, como punto de encuentro, y Mr. Sloth Coffee Shop como punto final. Calcula aproximadamente una hora en el Mercado Central de unas tres horas y media totales. Confirme la hora, las paradas y las degustaciones de su reserva."
+    ],
+    [
+      "¿Me alcanza una hora para comer y recorrer los pasillos?",
+      "Calcule entre 60 y 90 minutos para una vuelta corta y una comida. Reserve entre una hora y media y dos horas si quiere comparar puestos, comprar y comer con calma. Para añadir el teatro por dentro, consulte su horario y deje un bloque aparte."
+    ],
+    [
+      "¿Qué hago si llueve durante el paseo por el centro?",
+      "Priorice la comida y un tramo de pasillos bajo techo. Acorte el recorrido exterior y deje la Plaza de la Cultura para cuando escampe. Si decide sustituirla por una visita interior al teatro o a un museo, confirme que esté abierto y si necesita entrada."
     ]
   ],
   "en": [
     [
-      "Where is San José Central Market?",
-      "The market occupies the block between Central Avenue (0) and Avenue 1, streets 6 and 8, San José. Maps reference: C.8, Paso de la Vaca; Plus Code WWM9+R59. The place point is 9.9345435, -84.0820042; your actual entrance may be another door of the building."
+      "Which entrance should I use from Plaza de la Cultura?",
+      "Follow Central Avenue west to Calle 6 and use an open doorway when you reach the market block. The building extends to Calle 8 and Avenue 1. A map pin marks the building, rather than which doors are open."
     ],
     [
-      "What are the hours and does it open on Sundays?",
-      "Google Maps listed Monday–Saturday 09:00–18:00 and Sunday closed on 23 October 2026. Visit Costa Rica publishes Monday–Saturday 08:00–17:00. Indexed text from the municipal page gives Monday–Saturday 07:30–19:00 and Sunday 08:00–18:00, but its current applicability could not be confirmed. The sources disagree: check with the administration before travelling, especially on Sundays and holidays. Individual stalls can have different hours."
+      "Is the market open on Sundays and public holidays?",
+      "The municipality lists Sunday 08:00–18:00, while the Maps listing checked on 23 October 2026 marked Sunday closed. Before a Sunday or holiday trip, confirm with the administration at +506 2547 6381. Check with an individual stall too if it is the reason for your visit."
     ],
     [
-      "Is the market open today?",
-      "The indicator only compares Costa Rica’s clock with the Maps hours checked on 23 October 2026. It does not contact the administration live. Since sources disagree, confirm today’s opening and the stall you want to visit."
+      "Where should my group meet if we split up?",
+      "Agree on an outside doorway by its street and avenue before you enter. Save that point on your phone if helpful. If an aisle is busy or you lose your bearings, return to the doorway instead of looking for each other inside."
     ],
     [
-      "Is there an admission ticket or a tour fee?",
-      "The market is a place of trade, not a tour package. The consulted sources do not establish a current general admission tariff. Purchases, meals, guides and transport are separate services; an excursion advertisement is not a market entry ticket. Check conditions before booking."
+      "Do I need to pay or reserve to enter the market?",
+      "Visiting on your own is free and requires no reservation. Pay for the food or goods you choose. A Viator booking pays for a guided activity and does not serve as market admission."
     ],
     [
-      "What can I eat or buy?",
-      "UCR describes fresh produce, coffee, seasonings, crafts, sodas and cafés. Menus and products vary by stall and day; check prices and ingredients."
+      "What should I order on a short first visit?",
+      "Pick a soda with a menu you can see and ask about the daily casado, or make one ice-cream stop if you only want dessert. On a tight schedule, allow for a seat to be unavailable and skip extra shopping."
     ],
     [
-      "Is accessible entry and other visitor support available?",
-      "If you need toilets, an accessible route, parking or a specific payment method, confirm directly before travelling. This guide does not certify availability of these facilities."
+      "Is sorbetera ice cream a dairy-free sorbet?",
+      "The market’s traditional recipe uses milk and cream. If you avoid dairy or have an allergy, name the ingredient you need to avoid and ask the stall what goes into the version it serves."
     ],
     [
-      "Is this the market’s official website?",
-      "Independent visitor guide; not the market administration or an official website of the Municipality of San José or the Costa Rican Tourism Institute."
+      "What should I budget for food?",
+      "There is no single market food price. Stalls set their own prices and the total depends on what you order. Ask for the amount in colones, whether a drink or sides are included and how you can pay. Budget for any guided booking separately."
     ],
     [
-      "How much time should I allow?",
-      "As an itinerary suggestion, allow one to two hours to walk the aisles and eat; adjust for your mobility, shopping and the stalls’ actual opening."
+      "How do I get there by train from Cartago?",
+      "The INCOFER route arrives at Estación al Atlántico. Head west toward Plaza de la Cultura and continue along pedestrian Central Avenue to Calle 6. Check that day’s service and your return train with INCOFER before leaving."
+    ],
+    [
+      "What should I check if I need step-free access?",
+      "The municipality lists an accessible facility at the market. Ask which entrance is available that day and whether you can reach the stall or toilet you need from it. Separately, Viator lists the guided walk as not wheelchair accessible."
+    ],
+    [
+      "Where does the Viator walk meet, and how long is the market stop?",
+      "The listing gives Los Presentes in front of the Central Bank on Calle 4 as the meeting point, and Mr. Sloth Coffee Shop as the end point. It allows about one hour at the Central Market out of roughly 3½ hours overall. Confirm the time, stops and tastings for your booking."
+    ],
+    [
+      "Is an hour enough to eat and see the market?",
+      "Allow 60 to 90 minutes for a short loop and a meal. Set aside 1½ to 2 hours if you want to compare stalls, shop and eat at a relaxed pace. Check theater hours and reserve a separate block if you want to go inside."
+    ],
+    [
+      "What should I do if it rains during my downtown walk?",
+      "Prioritize a meal and a few indoor aisles. Shorten the outdoor route and save Plaza de la Cultura for a break in the rain. If you switch to an indoor theater or museum visit, check opening and admission first."
     ]
   ]
-};return items[locale];}
+};
+
+export function faqItems(locale: Locale) {
+  return marketFaq[locale];
+}
 
 export type { Dict };

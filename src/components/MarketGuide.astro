@@ -1,6 +1,7 @@
 ---
 import { amonWalk, amonWalkPath } from '../data/amon-walk';
 import { nearbyPath } from '../data/nearby';
+import { marketVisit } from '../data/market-visit';
 import StatusBanner from './StatusBanner.astro';
 import WeatherSection from './WeatherSection.astro';
 import FoodWalk from './FoodWalk.astro';
@@ -11,6 +12,7 @@ interface Props { locale?: Locale; }
 const { locale = 'es' } = Astro.props;
 const U = t(locale);
 const H = U.home;
+const visit = marketVisit[locale];
 const F = U.home.faq;
 const items = faqItems(locale);
 const nearbyFeatured = ['teatro-nacional', 'museo-oro', 'catedral-metropolitana'];
@@ -23,7 +25,9 @@ const heroAlt = locale === 'en' ? 'Facade of the Central Market of San José, Co
 const srcLinks = {
   municipality: SITE_FACTS.sameAs[0],
   culture: SITE_FACTS.sameAs[1],
-  ict: 'https://es.visitcostarica.com/things-to-do/culture/historical-walks/san-jose',
+  ict: locale === 'en' ? 'https://www.visitcostarica.com/things-to-do/culture/historical-walks/san-jose' : 'https://es.visitcostarica.com/things-to-do/culture/historical-walks/san-jose',
+  train: 'https://www.incofer.go.cr/transporte-de-personas/ruta-san-jose-cartago/',
+  sorbet: 'https://www.data.canara.org/capsulas/los-helados-de-sorbetera',
   wikidata: SITE_FACTS.sameAs[2]
 };
 ---
@@ -60,13 +64,14 @@ const srcLinks = {
   </div>
   <p class="photo-credit">{H.gallery.credit}</p>
 </div></section>
-<section class="section" id="visita"><div class="wrap">
-  <span class="eyebrow">{H.visita.eyebrow}</span><h2>{H.visita.h2}</h2>
+<section class="section" id="primer-recorrido"><div class="wrap">
+  <h2>{visit.first.title}</h2>
   <div class="grid3">
-    {H.visita.cards.map((c) => <article class="card info-card"><h3>{c.h3}</h3><p>{c.p}</p></article>)}
+    {visit.first.cards.map(({ title, text }, i) => (
+      <article class="card info-card"><h3>{i + 1}. {title}</h3><p>{text}</p></article>
+    ))}
   </div>
 </div></section>
-<WeatherSection locale={locale} />
 <section class="section" id="comer" style="background:#244c34;color:white"><div class="wrap">
   <span class="eyebrow" style="color:#f0c56d">{H.comer.eyebrow}</span><h2>{H.comer.h2}</h2>
   <div class="grid3">
@@ -83,12 +88,29 @@ const srcLinks = {
   </div>
   <p class="muted svc-note">{H.historias.note}</p>
 </div></section>
+<section class="section" id="itinerario"><div class="wrap">
+  <h2>{visit.itinerary.title}</h2>
+  <p>{visit.itinerary.intro}</p>
+  <ol class="route list-decimal pl-5">
+    <li>{visit.itinerary.market}</li>
+    <li>{visit.itinerary.park} <a class="credit-link" href={localizedPath(nearbyPath + '/parque-central', locale)}>{visit.itinerary.parkLink}</a>.</li>
+    <li>{visit.itinerary.plaza} <a class="credit-link" href={localizedPath(nearbyPath + '/teatro-nacional', locale)}>{visit.itinerary.theaterLink}</a>.</li>
+  </ol>
+</div></section>
+<section class="section" id="visita"><div class="wrap">
+  <span class="eyebrow">{H.visita.eyebrow}</span><h2>{H.visita.h2}</h2>
+  <div class="grid3">
+    {H.visita.cards.map((c) => <article class="card info-card"><h3>{c.h3}</h3><p>{c.p}</p></article>)}
+  </div>
+</div></section>
+<WeatherSection locale={locale} />
 <section class="section" id="llegar"><div class="wrap grid2">
   <div>
     <span class="eyebrow">{H.llegar.eyebrow}</span><h2>{H.llegar.h2}</h2>
     <div class="route">
       {H.llegar.routes.map((r) => <article><h3>{r.h3}</h3><p>{r.p}</p></article>)}
     </div>
+    <p>{visit.busAndTrain} <a class="credit-link" href={srcLinks.train}>{visit.trainLink}</a>.</p>
     <p><strong>{H.llegar.address}</strong></p>
     <p><strong>{H.llegar.phone}</strong></p>
     <p><strong>{H.llegar.sourceIntro}</strong> <a href={srcLinks.municipality} target="_blank" rel="noopener">{H.llegar.sourceMunicipality}</a>; {locale==='en'?'national tourism information: ':'información turística nacional: '}<a href={srcLinks.ict} target="_blank" rel="noopener">{H.llegar.sourceIct}</a>.</p>
@@ -102,6 +124,14 @@ const srcLinks = {
     {H.servicios.cards.map((c) => <article class="card info-card"><h3>{c.h3}</h3><p>{c.p}</p></article>)}
   </div>
   <div class="notice svc-note">{H.servicios.notice}</div>
+</div></section>
+<section class="section" id="duracion"><div class="wrap">
+  <h2>{visit.decision.title}</h2>
+  <div class="grid3">
+    {visit.decision.cards.map(({ title, text }) => (
+      <article class="card info-card"><h3>{title}</h3><p>{text}</p></article>
+    ))}
+  </div>
 </div></section>
 <section class="section" id="alrededores" style="background:#efe5d1"><div class="wrap">
   <span class="eyebrow">{H.cerca.eyebrow}</span><h2>{H.cerca.h2}</h2>
@@ -121,9 +151,11 @@ const srcLinks = {
     <li><a href={srcLinks.municipality} target="_blank" rel="noopener">{H.fuentes.sourceLabels.municipality}</a></li>
     <li><a href={srcLinks.culture} target="_blank" rel="noopener">{H.fuentes.sourceLabels.culture}</a></li>
     <li><a href={srcLinks.ict} target="_blank" rel="noopener">{H.fuentes.sourceLabels.ict}</a></li>
+    <li><a href={srcLinks.sorbet}>{visit.sorbetLink}</a></li>
     <li><a href={srcLinks.wikidata} target="_blank" rel="noopener">{H.fuentes.sourceLabels.wikidata}</a></li>
   </ul>
   <div class="notice">{H.fuentes.note}</div>
+  <p class="pill-row"><a class="btn" href="#llegar">{visit.next}</a></p>
 </div></section>
 {place && <script type="application/ld+json" is:inline set:html={JSON.stringify(place)}></script>}
 {faq && <script type="application/ld+json" is:inline set:html={JSON.stringify(faq)}></script>}

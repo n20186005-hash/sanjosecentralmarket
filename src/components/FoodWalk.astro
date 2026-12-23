@@ -6,13 +6,13 @@ const { locale } = Astro.props;
 const tourUrl = 'https://www.viator.com/en-IE/tours/San-Jose/San-Jose-around-Bites-Sigths-and-Markets/d793-298743P5?pid=P00339361&mcid=42383&medium=link&campaign=sanjosecentralmarket-food-walk';
 const copy = locale === 'en' ? {
   title: 'Optional guided food walk in San José',
-  itinerary: 'Viator’s listed itinerary spends about an hour at the Central Market and includes a local ice cream tasting. The group meets at Los Presentes in front of the Central Bank of Costa Rica and finishes at Mr. Sloth Coffee Shop. Confirm the itinerary and availability on Viator when booking.',
+  itinerary: 'Viator lists about 3½ hours for the whole walk, with about one hour at the Central Market for a stop that includes local ice cream. Borbón Market is a separate stop. The group meets at Los Presentes in front of the Central Bank of Costa Rica and finishes at Mr. Sloth Coffee Shop. Confirm the itinerary and availability on Viator when booking.',
   entry: 'You can explore the market on your own for free. The paid booking covers the guided walk only.',
   booking: 'Check availability and book on Viator',
   disclosure: 'Affiliate link. We may earn a commission if you book through this link. You book and pay on Viator.',
 } : {
   title: 'Paseo gastronómico guiado opcional en San José',
-  itinerary: 'El itinerario publicado en Viator dedica aproximadamente una hora al Mercado Central e incluye una degustación de helado local. El grupo se reúne en el monumento Los Presentes, frente al Banco Central de Costa Rica, y termina en Mr. Sloth Coffee Shop. Confirme el itinerario y la disponibilidad en Viator al reservar.',
+  itinerary: 'Viator indica unas 3 horas y media para todo el paseo, con aproximadamente una hora en el Mercado Central y una degustación de helado local. El Mercado Borbón es una parada aparte. El grupo se reúne en el monumento Los Presentes, frente al Banco Central de Costa Rica, y termina en Mr. Sloth Coffee Shop. Confirme el itinerario y la disponibilidad en Viator al reservar.',
   entry: 'Puede recorrer el mercado por su cuenta y de forma gratuita. La reserva de pago corresponde al paseo guiado.',
   booking: 'Consultar disponibilidad y reservar en Viator',
   disclosure: 'Enlace de afiliado. Podemos recibir una comisión si reserva a través de este enlace. La reserva y el pago se hacen en Viator.',
@@ -23,36 +23,61 @@ const copy = locale === 'en' ? {
   <p>{copy.itinerary}</p>
   <p>{copy.entry}</p>
   <p class="disclosure" id="food-walk-disclosure">{copy.disclosure}</p>
-  <a class="btn btn-solid" href={tourUrl} rel="sponsored" aria-describedby="food-walk-disclosure">{copy.booking}</a>
+  <a class="btn btn-solid booking-cta" href={tourUrl} rel="sponsored" aria-describedby="food-walk-disclosure">{copy.booking}</a>
 </article>
 
 <style>
   .food-walk {
     max-width: 46rem;
-    margin-top: 1.5rem;
+    margin-top: 2rem;
     padding: clamp(1rem, 3vw, 1.75rem);
     color: var(--ink);
     background: var(--cream);
+    border-top: 4px solid #842a20;
   }
 
-  h3 { margin-top: 0; }
+  h3 {
+    margin: 0 0 .5rem;
+    font-size: 1.25rem;
+    line-height: 1.3;
+    font-weight: 800;
+  }
 
   .disclosure {
-    margin: 1rem 0 .5rem;
+    margin: 1.25rem 0 .75rem;
     font-size: .9rem;
   }
 
-  .btn {
-    min-height: 48px;
+  .booking-cta {
+    min-block-size: 64px;
+    min-inline-size: 280px;
+    max-inline-size: 100%;
+    padding: .875rem 1.5rem;
+    border-color: #842a20;
+    background: #842a20;
+    color: #fff;
+    font-size: 1.125rem;
+    line-height: 1.3;
+    font-weight: 800;
     text-align: center;
   }
 
-  .btn:focus-visible {
+  .booking-cta:hover {
+    border-color: #6e221a;
+    background: #6e221a;
+  }
+
+  .booking-cta:focus-visible {
     outline: 3px solid var(--green);
     outline-offset: 4px;
   }
 
   @media (max-width: 600px) {
-    .btn { width: 100%; }
+    .booking-cta {
+      inline-size: 100%;
+      min-inline-size: 0;
+      padding-inline: 1rem;
+      font-size: 1.0625rem;
+    }
   }
 </style>
