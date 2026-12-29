@@ -1,0 +1,137 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { localizedPath, type Locale } from '../i18n';
+import { nearbyPath, places } from '../data/nearby';
+interface Props {locale:Locale}
+const {locale}=Astro.props;
+const en=locale==='en';
+const t=(es:string,eng:string)=>en?eng:es;
+const url=(path:string)=>localizedPath(path,locale);
+const home=url('');
+const market=t('Mercado Central','Central Market');
+const path='san-jose-travel-map';
+const title=t('Del Mercado Central a cinco rincones de San José y sus alrededores','Five routes from San José Central Market to the city and beyond');
+const description=t('Elija entre cinco rutas desde el Mercado Central de San José. Compare caminatas, traslados y reservas desde el teatro hasta una finca cafetalera.','Choose one of five routes from San José Central Market. Compare walking times, taxi rides and bookings for museums, lakes and a coffee farm.');
+const point=(slug:string,note:string)=>{
+ const place=places.find(p=>p.slug===slug)!;
+ return [place[locale].name,url(nearbyPath+'/'+slug),note];
+};
+const start=(note:string)=>[market,home,note];
+const routes=[
+{
+ name:t('Historia a pie','History on foot'), time:'2–3 h',color:'#913d24',
+ intro:t('Para una primera mañana sin carro. Siga la Avenida Central al este y baje una cuadra hacia el parque. Termine en el teatro.','For a first morning without a car, follow Avenida Central east and turn south a block to the park. Finish at the theatre.'),
+ stops:[
+ start(t('Comience temprano, 30–45 min. Entre gratis y busque una soda para desayunar antes del movimiento del almuerzo.','Start early with 30–45 min. Entry is free. Find a small diner, or soda, for breakfast before the lunch rush.')),
+ point('parque-central',t('10–15 min a pie. Dedique 15–20 min de la mañana al quiosco y la vista de la catedral. Acceso libre.','Walk 10–15 min. Spend 15–20 min in the morning looking at the bandstand and the cathedral across the street. Free.')),
+ point('teatro-nacional',t('Camine 5–10 min al este. A media mañana reserve 15 min para la fachada sin costo o cerca de una hora para una visita interior con boleto.','Walk east for 5–10 min. By midmorning allow 15 min for the free exterior view or about an hour for a ticketed visit inside.'))],
+ tip:t('Consulte los recorridos del teatro antes de salir. Si hay función o no quedan cupos, mire las esculturas desde la plaza y siga hacia Amón.','Check theatre tours before leaving. If a performance or a full tour rules out entry, view the sculptures from the square and continue towards Amón.')
+},
+{
+ name:t('Naturaleza al oeste','Nature in the west'),time:'4–5 h',color:'#186447',
+ intro:t('Para observar aves y luego comparar sus formas en una colección. Salga al oeste y vuelva al mercado en taxi, unos 15–35 min.','Watch birds outdoors before comparing their shapes in a collection. Head west and allow 15–35 min for a taxi back to the market.'),
+ stops:[
+ start(t('A primera hora, 20–30 min. Entrada libre. Elija una fruta de temporada y lleve agua.','First thing, 20–30 min. Free entry. Pick up seasonal fruit and carry water.')),
+ point('la-sabana',t('Taxi 10–30 min hasta el lado este. Pase 60–75 min por la mañana entre árboles, sin alimentar aves. Parque de acceso libre.','Take a taxi 10–30 min to the east side. Spend 60–75 min under the trees in the morning. Admission is free. Avoid feeding birds.')),
+ point('museo-ciencias-naturales',t('Desde el sector sur camine 15–25 min por cruces señalizados hasta La Salle. A media mañana dedique 60–90 min a fósiles y aves. Entrada de pago.','From the south side walk 15–25 min via marked crossings to La Salle. Allow 60–90 min for fossils and birds in the late morning. Paid admission.'))],
+ tip:t('Verifique la apertura de La Salle antes de cruzar el parque. Con lluvia fuerte vaya en taxi directo al museo y deje el parque para después.','Confirm La Salle is open before crossing the park. In heavy rain take a taxi straight to the museum and save the park for later.')
+},
+{
+ name:t('Lagos del sur','Southern lakes'),time:'3–4 h',color:'#145684',
+ intro:t('San José está tierra adentro. Para fotos junto al agua, combine el centro con el sector sur del Parque de la Paz y regrese en taxi en 15–35 min.','San José is inland. For waterside photos pair downtown with the southern part of Parque de la Paz and return by taxi in 15–35 min.'),
+ stops:[
+ start(t('Por la mañana, 25–35 min. Pase gratis por el mercado y compre algo para una merienda.','Start with 25–35 min in the morning. Entry is free. Pick up a snack for later.')),
+ point('iglesia-soledad',t('Camine 15–25 min al sureste. A media mañana tome 10–15 min para ver las torres desde la plaza pública, sin boleto.','Walk southeast for 15–25 min. In midmorning take 10–15 min to frame the towers from the public square, free of charge.')),
+ point('parque-paz',t('Taxi 15–35 min al sector sur. Antes del mediodía siga los caminos concurridos unos 45–75 min. Paseo libre, sin reservar canchas.','Take a taxi 15–35 min to the southern sector. Before noon follow busy paths for 45–75 min. Walking is free and needs no sports booking.'))],
+ tip:t('Acuerde la recogida en la misma entrada. Evite cruzar la Circunvalación a pie. Si baja el nivel del agua o hay cierres, fotografíe los árboles desde el sendero abierto.','Arrange pickup at the same entrance. Avoid crossing the ring road on foot. If water levels are low or paths close, photograph the trees along an open path.')
+},
+{
+ name:t('En familia','Family morning'),time:'3–4½ h',color:'#75397b',
+ intro:t('Para niños que prefieren tocar y experimentar. Haga una parada breve antes del museo y vuelva al centro en taxi en 10–25 min.','For children who like hands-on exhibits. Keep the stop before the museum short and allow 10–25 min for a taxi back downtown.'),
+ stops:[
+ start(t('Al desayunar, 30–40 min. Entrada libre. Elijan juntos una fruta y fijen una puerta de encuentro.','At breakfast, 30–40 min. Entry is free. Choose a fruit together and agree on a meeting door.')),
+ point('correos',t('Camine 5–10 min al noreste. En 10–15 min de la mañana busquen detalles en la fachada desde la acera, sin entrada.','Walk northeast for 5–10 min. Spend 10–15 min spotting façade details from the sidewalk in the morning. No ticket needed.')),
+ point('museo-ninos',t('Taxi 10–20 min hasta la entrada. A media mañana escojan dos salas interactivas y dejen 90–150 min con descanso. Entrada de pago.','Take a taxi 10–20 min to the entrance. Pick two interactive rooms in midmorning and leave 90–150 min including a break. Paid admission.'))],
+ tip:t('Revise los boletos del museo antes de prometer la salida, sobre todo en vacaciones. Coordine una silla infantil adecuada con el conductor.','Check museum tickets before promising the outing, especially in school holidays. Arrange an appropriate child seat with your driver.')
+},
+{
+ name:t('Camino del café','Coffee country'),time:'6–8 h',color:'#795109',
+ intro:t('Para conocer el cultivo detrás de una taza. Reserve un día con carro o conductor para ir al noroeste y volver a San José.','Follow a cup back to the crop. Set aside a day with a car or driver to travel northwest and back to San José.'),
+ stops:[
+ start(t('Temprano, 30–45 min. Entrada libre. Pruebe un café y pregunte de qué región viene.','Early morning, 30–45 min. Entry is free. Try a coffee and ask which region it came from.')),
+ ['Parque Central Tomás Guardia · Alajuela','https://'+(en?'www':'es')+'.visitcostarica.com/things-to-do/culture/historical-walks/alajuela',t('Calcule 40–80 min en carro a Alajuela. A media mañana descanse 20–30 min bajo los mangos del parque público, sin boleto.','Allow 40–80 min by car to Alajuela. Take a 20–30 min midmorning break under the mango trees in the public park. No ticket needed.')],
+ ['Hacienda Alsacia','https://www.starbuckscoffeefarm.com/',t('Suba en carro 25–45 min hacia Sabanilla. Al mediodía deje 2 h para registrarse y realizar el recorrido de pago. Reserve idioma y hora con la finca.','Drive uphill 25–45 min towards Sabanilla. Around noon leave 2 h for check-in and the paid tour. Book your language and time with the farm.')]],
+ tip:t('Confirme el regreso antes de partir. Deje una hora para almorzar y 60–120 min de carretera de vuelta. Si hay presa, omita el parque para llegar a la cita.','Confirm the return ride before setting out. Leave an hour for lunch and 60–120 min to drive back. Skip the park if traffic threatens your tour slot.')
+}];
+const faq=[
+ [t('¿Qué hago con solo una hora?','What fits into one hour?'),t('Desayune en el mercado y camine al Parque Central. Deje el interior del teatro para otro día.','Eat breakfast at the market and walk to Parque Central. Save the theatre interior for another day.')],
+ [t('¿Puedo hacerlo sin alquilar carro?','Can I skip the rental car?'),t('La primera ruta se recorre a pie. Para las rutas 2 a 4 combine caminatas y taxi. Para la quinta acuerde también la espera del conductor en la finca.','Walk route 1 and combine walks with taxis for routes 2 to 4. For route 5 include waiting time at the farm when agreeing on a driver.')],
+ [t('¿Qué pasa si el mercado está cerrado?','What if the market is closed?'),t('Compruebe primero los horarios de la guía, especialmente domingos y feriados. Desayune cerca del teatro y comience por el segundo punto si está abierto.','Check the guide’s hours first, especially on Sundays and holidays. Have breakfast near the theatre and start at stop two if open.')],
+ [t('¿Qué ruta elegir con niños si llueve?','Which route suits children on a wet day?'),t('Elija la cuarta. Con boletos confirmados vaya en taxi del mercado al museo y omita la parada al aire libre en Correos.','Choose route 4. With tickets confirmed take a taxi from the market to the museum and skip the outdoor stop at the post office.')]
+];
+const lines=['M175 215 L223 256 L302 231','M175 215 Q115 185 68 208 L40 263','M175 215 Q285 237 335 301 Q322 372 249 395','M175 215 L235 175 L214 76','M175 215 Q141 123 57 97 L88 34'];
+const labels=[
+ [223,256,'Central',218,286],[302,231,t('Teatro','Theatre'),308,210],
+ [68,208,'La Sabana',56,188],[40,263,'La Salle',43,288],
+ [335,301,'Soledad',290,324],[249,395,'La Paz',250,420],
+ [235,175,'Correos',278,170],[214,76,t('Museo de los Niños','Children’s Museum'),232,55],
+ [57,97,'Alajuela',53,121],[88,34,'Alsacia',132,39]
+] as const;
+---
+<BaseLayout title={t('Mapa de San José, Costa Rica | 5 rutas desde el Mercado Central','San José travel map | 5 routes from Central Market, Costa Rica')} description={description} locale={locale} path={path} modified="2026-12-29">
+ <article class="wrap legal-page atlas">
+  <nav><a href={home}>{market}</a> › <a href={url(nearbyPath)}>{t('Lugares cercanos','Nearby places')}</a></nav>
+  <h1>{title}</h1>
+  <p>{t('Elija una sola ruta según el tiempo que tenga. En una mañana puede caminar al teatro, buscar aves en La Sabana, ver los lagos del sur o visitar el museo con niños. Guarde un día para subir a los cafetales.','Choose one route for the time you have. A morning is enough for a theatre walk, birdwatching at La Sabana, the southern lakes or a museum trip with children. Keep a day free for coffee country.')}</p>
+  <div class="overview">
+   <svg role="img" aria-label={t('Esquema desde el mercado hacia el teatro al este, La Sabana al oeste, La Paz al sur, el museo al norte y Alajuela al noroeste','Routes from the market to the theatre east, La Sabana west, La Paz south, museum north and Alajuela northwest')} width="380" height="440" viewBox="0 0 380 440">
+    <rect width="380" height="440" rx="18" fill="#faf3df"/>
+    <path fill="#dce7ca" d="M0 68L32 26L51 39L75 8L145 78Q72 55 0 95ZM6 203Q37 162 95 194L89 237L9 245Z"/>
+    <path fill="#bbdee5" d="M184 386Q207 361 245 379T297 385Q287 420 250 404T184 386Z"/>
+    <path d="M351 58V27L344 43L351 40L358 43L351 27" stroke="#273e33" fill="#273e33"/>
+    <text x="351" y="20">N</text>
+    {routes.map((r,i)=><path d={lines[i]} stroke={r.color} stroke-width="4" stroke-dasharray="6 6" stroke-linecap="round" fill="none"/>)}
+    {labels.map(([x,y,label,tx,ty],i)=><g><circle cx={x} cy={y} r="11" fill={routes[Math.floor(i/2)].color}/><text x={x} y={y+5} fill="white">{Math.floor(i/2)+1}</text><text x={tx} y={ty}>{label}</text></g>)}
+    <path d="M161 204H189V225H161Z M156 205L163 194H187L194 205Z" fill="#173f37"/>
+    <path d="M171 225V213H179V225" fill="#fff"/>
+    <text x="157" y="244">{t('Mercado','Market')}</text>
+   </svg>
+   <div>
+    <p>{t('Esquema sin escala. Elija una ruta en la lista para ver las paradas. Los tiempos estimados incluyen pausas y el regreso indicado.','Diagram, not to scale. Select a route from the list to see the stops. Estimates include breaks and the return where indicated.')}</p>
+    {routes.map((r,i)=><a class="key" href={'#r'+(i+1)} style={{color:r.color}}><strong>{i+1} · {r.name}</strong> {r.time}</a>)}
+    <a class="key" href="https://maps.app.goo.gl/DFX6n41sMX3djrEA6">{t('Ubicar el mercado en Google Maps','Find the market on Google Maps')}</a>
+   </div>
+  </div>
+  {routes.map((r,i)=><section id={'r'+(i+1)} style={{borderColor:r.color}}>
+   <h2>{i+1} · {r.name} · {r.time}</h2>
+   <p>{r.intro}</p>
+   <ol>{r.stops.map(([name,href,note])=><li><a href={href}>{name}</a> · {note}</li>)}</ol>
+   <p>{r.tip}</p>
+   {i===0&&<>
+    <a href={url(nearbyPath+'/ruta-amon-otoya-escalante')}>{t('Continuar hacia Amón y Otoya','Continue to Amón and Otoya')}</a>
+    <p>{t('¿Prefiere probar platos con guía? Reserve otra mañana para el paseo gastronómico de pago y confirme dónde se reúne el grupo. El mercado es gratuito. Podemos recibir una comisión por reservas en Viator.','Prefer guided tastings? Set aside a separate morning for the paid food walk and check the group meeting point. Market entry is free. We may earn a commission on Viator bookings.')}</p>
+    <a class="key food" href={home+'#paseo-gastronomico'}>{t('Ver el paseo gastronómico opcional','See the optional guided food walk')}</a>
+   </>}
+   {i===2&&<a href="https://www.icoder.go.cr/parques-recreativos/parque-la-paz">{t('Información del parque en ICODER','ICODER park details')}</a>}
+   {i===3&&<a href="https://museocr.org/ninos/">{t('Consultar el Museo de los Niños','Check the Children’s Museum')}</a>}
+  </section>)}
+  <h2>{t('Antes de salir','Before you go')}</h2>
+  <p>{t('De mayo a noviembre aproveche la mañana para exteriores y consulte el pronóstico antes de salir. Revise horarios y cupos al fijar la fecha y reconfirme la víspera.','From May to November use mornings for outdoor stops and check the forecast before leaving. Check opening days and tickets when choosing a date, then reconfirm the day before.')} <a href={home+'#tiempo'}>{t('Pronóstico del IMN','IMN forecast')}</a></p>
+  <p>{t('Verifique pasaporte y visa según su nacionalidad. Guarde por separado copias de documentos, seguro, reservas y mapa sin conexión. Lleve colones en billetes pequeños y pregunte si aceptan tarjeta. Revise el servicio incluido antes de dejar propina.','Check passport and visa rules for your nationality. Keep separate copies of documents, insurance, bookings and an offline map. Carry small colón notes and ask about cards. Check for included service before tipping.')}</p>
+  <p>{t('Compruebe si su teléfono acepta una SIM local y si necesita adaptador para enchufes de clavijas planas de tipo estadounidense. Use taxis autorizados, lleve el bolso delante y pida permiso para retratar a vendedores. En iglesias, vista con discreción y respete los oficios. Emergencias 9-1-1.','Check whether your phone takes a local SIM and whether you need an adapter for US-style flat pins. Use licensed taxis, keep bags in front and ask before photographing vendors. Dress modestly in churches and respect services. For emergencies call 9-1-1.')}</p>
+  <a href={'https://'+(en?'www':'es')+'.visitcostarica.com/planning-your-trip/tips'}>{t('Consejos del Instituto Costarricense de Turismo','Costa Rican Tourism Board tips')}</a>
+  <h2>{t('Preguntas frecuentes','Frequently asked questions')}</h2>
+  {faq.map(([q,a])=><div><h3>{q}</h3><p>{a}</p></div>)}
+ </article>
+</BaseLayout>
+<style>
+.atlas{overflow-wrap:anywhere}
+.overview{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));align-items:center;gap:1rem}
+svg{width:100%;height:auto;max-width:440px;margin:auto}
+text{text-anchor:middle;font:bold 15px system-ui}
+.key{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;min-height:52px;padding:.55rem;gap:.4rem;border-bottom:1px solid #ccc}
+.atlas .food{background:#173f37;color:white;justify-content:center;border-radius:.55rem;text-align:center}
+.atlas a:focus-visible{outline:3px solid #c86416;outline-offset:3px}
+.atlas section{border-top:4px solid;margin:2rem 0;padding-top:1rem;scroll-margin-top:12rem}
+.atlas ol{list-style:decimal;padding-left:1.45rem}.atlas :is(h1,h2,h3,p){margin-bottom:1rem}.atlas h3{font-weight:750;margin-top:1.5rem}.atlas a:not(.key){text-decoration:underline;text-underline-offset:.15em}.atlas li{margin:.8rem 0}
+</style>

@@ -138,7 +138,7 @@ const srcLinks = {
   <div class="grid3">
     {H.cerca.cards.map((c, index) => <article class="card info-card"><h3><a href={localizedPath(nearbyPath + '/' + nearbyFeatured[index], locale)}>{c.h3}</a></h3><p>{c.p}</p></article>)}
   </div>
-  <p class="svc-note pill-row"><a class="btn btn-solid" href={localizedPath(nearbyPath,locale)}>{locale === 'en' ? 'See all nearby attractions' : 'Ver todos los lugares cercanos'}</a><a class="btn" href={localizedPath(amonWalkPath, locale)}>{amonWalk[locale].title}</a></p>
+  <p class="svc-note pill-row"><a class="btn btn-solid" href={localizedPath(nearbyPath,locale)}>{locale === 'en' ? 'See all nearby attractions' : 'Ver todos los lugares cercanos'}</a><a class="btn" href={localizedPath(amonWalkPath, locale)}>{amonWalk[locale].title}</a> <a class="btn" href={localizedPath('san-jose-travel-map', locale)}>{locale === 'en' ? 'Map of five routes from the market' : 'Mapa de cinco rutas desde el mercado'}</a></p>
 </div></section>
 <section class="section faq" id="faq"><div class="wrap" style="max-width:900px">
   <span class="eyebrow">{F.eyebrow}</span><h2>{F.h2}</h2>
